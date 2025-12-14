@@ -1,0 +1,2416 @@
+2024-06-20 17:14:15,472 serial_wrap.py [line:246] INFO:ping mc602
+2024-06-20 17:14:18,594 serial_wrap.py [line:214] INFO:ping mc601
+2024-06-20 17:14:18,702 serial_wrap.py [line:116] INFO:ping:/dev/ttyUSB0 ok, controller is :mc601
+2024-06-20 17:14:19,892 vehicle_base.py [line:169] INFO:mecanum init
+2024-06-20 17:14:20,227 car_wb.py [line:70] INFO:open camera
+2024-06-20 17:14:21,874 car_wb.py [line:72] INFO:front camera success
+2024-06-20 17:14:23,159 car_wb.py [line:74] INFO:grap camera success
+2024-06-20 17:14:36,411 car_wb.py [line:320] INFO:turn left
+2024-06-20 17:14:38,402 car_wb.py [line:382] INFO:lane pos ok
+2024-06-20 17:14:38,403 car_wb.py [line:429] INFO:turn ok
+2024-06-20 17:14:38,915 car_wb.py [line:240] INFO:start lane_cross
+2024-06-20 17:14:42,443 car_wb.py [line:240] INFO:start lane_cross
+2024-06-20 17:14:46,396 car_wb.py [line:267] INFO:cross dis out
+2024-06-20 17:14:46,398 car_wb.py [line:322] INFO:turn right
+2024-06-20 17:14:46,538 camera.py [line:82] ERROR:read:读取图像错误!!!!
+2024-06-20 17:14:46,554 camera.py [line:51] ERROR:摄像头/dev/cam3不存在
+2024-06-20 17:14:47,561 camera.py [line:51] ERROR:摄像头/dev/cam3不存在
+2024-06-20 17:14:48,245 car_wb.py [line:382] INFO:lane pos ok
+2024-06-20 17:14:48,246 car_wb.py [line:429] INFO:turn ok
+2024-06-20 17:14:48,274 car_wb.py [line:289] WARNING:dis=2.364
+2024-06-20 17:14:48,275 car_wb.py [line:300] INFO:pass1
+2024-06-20 17:14:48,301 car_wb.py [line:289] WARNING:dis=2.348
+2024-06-20 17:14:48,328 car_wb.py [line:289] WARNING:dis=2.346
+2024-06-20 17:14:48,355 car_wb.py [line:289] WARNING:dis=2.435
+2024-06-20 17:14:48,384 car_wb.py [line:289] WARNING:dis=2.356
+2024-06-20 17:14:48,412 car_wb.py [line:289] WARNING:dis=2.434
+2024-06-20 17:14:48,441 car_wb.py [line:289] WARNING:dis=2.419
+2024-06-20 17:14:48,469 car_wb.py [line:289] WARNING:dis=2.316
+2024-06-20 17:14:48,497 car_wb.py [line:289] WARNING:dis=2.381
+2024-06-20 17:14:48,526 car_wb.py [line:289] WARNING:dis=2.404
+2024-06-20 17:14:48,554 car_wb.py [line:289] WARNING:dis=2.324
+2024-06-20 17:14:48,582 car_wb.py [line:289] WARNING:dis=2.441
+2024-06-20 17:14:48,610 car_wb.py [line:289] WARNING:dis=2.379
+2024-06-20 17:14:48,638 car_wb.py [line:289] WARNING:dis=2.462
+2024-06-20 17:14:48,666 car_wb.py [line:289] WARNING:dis=2.344
+2024-06-20 17:14:48,694 car_wb.py [line:289] WARNING:dis=2.394
+2024-06-20 17:14:48,723 car_wb.py [line:289] WARNING:dis=2.35
+2024-06-20 17:14:48,752 car_wb.py [line:289] WARNING:dis=2.35
+2024-06-20 17:14:48,781 car_wb.py [line:289] WARNING:dis=2.394
+2024-06-20 17:14:48,809 car_wb.py [line:289] WARNING:dis=2.379
+2024-06-20 17:14:48,839 car_wb.py [line:289] WARNING:dis=2.358
+2024-06-20 17:14:48,867 car_wb.py [line:289] WARNING:dis=2.344
+2024-06-20 17:14:48,896 car_wb.py [line:289] WARNING:dis=2.371
+2024-06-20 17:14:48,926 car_wb.py [line:289] WARNING:dis=2.349
+2024-06-20 17:14:48,957 car_wb.py [line:289] WARNING:dis=2.37
+2024-06-20 17:14:48,986 car_wb.py [line:289] WARNING:dis=2.38
+2024-06-20 17:14:49,017 car_wb.py [line:289] WARNING:dis=2.43
+2024-06-20 17:14:49,046 car_wb.py [line:289] WARNING:dis=2.37
+2024-06-20 17:14:49,074 car_wb.py [line:289] WARNING:dis=2.367
+2024-06-20 17:14:49,102 car_wb.py [line:289] WARNING:dis=2.388
+2024-06-20 17:14:49,130 car_wb.py [line:289] WARNING:dis=2.358
+2024-06-20 17:14:49,159 car_wb.py [line:289] WARNING:dis=2.366
+2024-06-20 17:14:49,188 car_wb.py [line:289] WARNING:dis=2.406
+2024-06-20 17:14:49,217 car_wb.py [line:289] WARNING:dis=2.408
+2024-06-20 17:14:49,246 car_wb.py [line:289] WARNING:dis=2.348
+2024-06-20 17:14:49,274 car_wb.py [line:289] WARNING:dis=2.39
+2024-06-20 17:14:49,302 car_wb.py [line:289] WARNING:dis=2.434
+2024-06-20 17:14:49,331 car_wb.py [line:289] WARNING:dis=2.28
+2024-06-20 17:14:49,358 car_wb.py [line:289] WARNING:dis=2.412
+2024-06-20 17:14:49,391 car_wb.py [line:289] WARNING:dis=2.373
+2024-06-20 17:14:49,421 car_wb.py [line:289] WARNING:dis=2.365
+2024-06-20 17:14:49,449 car_wb.py [line:289] WARNING:dis=2.379
+2024-06-20 17:14:49,478 car_wb.py [line:289] WARNING:dis=2.385
+2024-06-20 17:14:49,507 car_wb.py [line:289] WARNING:dis=2.321
+2024-06-20 17:14:49,537 car_wb.py [line:289] WARNING:dis=2.386
+2024-06-20 17:14:49,567 car_wb.py [line:289] WARNING:dis=2.386
+2024-06-20 17:14:49,597 car_wb.py [line:289] WARNING:dis=2.361
+2024-06-20 17:14:49,626 car_wb.py [line:289] WARNING:dis=2.364
+2024-06-20 17:14:49,658 car_wb.py [line:289] WARNING:dis=2.367
+2024-06-20 17:14:49,686 car_wb.py [line:289] WARNING:dis=2.373
+2024-06-20 17:14:49,714 car_wb.py [line:289] WARNING:dis=2.367
+2024-06-20 17:14:49,743 car_wb.py [line:289] WARNING:dis=2.375
+2024-06-20 17:14:49,772 car_wb.py [line:289] WARNING:dis=2.355
+2024-06-20 17:14:49,801 car_wb.py [line:289] WARNING:dis=2.354
+2024-06-20 17:14:49,829 car_wb.py [line:289] WARNING:dis=2.342
+2024-06-20 17:14:49,858 car_wb.py [line:289] WARNING:dis=2.376
+2024-06-20 17:14:49,886 car_wb.py [line:289] WARNING:dis=2.276
+2024-06-20 17:14:49,916 car_wb.py [line:289] WARNING:dis=2.386
+2024-06-20 17:14:49,943 car_wb.py [line:289] WARNING:dis=2.434
+2024-06-20 17:14:49,972 car_wb.py [line:289] WARNING:dis=2.342
+2024-06-20 17:14:50,001 car_wb.py [line:289] WARNING:dis=2.38
+2024-06-20 17:14:50,029 car_wb.py [line:289] WARNING:dis=2.406
+2024-06-20 17:14:50,059 car_wb.py [line:289] WARNING:dis=2.41
+2024-06-20 17:14:50,090 car_wb.py [line:289] WARNING:dis=2.397
+2024-06-20 17:14:50,118 car_wb.py [line:289] WARNING:dis=2.432
+2024-06-20 17:14:50,149 car_wb.py [line:289] WARNING:dis=2.462
+2024-06-20 17:14:50,178 car_wb.py [line:289] WARNING:dis=2.362
+2024-06-20 17:14:50,207 car_wb.py [line:289] WARNING:dis=2.392
+2024-06-20 17:14:50,236 car_wb.py [line:289] WARNING:dis=2.371
+2024-06-20 17:14:50,266 car_wb.py [line:289] WARNING:dis=2.299
+2024-06-20 17:14:50,295 car_wb.py [line:289] WARNING:dis=2.359
+2024-06-20 17:14:50,325 car_wb.py [line:289] WARNING:dis=2.342
+2024-06-20 17:14:50,361 car_wb.py [line:289] WARNING:dis=2.152
+2024-06-20 17:14:50,393 car_wb.py [line:289] WARNING:dis=1.408
+2024-06-20 17:14:50,429 car_wb.py [line:289] WARNING:dis=0.208
+2024-06-20 17:14:50,430 car_wb.py [line:296] INFO:advance ok
+2024-06-20 17:15:38,252 serial_wrap.py [line:246] INFO:ping mc602
+2024-06-20 17:15:41,371 serial_wrap.py [line:214] INFO:ping mc601
+2024-06-20 17:15:41,479 serial_wrap.py [line:116] INFO:ping:/dev/ttyUSB0 ok, controller is :mc601
+2024-06-20 17:15:43,144 robot_gui.py [line:88] INFO:new action
+2024-06-20 17:24:57,210 serial_wrap.py [line:246] INFO:ping mc602
+2024-06-20 17:25:00,329 serial_wrap.py [line:214] INFO:ping mc601
+2024-06-20 17:25:00,435 serial_wrap.py [line:116] INFO:ping:/dev/ttyUSB0 ok, controller is :mc601
+2024-06-20 17:25:00,661 vehicle_base.py [line:169] INFO:mecanum init
+2024-06-20 17:25:00,968 car_wb.py [line:70] INFO:open camera
+2024-06-20 17:25:02,254 car_wb.py [line:72] INFO:front camera success
+2024-06-20 17:25:03,537 car_wb.py [line:74] INFO:grap camera success
+2024-06-20 17:25:19,619 car_wb.py [line:320] INFO:turn left
+2024-06-20 17:25:21,632 car_wb.py [line:429] INFO:turn ok
+2024-06-20 17:25:22,145 car_wb.py [line:240] INFO:start lane_cross
+2024-06-20 17:25:25,541 car_wb.py [line:240] INFO:start lane_cross
+2024-06-20 17:25:29,504 car_wb.py [line:322] INFO:turn right
+2024-06-20 17:25:31,515 car_wb.py [line:429] INFO:turn ok
+2024-06-20 17:25:31,543 car_wb.py [line:289] WARNING:dis=2.25
+2024-06-20 17:25:31,544 car_wb.py [line:300] INFO:pass1
+2024-06-20 17:25:31,572 car_wb.py [line:289] WARNING:dis=2.383
+2024-06-20 17:25:31,600 car_wb.py [line:289] WARNING:dis=2.386
+2024-06-20 17:25:31,628 car_wb.py [line:289] WARNING:dis=2.177
+2024-06-20 17:25:31,656 car_wb.py [line:289] WARNING:dis=2.328
+2024-06-20 17:25:31,684 car_wb.py [line:289] WARNING:dis=2.356
+2024-06-20 17:25:31,713 car_wb.py [line:289] WARNING:dis=2.222
+2024-06-20 17:25:31,745 car_wb.py [line:289] WARNING:dis=2.312
+2024-06-20 17:25:31,773 car_wb.py [line:289] WARNING:dis=2.3
+2024-06-20 17:25:31,801 car_wb.py [line:289] WARNING:dis=2.402
+2024-06-20 17:25:31,830 car_wb.py [line:289] WARNING:dis=2.362
+2024-06-20 17:25:31,859 car_wb.py [line:289] WARNING:dis=2.39
+2024-06-20 17:25:31,887 car_wb.py [line:289] WARNING:dis=2.419
+2024-06-20 17:25:31,916 car_wb.py [line:289] WARNING:dis=2.187
+2024-06-20 17:25:31,943 car_wb.py [line:289] WARNING:dis=2.351
+2024-06-20 17:25:31,972 car_wb.py [line:289] WARNING:dis=2.39
+2024-06-20 17:25:32,004 car_wb.py [line:289] WARNING:dis=2.294
+2024-06-20 17:25:32,032 car_wb.py [line:289] WARNING:dis=2.312
+2024-06-20 17:25:32,062 car_wb.py [line:289] WARNING:dis=2.376
+2024-06-20 17:25:32,091 car_wb.py [line:289] WARNING:dis=2.406
+2024-06-20 17:25:32,119 car_wb.py [line:289] WARNING:dis=2.345
+2024-06-20 17:25:32,147 car_wb.py [line:289] WARNING:dis=2.357
+2024-06-20 17:25:32,175 car_wb.py [line:289] WARNING:dis=2.316
+2024-06-20 17:25:32,204 car_wb.py [line:289] WARNING:dis=2.314
+2024-06-20 17:25:32,232 car_wb.py [line:289] WARNING:dis=2.312
+2024-06-20 17:25:32,261 car_wb.py [line:289] WARNING:dis=2.386
+2024-06-20 17:25:32,289 car_wb.py [line:289] WARNING:dis=2.341
+2024-06-20 17:25:32,318 car_wb.py [line:289] WARNING:dis=2.341
+2024-06-20 17:25:32,346 car_wb.py [line:289] WARNING:dis=2.345
+2024-06-20 17:25:32,373 car_wb.py [line:289] WARNING:dis=2.375
+2024-06-20 17:25:32,402 car_wb.py [line:289] WARNING:dis=2.299
+2024-06-20 17:25:32,430 car_wb.py [line:289] WARNING:dis=2.324
+2024-06-20 17:25:32,459 car_wb.py [line:289] WARNING:dis=2.297
+2024-06-20 17:25:32,487 car_wb.py [line:289] WARNING:dis=2.433
+2024-06-20 17:25:32,515 car_wb.py [line:289] WARNING:dis=2.348
+2024-06-20 17:25:32,544 car_wb.py [line:289] WARNING:dis=2.38
+2024-06-20 17:25:32,572 car_wb.py [line:289] WARNING:dis=2.296
+2024-06-20 17:25:32,600 car_wb.py [line:289] WARNING:dis=2.307
+2024-06-20 17:25:32,629 car_wb.py [line:289] WARNING:dis=2.37
+2024-06-20 17:25:32,657 car_wb.py [line:289] WARNING:dis=2.456
+2024-06-20 17:25:32,685 car_wb.py [line:289] WARNING:dis=2.25
+2024-06-20 17:25:32,713 car_wb.py [line:289] WARNING:dis=2.376
+2024-06-20 17:25:32,741 car_wb.py [line:289] WARNING:dis=2.373
+2024-06-20 17:25:32,770 car_wb.py [line:289] WARNING:dis=2.389
+2024-06-20 17:25:32,798 car_wb.py [line:289] WARNING:dis=2.35
+2024-06-20 17:25:32,826 car_wb.py [line:289] WARNING:dis=2.381
+2024-06-20 17:25:32,854 car_wb.py [line:289] WARNING:dis=2.438
+2024-06-20 17:25:32,882 car_wb.py [line:289] WARNING:dis=2.34
+2024-06-20 17:25:32,910 car_wb.py [line:289] WARNING:dis=2.287
+2024-06-20 17:25:32,939 car_wb.py [line:289] WARNING:dis=2.328
+2024-06-20 17:25:32,968 car_wb.py [line:289] WARNING:dis=2.393
+2024-06-20 17:25:32,996 car_wb.py [line:289] WARNING:dis=2.346
+2024-06-20 17:25:33,025 car_wb.py [line:289] WARNING:dis=2.475
+2024-06-20 17:25:33,053 car_wb.py [line:289] WARNING:dis=2.325
+2024-06-20 17:25:33,081 car_wb.py [line:289] WARNING:dis=2.202
+2024-06-20 17:25:33,109 car_wb.py [line:289] WARNING:dis=2.38
+2024-06-20 17:25:33,141 car_wb.py [line:289] WARNING:dis=2.364
+2024-06-20 17:25:33,170 car_wb.py [line:289] WARNING:dis=2.463
+2024-06-20 17:25:33,198 car_wb.py [line:289] WARNING:dis=2.384
+2024-06-20 17:25:33,226 car_wb.py [line:289] WARNING:dis=2.332
+2024-06-20 17:25:33,255 car_wb.py [line:289] WARNING:dis=2.366
+2024-06-20 17:25:33,283 car_wb.py [line:289] WARNING:dis=2.27
+2024-06-20 17:25:33,313 car_wb.py [line:289] WARNING:dis=2.387
+2024-06-20 17:25:33,342 car_wb.py [line:289] WARNING:dis=2.36
+2024-06-20 17:25:33,372 car_wb.py [line:289] WARNING:dis=2.218
+2024-06-20 17:25:33,401 car_wb.py [line:289] WARNING:dis=2.355
+2024-06-20 17:25:33,430 car_wb.py [line:289] WARNING:dis=2.368
+2024-06-20 17:25:33,460 car_wb.py [line:289] WARNING:dis=2.454
+2024-06-20 17:25:33,490 car_wb.py [line:289] WARNING:dis=2.368
+2024-06-20 17:25:33,523 car_wb.py [line:289] WARNING:dis=2.307
+2024-06-20 17:25:33,553 car_wb.py [line:289] WARNING:dis=2.361
+2024-06-20 17:25:33,582 car_wb.py [line:289] WARNING:dis=2.332
+2024-06-20 17:25:33,616 car_wb.py [line:289] WARNING:dis=2.328
+2024-06-20 17:25:33,654 car_wb.py [line:289] WARNING:dis=1.824
+2024-06-20 17:25:33,688 car_wb.py [line:289] WARNING:dis=0.242
+2024-06-20 17:25:33,689 car_wb.py [line:296] INFO:advance ok
+2024-06-20 17:26:54,135 serial_wrap.py [line:246] INFO:ping mc602
+2024-06-20 17:26:57,254 serial_wrap.py [line:214] INFO:ping mc601
+2024-06-20 17:26:57,362 serial_wrap.py [line:116] INFO:ping:/dev/ttyUSB0 ok, controller is :mc601
+2024-06-20 17:26:57,632 vehicle_base.py [line:169] INFO:mecanum init
+2024-06-20 17:26:57,938 car_wb.py [line:70] INFO:open camera
+2024-06-20 17:26:59,223 car_wb.py [line:72] INFO:front camera success
+2024-06-20 17:27:00,506 car_wb.py [line:74] INFO:grap camera success
+2024-06-20 17:27:14,935 car_wb.py [line:320] INFO:turn left
+2024-06-20 17:27:16,924 car_wb.py [line:382] INFO:lane pos ok
+2024-06-20 17:27:16,926 car_wb.py [line:429] INFO:turn ok
+2024-06-20 17:27:17,438 car_wb.py [line:240] INFO:start lane_cross
+2024-06-20 17:27:20,831 car_wb.py [line:240] INFO:start lane_cross
+2024-06-20 17:27:24,745 car_wb.py [line:322] INFO:turn right
+2024-06-20 17:27:26,748 car_wb.py [line:429] INFO:turn ok
+2024-06-20 17:27:26,778 car_wb.py [line:289] WARNING:dis=2.327
+2024-06-20 17:27:26,779 car_wb.py [line:300] INFO:pass1
+2024-06-20 17:27:26,808 car_wb.py [line:289] WARNING:dis=2.283
+2024-06-20 17:27:26,838 car_wb.py [line:289] WARNING:dis=2.28
+2024-06-20 17:27:26,870 car_wb.py [line:289] WARNING:dis=2.366
+2024-06-20 17:27:26,899 car_wb.py [line:289] WARNING:dis=2.4
+2024-06-20 17:27:26,928 car_wb.py [line:289] WARNING:dis=2.355
+2024-06-20 17:27:26,956 car_wb.py [line:289] WARNING:dis=2.385
+2024-06-20 17:27:26,985 car_wb.py [line:289] WARNING:dis=2.44
+2024-06-20 17:27:27,014 car_wb.py [line:289] WARNING:dis=2.376
+2024-06-20 17:27:27,042 car_wb.py [line:289] WARNING:dis=2.316
+2024-06-20 17:27:27,071 car_wb.py [line:289] WARNING:dis=2.393
+2024-06-20 17:27:27,102 car_wb.py [line:289] WARNING:dis=2.43
+2024-06-20 17:27:27,132 car_wb.py [line:289] WARNING:dis=2.29
+2024-06-20 17:27:27,161 car_wb.py [line:289] WARNING:dis=2.383
+2024-06-20 17:27:27,190 car_wb.py [line:289] WARNING:dis=2.364
+2024-06-20 17:27:27,218 car_wb.py [line:289] WARNING:dis=2.418
+2024-06-20 17:27:27,249 car_wb.py [line:289] WARNING:dis=2.364
+2024-06-20 17:27:27,278 car_wb.py [line:289] WARNING:dis=2.312
+2024-06-20 17:27:27,307 car_wb.py [line:289] WARNING:dis=2.375
+2024-06-20 17:27:27,338 car_wb.py [line:289] WARNING:dis=2.239
+2024-06-20 17:27:27,367 car_wb.py [line:289] WARNING:dis=2.372
+2024-06-20 17:27:27,395 car_wb.py [line:289] WARNING:dis=2.372
+2024-06-20 17:27:27,423 car_wb.py [line:289] WARNING:dis=2.428
+2024-06-20 17:27:27,451 car_wb.py [line:289] WARNING:dis=2.376
+2024-06-20 17:27:27,480 car_wb.py [line:289] WARNING:dis=2.406
+2024-06-20 17:27:27,508 car_wb.py [line:289] WARNING:dis=2.396
+2024-06-20 17:27:27,536 car_wb.py [line:289] WARNING:dis=2.299
+2024-06-20 17:27:27,564 car_wb.py [line:289] WARNING:dis=2.41
+2024-06-20 17:27:27,592 car_wb.py [line:289] WARNING:dis=2.388
+2024-06-20 17:27:27,620 car_wb.py [line:289] WARNING:dis=2.396
+2024-06-20 17:27:27,650 car_wb.py [line:289] WARNING:dis=2.381
+2024-06-20 17:27:27,678 car_wb.py [line:289] WARNING:dis=2.36
+2024-06-20 17:27:27,706 car_wb.py [line:289] WARNING:dis=2.38
+2024-06-20 17:27:27,734 car_wb.py [line:289] WARNING:dis=2.326
+2024-06-20 17:27:27,763 car_wb.py [line:289] WARNING:dis=2.34
+2024-06-20 17:27:27,791 car_wb.py [line:289] WARNING:dis=2.335
+2024-06-20 17:27:27,819 car_wb.py [line:289] WARNING:dis=2.27
+2024-06-20 17:27:27,850 car_wb.py [line:289] WARNING:dis=2.363
+2024-06-20 17:27:27,883 car_wb.py [line:289] WARNING:dis=2.407
+2024-06-20 17:27:27,913 car_wb.py [line:289] WARNING:dis=2.304
+2024-06-20 17:27:27,942 car_wb.py [line:289] WARNING:dis=2.407
+2024-06-20 17:27:27,971 car_wb.py [line:289] WARNING:dis=2.382
+2024-06-20 17:27:27,999 car_wb.py [line:289] WARNING:dis=2.389
+2024-06-20 17:27:28,029 car_wb.py [line:289] WARNING:dis=2.415
+2024-06-20 17:27:28,057 car_wb.py [line:289] WARNING:dis=2.425
+2024-06-20 17:27:28,087 car_wb.py [line:289] WARNING:dis=2.433
+2024-06-20 17:27:28,116 car_wb.py [line:289] WARNING:dis=2.326
+2024-06-20 17:27:28,145 car_wb.py [line:289] WARNING:dis=2.399
+2024-06-20 17:27:28,174 car_wb.py [line:289] WARNING:dis=2.392
+2024-06-20 17:27:28,202 car_wb.py [line:289] WARNING:dis=2.405
+2024-06-20 17:27:28,230 car_wb.py [line:289] WARNING:dis=2.315
+2024-06-20 17:27:28,262 car_wb.py [line:289] WARNING:dis=2.312
+2024-06-20 17:27:28,291 car_wb.py [line:289] WARNING:dis=2.375
+2024-06-20 17:27:28,319 car_wb.py [line:289] WARNING:dis=2.32
+2024-06-20 17:27:28,346 car_wb.py [line:289] WARNING:dis=2.328
+2024-06-20 17:27:28,374 car_wb.py [line:289] WARNING:dis=2.376
+2024-06-20 17:27:28,402 car_wb.py [line:289] WARNING:dis=2.301
+2024-06-20 17:27:28,431 car_wb.py [line:289] WARNING:dis=2.37
+2024-06-20 17:27:28,459 car_wb.py [line:289] WARNING:dis=2.384
+2024-06-20 17:27:28,487 car_wb.py [line:289] WARNING:dis=2.422
+2024-06-20 17:27:28,517 car_wb.py [line:289] WARNING:dis=2.395
+2024-06-20 17:27:28,545 car_wb.py [line:289] WARNING:dis=2.372
+2024-06-20 17:27:28,573 car_wb.py [line:289] WARNING:dis=2.328
+2024-06-20 17:27:28,602 car_wb.py [line:289] WARNING:dis=2.141
+2024-06-20 17:27:28,631 car_wb.py [line:289] WARNING:dis=2.38
+2024-06-20 17:27:28,659 car_wb.py [line:289] WARNING:dis=2.45
+2024-06-20 17:27:28,687 car_wb.py [line:289] WARNING:dis=2.333
+2024-06-20 17:27:28,715 car_wb.py [line:289] WARNING:dis=2.441
+2024-06-20 17:27:28,743 car_wb.py [line:289] WARNING:dis=2.329
+2024-06-20 17:27:28,771 car_wb.py [line:289] WARNING:dis=2.21
+2024-06-20 17:27:28,805 car_wb.py [line:289] WARNING:dis=2.306
+2024-06-20 17:27:28,834 car_wb.py [line:289] WARNING:dis=2.232
+2024-06-20 17:27:28,867 car_wb.py [line:289] WARNING:dis=1.146
+2024-06-20 17:27:28,900 car_wb.py [line:289] WARNING:dis=0.158
+2024-06-20 17:27:28,902 car_wb.py [line:296] INFO:advance ok
+2024-06-20 17:28:23,162 serial_wrap.py [line:246] INFO:ping mc602
+2024-06-20 17:28:26,281 serial_wrap.py [line:214] INFO:ping mc601
+2024-06-20 17:28:26,389 serial_wrap.py [line:116] INFO:ping:/dev/ttyUSB0 ok, controller is :mc601
+2024-06-20 17:28:26,659 vehicle_base.py [line:169] INFO:mecanum init
+2024-06-20 17:28:26,966 car_wb.py [line:70] INFO:open camera
+2024-06-20 17:28:28,251 car_wb.py [line:72] INFO:front camera success
+2024-06-20 17:28:29,534 car_wb.py [line:74] INFO:grap camera success
+2024-06-20 17:28:45,718 car_wb.py [line:289] WARNING:dis=0.058
+2024-06-20 17:28:45,750 car_wb.py [line:289] WARNING:dis=0.076
+2024-06-20 17:28:45,786 car_wb.py [line:289] WARNING:dis=0.034
+2024-06-20 17:28:45,820 car_wb.py [line:289] WARNING:dis=0.064
+2024-06-20 17:28:45,855 car_wb.py [line:289] WARNING:dis=0.048
+2024-06-20 17:28:45,890 car_wb.py [line:289] WARNING:dis=0.022
+2024-06-20 17:28:45,923 car_wb.py [line:289] WARNING:dis=0.054
+2024-06-20 17:28:45,954 car_wb.py [line:289] WARNING:dis=0.15
+2024-06-20 17:28:45,986 car_wb.py [line:289] WARNING:dis=0.828
+2024-06-20 17:28:46,025 car_wb.py [line:289] WARNING:dis=1.88
+2024-06-20 17:28:46,026 car_wb.py [line:300] INFO:pass1
+2024-06-20 17:28:46,066 car_wb.py [line:289] WARNING:dis=2.071
+2024-06-20 17:28:46,101 car_wb.py [line:289] WARNING:dis=2.243
+2024-06-20 17:28:46,130 car_wb.py [line:289] WARNING:dis=2.128
+2024-06-20 17:28:46,155 car_wb.py [line:289] WARNING:dis=2.345
+2024-06-20 17:28:46,181 car_wb.py [line:289] WARNING:dis=2.192
+2024-06-20 17:28:46,206 car_wb.py [line:289] WARNING:dis=2.227
+2024-06-20 17:28:46,230 car_wb.py [line:289] WARNING:dis=2.388
+2024-06-20 17:28:46,256 car_wb.py [line:289] WARNING:dis=2.38
+2024-06-20 17:28:46,280 car_wb.py [line:289] WARNING:dis=2.326
+2024-06-20 17:28:46,305 car_wb.py [line:289] WARNING:dis=2.244
+2024-06-20 17:28:46,329 car_wb.py [line:289] WARNING:dis=2.262
+2024-06-20 17:28:46,354 car_wb.py [line:289] WARNING:dis=2.347
+2024-06-20 17:28:46,378 car_wb.py [line:289] WARNING:dis=2.291
+2024-06-20 17:28:46,404 car_wb.py [line:289] WARNING:dis=2.236
+2024-06-20 17:28:46,429 car_wb.py [line:289] WARNING:dis=2.367
+2024-06-20 17:28:46,453 car_wb.py [line:289] WARNING:dis=2.402
+2024-06-20 17:28:46,479 car_wb.py [line:289] WARNING:dis=2.25
+2024-06-20 17:28:46,504 car_wb.py [line:289] WARNING:dis=2.189
+2024-06-20 17:28:46,529 car_wb.py [line:289] WARNING:dis=2.344
+2024-06-20 17:28:46,553 car_wb.py [line:289] WARNING:dis=2.372
+2024-06-20 17:28:46,578 car_wb.py [line:289] WARNING:dis=2.314
+2024-06-20 17:28:46,603 car_wb.py [line:289] WARNING:dis=2.269
+2024-06-20 17:28:46,628 car_wb.py [line:289] WARNING:dis=2.439
+2024-06-20 17:28:46,652 car_wb.py [line:289] WARNING:dis=2.212
+2024-06-20 17:28:46,678 car_wb.py [line:289] WARNING:dis=2.104
+2024-06-20 17:28:46,702 car_wb.py [line:289] WARNING:dis=2.318
+2024-06-20 17:28:46,728 car_wb.py [line:289] WARNING:dis=2.407
+2024-06-20 17:28:46,753 car_wb.py [line:289] WARNING:dis=2.389
+2024-06-20 17:28:46,777 car_wb.py [line:289] WARNING:dis=2.318
+2024-06-20 17:28:46,802 car_wb.py [line:289] WARNING:dis=2.342
+2024-06-20 17:28:46,827 car_wb.py [line:289] WARNING:dis=2.258
+2024-06-20 17:28:46,852 car_wb.py [line:289] WARNING:dis=2.31
+2024-06-20 17:28:46,876 car_wb.py [line:289] WARNING:dis=2.31
+2024-06-20 17:28:46,901 car_wb.py [line:289] WARNING:dis=2.371
+2024-06-20 17:28:46,925 car_wb.py [line:289] WARNING:dis=2.416
+2024-06-20 17:28:46,950 car_wb.py [line:289] WARNING:dis=2.385
+2024-06-20 17:28:46,974 car_wb.py [line:289] WARNING:dis=2.379
+2024-06-20 17:28:46,999 car_wb.py [line:289] WARNING:dis=2.208
+2024-06-20 17:28:47,024 car_wb.py [line:289] WARNING:dis=2.337
+2024-06-20 17:28:47,049 car_wb.py [line:289] WARNING:dis=2.353
+2024-06-20 17:28:47,073 car_wb.py [line:289] WARNING:dis=2.404
+2024-06-20 17:28:47,098 car_wb.py [line:289] WARNING:dis=2.343
+2024-06-20 17:28:47,122 car_wb.py [line:289] WARNING:dis=2.394
+2024-06-20 17:28:47,147 car_wb.py [line:289] WARNING:dis=2.361
+2024-06-20 17:28:47,172 car_wb.py [line:289] WARNING:dis=2.124
+2024-06-20 17:28:47,197 car_wb.py [line:289] WARNING:dis=2.369
+2024-06-20 17:28:47,221 car_wb.py [line:289] WARNING:dis=2.345
+2024-06-20 17:28:47,246 car_wb.py [line:289] WARNING:dis=2.236
+2024-06-20 17:28:47,270 car_wb.py [line:289] WARNING:dis=2.397
+2024-06-20 17:28:47,296 car_wb.py [line:289] WARNING:dis=2.408
+2024-06-20 17:28:47,321 car_wb.py [line:289] WARNING:dis=2.375
+2024-06-20 17:28:47,414 car_wb.py [line:240] INFO:start lane_cross
+2024-06-20 17:28:47,417 car_wb.py [line:320] INFO:turn left
+2024-06-20 17:28:51,227 car_wb.py [line:320] INFO:turn left
+2024-06-20 17:28:52,202 car_wb.py [line:382] INFO:lane pos ok
+2024-06-20 17:28:52,203 car_wb.py [line:429] INFO:turn ok
+2024-06-20 17:28:52,713 car_wb.py [line:240] INFO:start lane_cross
+2024-06-20 17:28:55,124 car_wb.py [line:240] INFO:start lane_cross
+2024-06-20 17:28:55,125 car_wb.py [line:322] INFO:turn right
+2024-06-20 17:28:55,929 car_wb.py [line:639] INFO:[0, -10, -47, -30]
+2024-06-20 17:29:10,054 car_wb.py [line:320] INFO:turn left
+2024-06-20 17:29:11,070 car_wb.py [line:382] INFO:lane pos ok
+2024-06-20 17:29:11,071 car_wb.py [line:429] INFO:turn ok
+2024-06-20 17:29:11,582 car_wb.py [line:240] INFO:start lane_cross
+2024-06-20 17:29:13,730 car_wb.py [line:240] INFO:start lane_cross
+2024-06-20 17:29:13,731 car_wb.py [line:322] INFO:turn right
+2024-06-20 17:29:14,535 car_wb.py [line:639] INFO:[0, -10, -47, -30]
+2024-06-20 17:29:37,045 serial_wrap.py [line:246] INFO:ping mc602
+2024-06-20 17:29:40,167 serial_wrap.py [line:214] INFO:ping mc601
+2024-06-20 17:29:40,275 serial_wrap.py [line:116] INFO:ping:/dev/ttyUSB0 ok, controller is :mc601
+2024-06-20 17:29:40,532 vehicle_base.py [line:169] INFO:mecanum init
+2024-06-20 17:29:40,840 car_wb.py [line:70] INFO:open camera
+2024-06-20 17:29:42,123 car_wb.py [line:72] INFO:front camera success
+2024-06-20 17:29:43,404 car_wb.py [line:74] INFO:grap camera success
+2024-06-20 17:29:54,242 car_wb.py [line:322] INFO:turn right
+2024-06-20 17:29:56,257 car_wb.py [line:429] INFO:turn ok
+2024-06-20 17:29:56,764 car_wb.py [line:240] INFO:start lane_cross
+2024-06-20 17:30:02,317 car_wb.py [line:240] INFO:start lane_cross
+2024-06-20 17:30:02,318 car_wb.py [line:322] INFO:turn right
+2024-06-20 17:30:03,121 car_wb.py [line:639] INFO:[0, -10, -47, -30]
+2024-06-20 17:31:07,470 camera.py [line:108] INFO:/dev/cam4 close
+2024-06-20 17:31:19,791 serial_wrap.py [line:246] INFO:ping mc602
+2024-06-20 17:31:22,911 serial_wrap.py [line:214] INFO:ping mc601
+2024-06-20 17:31:23,018 serial_wrap.py [line:116] INFO:ping:/dev/ttyUSB0 ok, controller is :mc601
+2024-06-20 17:31:23,290 vehicle_base.py [line:169] INFO:mecanum init
+2024-06-20 17:31:23,596 car_wb.py [line:70] INFO:open camera
+2024-06-20 17:31:24,877 car_wb.py [line:72] INFO:front camera success
+2024-06-20 17:31:26,161 car_wb.py [line:74] INFO:grap camera success
+2024-06-20 17:31:29,589 car_wb.py [line:322] INFO:turn right
+2024-06-20 17:31:31,615 car_wb.py [line:382] INFO:lane pos ok
+2024-06-20 17:31:31,616 car_wb.py [line:429] INFO:turn ok
+2024-06-20 17:31:32,122 car_wb.py [line:240] INFO:start lane_cross
+2024-06-20 17:31:35,626 car_wb.py [line:240] INFO:start lane_cross
+2024-06-20 17:31:39,662 car_wb.py [line:322] INFO:turn right
+2024-06-20 17:31:41,401 car_wb.py [line:382] INFO:lane pos ok
+2024-06-20 17:31:41,402 car_wb.py [line:429] INFO:turn ok
+2024-06-20 17:31:41,432 car_wb.py [line:289] WARNING:dis=2.401
+2024-06-20 17:31:41,433 car_wb.py [line:300] INFO:pass1
+2024-06-20 17:31:41,461 car_wb.py [line:289] WARNING:dis=2.39
+2024-06-20 17:31:41,488 car_wb.py [line:289] WARNING:dis=2.382
+2024-06-20 17:31:41,516 car_wb.py [line:289] WARNING:dis=2.39
+2024-06-20 17:31:41,543 car_wb.py [line:289] WARNING:dis=2.392
+2024-06-20 17:31:41,571 car_wb.py [line:289] WARNING:dis=2.45
+2024-06-20 17:31:41,599 car_wb.py [line:289] WARNING:dis=2.367
+2024-06-20 17:31:41,626 car_wb.py [line:289] WARNING:dis=2.292
+2024-06-20 17:31:41,654 car_wb.py [line:289] WARNING:dis=2.368
+2024-06-20 17:31:41,682 car_wb.py [line:289] WARNING:dis=2.429
+2024-06-20 17:31:41,710 car_wb.py [line:289] WARNING:dis=2.386
+2024-06-20 17:31:41,741 car_wb.py [line:289] WARNING:dis=2.434
+2024-06-20 17:31:41,769 car_wb.py [line:289] WARNING:dis=2.363
+2024-06-20 17:31:41,797 car_wb.py [line:289] WARNING:dis=2.378
+2024-06-20 17:31:41,825 car_wb.py [line:289] WARNING:dis=2.381
+2024-06-20 17:31:41,853 car_wb.py [line:289] WARNING:dis=2.304
+2024-06-20 17:31:41,882 car_wb.py [line:289] WARNING:dis=2.405
+2024-06-20 17:31:41,910 car_wb.py [line:289] WARNING:dis=2.369
+2024-06-20 17:31:41,939 car_wb.py [line:289] WARNING:dis=2.315
+2024-06-20 17:31:41,968 car_wb.py [line:289] WARNING:dis=2.377
+2024-06-20 17:31:41,996 car_wb.py [line:289] WARNING:dis=2.418
+2024-06-20 17:31:42,024 car_wb.py [line:289] WARNING:dis=2.449
+2024-06-20 17:31:42,052 car_wb.py [line:289] WARNING:dis=2.378
+2024-06-20 17:31:42,085 car_wb.py [line:289] WARNING:dis=2.392
+2024-06-20 17:31:42,113 car_wb.py [line:289] WARNING:dis=2.362
+2024-06-20 17:31:42,141 car_wb.py [line:289] WARNING:dis=2.408
+2024-06-20 17:31:42,170 car_wb.py [line:289] WARNING:dis=2.333
+2024-06-20 17:31:42,199 car_wb.py [line:289] WARNING:dis=2.369
+2024-06-20 17:31:42,227 car_wb.py [line:289] WARNING:dis=2.409
+2024-06-20 17:31:42,256 car_wb.py [line:289] WARNING:dis=2.362
+2024-06-20 17:31:42,284 car_wb.py [line:289] WARNING:dis=2.364
+2024-06-20 17:31:42,312 car_wb.py [line:289] WARNING:dis=2.376
+2024-06-20 17:31:42,342 car_wb.py [line:289] WARNING:dis=2.387
+2024-06-20 17:31:42,372 car_wb.py [line:289] WARNING:dis=2.4
+2024-06-20 17:31:42,401 car_wb.py [line:289] WARNING:dis=2.317
+2024-06-20 17:31:42,429 car_wb.py [line:289] WARNING:dis=2.372
+2024-06-20 17:31:42,460 car_wb.py [line:289] WARNING:dis=2.295
+2024-06-20 17:31:42,490 car_wb.py [line:289] WARNING:dis=2.333
+2024-06-20 17:31:42,520 car_wb.py [line:289] WARNING:dis=2.311
+2024-06-20 17:31:42,549 car_wb.py [line:289] WARNING:dis=2.41
+2024-06-20 17:31:42,578 car_wb.py [line:289] WARNING:dis=2.426
+2024-06-20 17:31:42,608 car_wb.py [line:289] WARNING:dis=2.409
+2024-06-20 17:31:42,637 car_wb.py [line:289] WARNING:dis=2.348
+2024-06-20 17:31:42,666 car_wb.py [line:289] WARNING:dis=2.391
+2024-06-20 17:31:42,696 car_wb.py [line:289] WARNING:dis=2.402
+2024-06-20 17:31:42,725 car_wb.py [line:289] WARNING:dis=2.299
+2024-06-20 17:31:42,753 car_wb.py [line:289] WARNING:dis=2.4
+2024-06-20 17:31:42,781 car_wb.py [line:289] WARNING:dis=2.372
+2024-06-20 17:31:42,809 car_wb.py [line:289] WARNING:dis=2.338
+2024-06-20 17:31:42,838 car_wb.py [line:289] WARNING:dis=2.411
+2024-06-20 17:31:42,868 car_wb.py [line:289] WARNING:dis=2.377
+2024-06-20 17:31:42,897 car_wb.py [line:289] WARNING:dis=2.301
+2024-06-20 17:31:42,925 car_wb.py [line:289] WARNING:dis=2.321
+2024-06-20 17:31:42,953 car_wb.py [line:289] WARNING:dis=2.357
+2024-06-20 17:31:42,982 car_wb.py [line:289] WARNING:dis=2.304
+2024-06-20 17:31:43,011 car_wb.py [line:289] WARNING:dis=2.403
+2024-06-20 17:31:43,040 car_wb.py [line:289] WARNING:dis=2.434
+2024-06-20 17:31:43,069 car_wb.py [line:289] WARNING:dis=2.431
+2024-06-20 17:31:43,103 car_wb.py [line:289] WARNING:dis=2.328
+2024-06-20 17:31:43,131 car_wb.py [line:289] WARNING:dis=2.426
+2024-06-20 17:31:43,161 car_wb.py [line:289] WARNING:dis=2.368
+2024-06-20 17:31:43,189 car_wb.py [line:289] WARNING:dis=2.352
+2024-06-20 17:31:43,217 car_wb.py [line:289] WARNING:dis=2.451
+2024-06-20 17:31:43,245 car_wb.py [line:289] WARNING:dis=2.328
+2024-06-20 17:31:43,273 car_wb.py [line:289] WARNING:dis=2.368
+2024-06-20 17:31:43,301 car_wb.py [line:289] WARNING:dis=2.33
+2024-06-20 17:31:43,329 car_wb.py [line:289] WARNING:dis=2.366
+2024-06-20 17:31:43,361 car_wb.py [line:289] WARNING:dis=2.394
+2024-06-20 17:31:43,389 car_wb.py [line:289] WARNING:dis=2.338
+2024-06-20 17:31:43,418 car_wb.py [line:289] WARNING:dis=2.344
+2024-06-20 17:31:43,446 car_wb.py [line:289] WARNING:dis=2.425
+2024-06-20 17:31:43,475 car_wb.py [line:289] WARNING:dis=2.22
+2024-06-20 17:31:43,503 car_wb.py [line:289] WARNING:dis=2.344
+2024-06-20 17:31:43,531 car_wb.py [line:289] WARNING:dis=2.268
+2024-06-20 17:31:43,559 car_wb.py [line:289] WARNING:dis=1.998
+2024-06-20 17:31:43,588 car_wb.py [line:289] WARNING:dis=0.937
+2024-06-20 17:31:43,619 car_wb.py [line:289] WARNING:dis=0.202
+2024-06-20 17:31:43,621 car_wb.py [line:296] INFO:advance ok
+2024-06-20 17:32:49,453 serial_wrap.py [line:246] INFO:ping mc602
+2024-06-20 17:32:52,572 serial_wrap.py [line:214] INFO:ping mc601
+2024-06-20 17:32:52,679 serial_wrap.py [line:116] INFO:ping:/dev/ttyUSB0 ok, controller is :mc601
+2024-06-20 17:32:52,950 vehicle_base.py [line:169] INFO:mecanum init
+2024-06-20 17:32:53,256 car_wb.py [line:70] INFO:open camera
+2024-06-20 17:32:54,542 car_wb.py [line:72] INFO:front camera success
+2024-06-20 17:32:55,826 car_wb.py [line:74] INFO:grap camera success
+2024-06-20 17:33:05,749 car_wb.py [line:322] INFO:turn right
+2024-06-20 17:33:07,778 car_wb.py [line:382] INFO:lane pos ok
+2024-06-20 17:33:07,780 car_wb.py [line:429] INFO:turn ok
+2024-06-20 17:33:08,304 car_wb.py [line:240] INFO:start lane_cross
+2024-06-20 17:33:11,800 car_wb.py [line:240] INFO:start lane_cross
+2024-06-20 17:33:15,865 car_wb.py [line:322] INFO:turn right
+2024-06-20 17:33:17,885 car_wb.py [line:382] INFO:lane pos ok
+2024-06-20 17:33:17,886 car_wb.py [line:429] INFO:turn ok
+2024-06-20 17:33:17,916 car_wb.py [line:289] WARNING:dis=2.385
+2024-06-20 17:33:17,917 car_wb.py [line:300] INFO:pass1
+2024-06-20 17:33:17,945 car_wb.py [line:289] WARNING:dis=2.394
+2024-06-20 17:33:17,973 car_wb.py [line:289] WARNING:dis=2.292
+2024-06-20 17:33:18,004 car_wb.py [line:289] WARNING:dis=2.387
+2024-06-20 17:33:18,032 car_wb.py [line:289] WARNING:dis=2.41
+2024-06-20 17:33:18,060 car_wb.py [line:289] WARNING:dis=2.367
+2024-06-20 17:33:18,089 car_wb.py [line:289] WARNING:dis=2.396
+2024-06-20 17:33:18,117 car_wb.py [line:289] WARNING:dis=2.372
+2024-06-20 17:33:18,145 car_wb.py [line:289] WARNING:dis=2.4
+2024-06-20 17:33:18,173 car_wb.py [line:289] WARNING:dis=2.368
+2024-06-20 17:33:18,201 car_wb.py [line:289] WARNING:dis=2.339
+2024-06-20 17:33:18,230 car_wb.py [line:289] WARNING:dis=2.37
+2024-06-20 17:33:18,258 car_wb.py [line:289] WARNING:dis=2.393
+2024-06-20 17:33:18,288 car_wb.py [line:289] WARNING:dis=2.42
+2024-06-20 17:33:18,316 car_wb.py [line:289] WARNING:dis=2.373
+2024-06-20 17:33:18,345 car_wb.py [line:289] WARNING:dis=2.388
+2024-06-20 17:33:18,373 car_wb.py [line:289] WARNING:dis=2.391
+2024-06-20 17:33:18,401 car_wb.py [line:289] WARNING:dis=2.29
+2024-06-20 17:33:18,431 car_wb.py [line:289] WARNING:dis=2.378
+2024-06-20 17:33:18,459 car_wb.py [line:289] WARNING:dis=2.418
+2024-06-20 17:33:18,488 car_wb.py [line:289] WARNING:dis=2.252
+2024-06-20 17:33:18,516 car_wb.py [line:289] WARNING:dis=2.375
+2024-06-20 17:33:18,544 car_wb.py [line:289] WARNING:dis=2.415
+2024-06-20 17:33:18,573 car_wb.py [line:289] WARNING:dis=2.262
+2024-06-20 17:33:18,601 car_wb.py [line:289] WARNING:dis=2.338
+2024-06-20 17:33:18,632 car_wb.py [line:289] WARNING:dis=2.406
+2024-06-20 17:33:18,660 car_wb.py [line:289] WARNING:dis=2.337
+2024-06-20 17:33:18,688 car_wb.py [line:289] WARNING:dis=2.399
+2024-06-20 17:33:18,717 car_wb.py [line:289] WARNING:dis=2.336
+2024-06-20 17:33:18,745 car_wb.py [line:289] WARNING:dis=2.354
+2024-06-20 17:33:18,773 car_wb.py [line:289] WARNING:dis=2.372
+2024-06-20 17:33:18,805 car_wb.py [line:289] WARNING:dis=2.452
+2024-06-20 17:33:18,835 car_wb.py [line:289] WARNING:dis=2.28
+2024-06-20 17:33:18,863 car_wb.py [line:289] WARNING:dis=2.385
+2024-06-20 17:33:18,891 car_wb.py [line:289] WARNING:dis=2.421
+2024-06-20 17:33:18,919 car_wb.py [line:289] WARNING:dis=2.325
+2024-06-20 17:33:18,948 car_wb.py [line:289] WARNING:dis=2.398
+2024-06-20 17:33:18,976 car_wb.py [line:289] WARNING:dis=2.418
+2024-06-20 17:33:19,004 car_wb.py [line:289] WARNING:dis=2.316
+2024-06-20 17:33:19,032 car_wb.py [line:289] WARNING:dis=2.362
+2024-06-20 17:33:19,064 car_wb.py [line:289] WARNING:dis=2.405
+2024-06-20 17:33:19,093 car_wb.py [line:289] WARNING:dis=2.33
+2024-06-20 17:33:19,122 car_wb.py [line:289] WARNING:dis=2.324
+2024-06-20 17:33:19,151 car_wb.py [line:289] WARNING:dis=2.4
+2024-06-20 17:33:19,181 car_wb.py [line:289] WARNING:dis=2.309
+2024-06-20 17:33:19,210 car_wb.py [line:289] WARNING:dis=2.34
+2024-06-20 17:33:19,240 car_wb.py [line:289] WARNING:dis=2.43
+2024-06-20 17:33:19,268 car_wb.py [line:289] WARNING:dis=2.314
+2024-06-20 17:33:19,296 car_wb.py [line:289] WARNING:dis=2.426
+2024-06-20 17:33:19,325 car_wb.py [line:289] WARNING:dis=2.338
+2024-06-20 17:33:19,354 car_wb.py [line:289] WARNING:dis=2.391
+2024-06-20 17:33:19,384 car_wb.py [line:289] WARNING:dis=2.372
+2024-06-20 17:33:19,413 car_wb.py [line:289] WARNING:dis=2.401
+2024-06-20 17:33:19,442 car_wb.py [line:289] WARNING:dis=2.29
+2024-06-20 17:33:19,472 car_wb.py [line:289] WARNING:dis=2.376
+2024-06-20 17:33:19,500 car_wb.py [line:289] WARNING:dis=2.382
+2024-06-20 17:33:19,528 car_wb.py [line:289] WARNING:dis=2.324
+2024-06-20 17:33:19,556 car_wb.py [line:289] WARNING:dis=2.388
+2024-06-20 17:33:19,586 car_wb.py [line:289] WARNING:dis=2.416
+2024-06-20 17:33:19,615 car_wb.py [line:289] WARNING:dis=2.256
+2024-06-20 17:33:19,644 car_wb.py [line:289] WARNING:dis=2.398
+2024-06-20 17:33:19,673 car_wb.py [line:289] WARNING:dis=2.4
+2024-06-20 17:33:19,704 car_wb.py [line:289] WARNING:dis=2.271
+2024-06-20 17:33:19,734 car_wb.py [line:289] WARNING:dis=2.319
+2024-06-20 17:33:19,763 car_wb.py [line:289] WARNING:dis=2.378
+2024-06-20 17:33:19,791 car_wb.py [line:289] WARNING:dis=2.294
+2024-06-20 17:33:19,820 car_wb.py [line:289] WARNING:dis=2.391
+2024-06-20 17:33:19,845 car_wb.py [line:289] WARNING:dis=2.329
+2024-06-20 17:33:19,874 car_wb.py [line:289] WARNING:dis=2.368
+2024-06-20 17:33:19,904 car_wb.py [line:289] WARNING:dis=2.388
+2024-06-20 17:33:19,932 car_wb.py [line:289] WARNING:dis=2.388
+2024-06-20 17:33:19,960 car_wb.py [line:289] WARNING:dis=2.221
+2024-06-20 17:33:19,988 car_wb.py [line:289] WARNING:dis=2.394
+2024-06-20 17:33:20,016 car_wb.py [line:289] WARNING:dis=2.354
+2024-06-20 17:33:20,044 car_wb.py [line:289] WARNING:dis=2.284
+2024-06-20 17:33:20,072 car_wb.py [line:289] WARNING:dis=2.016
+2024-06-20 17:33:20,101 car_wb.py [line:289] WARNING:dis=0.851
+2024-06-20 17:33:20,102 car_wb.py [line:296] INFO:advance ok
+2024-06-20 17:33:50,992 serial_wrap.py [line:246] INFO:ping mc602
+2024-06-20 17:33:54,110 serial_wrap.py [line:214] INFO:ping mc601
+2024-06-20 17:33:54,218 serial_wrap.py [line:116] INFO:ping:/dev/ttyUSB0 ok, controller is :mc601
+2024-06-20 17:33:55,294 robot_gui.py [line:88] INFO:new action
+2024-06-20 17:37:54,814 serial_wrap.py [line:246] INFO:ping mc602
+2024-06-20 17:37:57,934 serial_wrap.py [line:214] INFO:ping mc601
+2024-06-20 17:37:58,042 serial_wrap.py [line:116] INFO:ping:/dev/ttyUSB0 ok, controller is :mc601
+2024-06-20 17:37:58,314 vehicle_base.py [line:169] INFO:mecanum init
+2024-06-20 17:37:58,622 car_wb.py [line:70] INFO:open camera
+2024-06-20 17:37:59,905 car_wb.py [line:72] INFO:front camera success
+2024-06-20 17:38:01,188 car_wb.py [line:74] INFO:grap camera success
+2024-06-20 17:38:17,391 car_wb.py [line:322] INFO:turn right
+2024-06-20 17:38:19,414 car_wb.py [line:406] INFO:lane angle ok
+2024-06-20 17:38:19,416 car_wb.py [line:429] INFO:turn ok
+2024-06-20 17:38:19,932 car_wb.py [line:240] INFO:start lane_cross
+2024-06-20 17:38:23,421 car_wb.py [line:240] INFO:start lane_cross
+2024-06-20 17:38:27,505 car_wb.py [line:322] INFO:turn right
+2024-06-20 17:38:29,514 car_wb.py [line:429] INFO:turn ok
+2024-06-20 17:38:29,544 car_wb.py [line:289] WARNING:dis=2.36
+2024-06-20 17:38:29,545 car_wb.py [line:300] INFO:pass1
+2024-06-20 17:38:29,574 car_wb.py [line:289] WARNING:dis=2.299
+2024-06-20 17:38:29,601 car_wb.py [line:289] WARNING:dis=2.376
+2024-06-20 17:38:29,631 car_wb.py [line:289] WARNING:dis=2.401
+2024-06-20 17:38:29,660 car_wb.py [line:289] WARNING:dis=2.35
+2024-06-20 17:38:29,690 car_wb.py [line:289] WARNING:dis=2.359
+2024-06-20 17:38:29,720 car_wb.py [line:289] WARNING:dis=2.358
+2024-06-20 17:38:29,749 car_wb.py [line:289] WARNING:dis=2.234
+2024-06-20 17:38:29,780 car_wb.py [line:289] WARNING:dis=2.362
+2024-06-20 17:38:29,810 car_wb.py [line:289] WARNING:dis=2.41
+2024-06-20 17:38:29,840 car_wb.py [line:289] WARNING:dis=2.364
+2024-06-20 17:38:29,869 car_wb.py [line:289] WARNING:dis=2.354
+2024-06-20 17:38:29,899 car_wb.py [line:289] WARNING:dis=2.342
+2024-06-20 17:38:29,932 car_wb.py [line:289] WARNING:dis=2.354
+2024-06-20 17:38:29,962 car_wb.py [line:289] WARNING:dis=2.381
+2024-06-20 17:38:29,992 car_wb.py [line:289] WARNING:dis=2.332
+2024-06-20 17:38:30,018 car_wb.py [line:289] WARNING:dis=2.363
+2024-06-20 17:38:30,047 car_wb.py [line:289] WARNING:dis=2.438
+2024-06-20 17:38:30,077 car_wb.py [line:289] WARNING:dis=2.28
+2024-06-20 17:38:30,107 car_wb.py [line:289] WARNING:dis=2.377
+2024-06-20 17:38:30,135 car_wb.py [line:289] WARNING:dis=2.468
+2024-06-20 17:38:30,163 car_wb.py [line:289] WARNING:dis=2.291
+2024-06-20 17:38:30,192 car_wb.py [line:289] WARNING:dis=2.366
+2024-06-20 17:38:30,222 car_wb.py [line:289] WARNING:dis=2.41
+2024-06-20 17:38:30,250 car_wb.py [line:289] WARNING:dis=2.333
+2024-06-20 17:38:30,280 car_wb.py [line:289] WARNING:dis=2.312
+2024-06-20 17:38:30,309 car_wb.py [line:289] WARNING:dis=2.374
+2024-06-20 17:38:30,337 car_wb.py [line:289] WARNING:dis=2.347
+2024-06-20 17:38:30,365 car_wb.py [line:289] WARNING:dis=2.378
+2024-06-20 17:38:30,393 car_wb.py [line:289] WARNING:dis=2.357
+2024-06-20 17:38:30,423 car_wb.py [line:289] WARNING:dis=2.33
+2024-06-20 17:38:30,452 car_wb.py [line:289] WARNING:dis=2.39
+2024-06-20 17:38:30,480 car_wb.py [line:289] WARNING:dis=2.442
+2024-06-20 17:38:30,509 car_wb.py [line:289] WARNING:dis=2.282
+2024-06-20 17:38:30,537 car_wb.py [line:289] WARNING:dis=2.396
+2024-06-20 17:38:30,565 car_wb.py [line:289] WARNING:dis=2.418
+2024-06-20 17:38:30,593 car_wb.py [line:289] WARNING:dis=2.446
+2024-06-20 17:38:30,621 car_wb.py [line:289] WARNING:dis=2.333
+2024-06-20 17:38:30,650 car_wb.py [line:289] WARNING:dis=2.38
+2024-06-20 17:38:30,678 car_wb.py [line:289] WARNING:dis=2.39
+2024-06-20 17:38:30,707 car_wb.py [line:289] WARNING:dis=2.367
+2024-06-20 17:38:30,736 car_wb.py [line:289] WARNING:dis=2.338
+2024-06-20 17:38:30,763 car_wb.py [line:289] WARNING:dis=2.344
+2024-06-20 17:38:30,791 car_wb.py [line:289] WARNING:dis=2.375
+2024-06-20 17:38:30,820 car_wb.py [line:289] WARNING:dis=2.329
+2024-06-20 17:38:30,848 car_wb.py [line:289] WARNING:dis=2.366
+2024-06-20 17:38:30,876 car_wb.py [line:289] WARNING:dis=2.356
+2024-06-20 17:38:30,905 car_wb.py [line:289] WARNING:dis=2.334
+2024-06-20 17:38:30,933 car_wb.py [line:289] WARNING:dis=2.354
+2024-06-20 17:38:30,962 car_wb.py [line:289] WARNING:dis=2.408
+2024-06-20 17:38:30,991 car_wb.py [line:289] WARNING:dis=2.316
+2024-06-20 17:38:31,019 car_wb.py [line:289] WARNING:dis=2.362
+2024-06-20 17:38:31,047 car_wb.py [line:289] WARNING:dis=2.376
+2024-06-20 17:38:31,075 car_wb.py [line:289] WARNING:dis=2.256
+2024-06-20 17:38:31,103 car_wb.py [line:289] WARNING:dis=2.361
+2024-06-20 17:38:31,131 car_wb.py [line:289] WARNING:dis=2.38
+2024-06-20 17:38:31,159 car_wb.py [line:289] WARNING:dis=2.334
+2024-06-20 17:38:31,188 car_wb.py [line:289] WARNING:dis=2.421
+2024-06-20 17:38:31,217 car_wb.py [line:289] WARNING:dis=2.33
+2024-06-20 17:38:31,247 car_wb.py [line:289] WARNING:dis=2.321
+2024-06-20 17:38:31,276 car_wb.py [line:289] WARNING:dis=2.4
+2024-06-20 17:38:31,305 car_wb.py [line:289] WARNING:dis=2.38
+2024-06-20 17:38:31,335 car_wb.py [line:289] WARNING:dis=2.327
+2024-06-20 17:38:31,364 car_wb.py [line:289] WARNING:dis=2.346
+2024-06-20 17:38:31,393 car_wb.py [line:289] WARNING:dis=2.322
+2024-06-20 17:38:31,423 car_wb.py [line:289] WARNING:dis=2.37
+2024-06-20 17:38:31,453 car_wb.py [line:289] WARNING:dis=2.378
+2024-06-20 17:38:31,483 car_wb.py [line:289] WARNING:dis=2.384
+2024-06-20 17:38:31,513 car_wb.py [line:289] WARNING:dis=2.378
+2024-06-20 17:38:31,542 car_wb.py [line:289] WARNING:dis=2.347
+2024-06-20 17:38:31,574 car_wb.py [line:289] WARNING:dis=2.393
+2024-06-20 17:38:31,603 car_wb.py [line:289] WARNING:dis=2.343
+2024-06-20 17:38:31,633 car_wb.py [line:289] WARNING:dis=2.357
+2024-06-20 17:38:31,661 car_wb.py [line:289] WARNING:dis=2.368
+2024-06-20 17:38:31,690 car_wb.py [line:289] WARNING:dis=2.259
+2024-06-20 17:38:31,717 car_wb.py [line:289] WARNING:dis=1.913
+2024-06-20 17:38:31,745 car_wb.py [line:289] WARNING:dis=0.748
+2024-06-20 17:38:31,747 car_wb.py [line:296] INFO:advance ok
+2024-06-20 17:38:39,738 camera.py [line:82] ERROR:read:读取图像错误!!!!
+2024-06-20 17:38:39,755 camera.py [line:51] ERROR:摄像头/dev/cam3不存在
+2024-06-20 17:39:16,122 serial_wrap.py [line:246] INFO:ping mc602
+2024-06-20 17:39:19,241 serial_wrap.py [line:214] INFO:ping mc601
+2024-06-20 17:39:19,348 serial_wrap.py [line:116] INFO:ping:/dev/ttyUSB0 ok, controller is :mc601
+2024-06-20 17:39:19,617 vehicle_base.py [line:169] INFO:mecanum init
+2024-06-20 17:39:19,925 car_wb.py [line:70] INFO:open camera
+2024-06-20 17:39:21,210 car_wb.py [line:72] INFO:front camera success
+2024-06-20 17:39:22,494 car_wb.py [line:74] INFO:grap camera success
+2024-06-20 17:39:29,536 car_wb.py [line:322] INFO:turn right
+2024-06-20 17:39:31,558 car_wb.py [line:429] INFO:turn ok
+2024-06-20 17:39:32,067 car_wb.py [line:240] INFO:start lane_cross
+2024-06-20 17:39:35,528 car_wb.py [line:240] INFO:start lane_cross
+2024-06-20 17:39:39,581 car_wb.py [line:322] INFO:turn right
+2024-06-20 17:39:41,346 car_wb.py [line:382] INFO:lane pos ok
+2024-06-20 17:39:41,347 car_wb.py [line:429] INFO:turn ok
+2024-06-20 17:39:41,378 car_wb.py [line:289] WARNING:dis=2.126
+2024-06-20 17:39:41,379 car_wb.py [line:300] INFO:pass1
+2024-06-20 17:39:41,406 car_wb.py [line:289] WARNING:dis=2.384
+2024-06-20 17:39:41,434 car_wb.py [line:289] WARNING:dis=2.243
+2024-06-20 17:39:41,462 car_wb.py [line:289] WARNING:dis=2.333
+2024-06-20 17:39:41,490 car_wb.py [line:289] WARNING:dis=2.382
+2024-06-20 17:39:41,518 car_wb.py [line:289] WARNING:dis=2.382
+2024-06-20 17:39:41,546 car_wb.py [line:289] WARNING:dis=2.314
+2024-06-20 17:39:41,574 car_wb.py [line:289] WARNING:dis=2.26
+2024-06-20 17:39:41,602 car_wb.py [line:289] WARNING:dis=2.398
+2024-06-20 17:39:41,630 car_wb.py [line:289] WARNING:dis=2.395
+2024-06-20 17:39:41,660 car_wb.py [line:289] WARNING:dis=2.382
+2024-06-20 17:39:41,689 car_wb.py [line:289] WARNING:dis=2.378
+2024-06-20 17:39:41,720 car_wb.py [line:289] WARNING:dis=2.288
+2024-06-20 17:39:41,750 car_wb.py [line:289] WARNING:dis=2.365
+2024-06-20 17:39:41,779 car_wb.py [line:289] WARNING:dis=2.365
+2024-06-20 17:39:41,807 car_wb.py [line:289] WARNING:dis=2.373
+2024-06-20 17:39:41,834 car_wb.py [line:289] WARNING:dis=2.278
+2024-06-20 17:39:41,864 car_wb.py [line:289] WARNING:dis=2.306
+2024-06-20 17:39:41,894 car_wb.py [line:289] WARNING:dis=2.352
+2024-06-20 17:39:41,923 car_wb.py [line:289] WARNING:dis=2.461
+2024-06-20 17:39:41,953 car_wb.py [line:289] WARNING:dis=2.308
+2024-06-20 17:39:41,982 car_wb.py [line:289] WARNING:dis=2.388
+2024-06-20 17:39:42,011 car_wb.py [line:289] WARNING:dis=2.392
+2024-06-20 17:39:42,039 car_wb.py [line:289] WARNING:dis=2.355
+2024-06-20 17:39:42,066 car_wb.py [line:289] WARNING:dis=2.369
+2024-06-20 17:39:42,099 car_wb.py [line:289] WARNING:dis=2.342
+2024-06-20 17:39:42,128 car_wb.py [line:289] WARNING:dis=2.352
+2024-06-20 17:39:42,156 car_wb.py [line:289] WARNING:dis=2.368
+2024-06-20 17:39:42,184 car_wb.py [line:289] WARNING:dis=2.322
+2024-06-20 17:39:42,212 car_wb.py [line:289] WARNING:dis=2.369
+2024-06-20 17:39:42,241 car_wb.py [line:289] WARNING:dis=2.356
+2024-06-20 17:39:42,270 car_wb.py [line:289] WARNING:dis=2.318
+2024-06-20 17:39:42,298 car_wb.py [line:289] WARNING:dis=2.377
+2024-06-20 17:39:42,326 car_wb.py [line:289] WARNING:dis=2.398
+2024-06-20 17:39:42,355 car_wb.py [line:289] WARNING:dis=2.385
+2024-06-20 17:39:42,383 car_wb.py [line:289] WARNING:dis=2.336
+2024-06-20 17:39:42,412 car_wb.py [line:289] WARNING:dis=2.417
+2024-06-20 17:39:42,440 car_wb.py [line:289] WARNING:dis=2.378
+2024-06-20 17:39:42,469 car_wb.py [line:289] WARNING:dis=2.326
+2024-06-20 17:39:42,497 car_wb.py [line:289] WARNING:dis=2.306
+2024-06-20 17:39:42,526 car_wb.py [line:289] WARNING:dis=2.403
+2024-06-20 17:39:42,554 car_wb.py [line:289] WARNING:dis=2.392
+2024-06-20 17:39:42,583 car_wb.py [line:289] WARNING:dis=2.378
+2024-06-20 17:39:42,611 car_wb.py [line:289] WARNING:dis=2.322
+2024-06-20 17:39:42,639 car_wb.py [line:289] WARNING:dis=2.367
+2024-06-20 17:39:42,667 car_wb.py [line:289] WARNING:dis=2.342
+2024-06-20 17:39:42,696 car_wb.py [line:289] WARNING:dis=2.371
+2024-06-20 17:39:42,724 car_wb.py [line:289] WARNING:dis=2.333
+2024-06-20 17:39:42,752 car_wb.py [line:289] WARNING:dis=2.314
+2024-06-20 17:39:42,781 car_wb.py [line:289] WARNING:dis=2.392
+2024-06-20 17:39:42,810 car_wb.py [line:289] WARNING:dis=2.35
+2024-06-20 17:39:42,838 car_wb.py [line:289] WARNING:dis=2.39
+2024-06-20 17:39:42,865 car_wb.py [line:289] WARNING:dis=2.42
+2024-06-20 17:39:42,894 car_wb.py [line:289] WARNING:dis=2.308
+2024-06-20 17:39:42,923 car_wb.py [line:289] WARNING:dis=2.366
+2024-06-20 17:39:42,951 car_wb.py [line:289] WARNING:dis=2.324
+2024-06-20 17:39:42,983 car_wb.py [line:289] WARNING:dis=2.387
+2024-06-20 17:39:43,011 car_wb.py [line:289] WARNING:dis=2.326
+2024-06-20 17:39:43,039 car_wb.py [line:289] WARNING:dis=2.347
+2024-06-20 17:39:43,068 car_wb.py [line:289] WARNING:dis=2.396
+2024-06-20 17:39:43,098 car_wb.py [line:289] WARNING:dis=2.315
+2024-06-20 17:39:43,127 car_wb.py [line:289] WARNING:dis=2.368
+2024-06-20 17:39:43,155 car_wb.py [line:289] WARNING:dis=2.3
+2024-06-20 17:39:43,184 car_wb.py [line:289] WARNING:dis=2.368
+2024-06-20 17:39:43,212 car_wb.py [line:289] WARNING:dis=2.369
+2024-06-20 17:39:43,240 car_wb.py [line:289] WARNING:dis=2.291
+2024-06-20 17:39:43,270 car_wb.py [line:289] WARNING:dis=2.311
+2024-06-20 17:39:43,300 car_wb.py [line:289] WARNING:dis=2.386
+2024-06-20 17:39:43,330 car_wb.py [line:289] WARNING:dis=2.325
+2024-06-20 17:39:43,360 car_wb.py [line:289] WARNING:dis=2.38
+2024-06-20 17:39:43,390 car_wb.py [line:289] WARNING:dis=2.256
+2024-06-20 17:39:43,419 car_wb.py [line:289] WARNING:dis=2.331
+2024-06-20 17:39:43,449 car_wb.py [line:289] WARNING:dis=2.429
+2024-06-20 17:39:43,479 car_wb.py [line:289] WARNING:dis=2.407
+2024-06-20 17:39:43,508 car_wb.py [line:289] WARNING:dis=2.32
+2024-06-20 17:39:43,537 car_wb.py [line:289] WARNING:dis=2.018
+2024-06-20 17:39:43,565 car_wb.py [line:289] WARNING:dis=1.398
+2024-06-20 17:39:43,594 car_wb.py [line:289] WARNING:dis=0.21
+2024-06-20 17:39:43,595 car_wb.py [line:296] INFO:advance ok
+2024-06-20 17:41:36,584 serial_wrap.py [line:246] INFO:ping mc602
+2024-06-20 17:41:39,703 serial_wrap.py [line:214] INFO:ping mc601
+2024-06-20 17:41:39,811 serial_wrap.py [line:116] INFO:ping:/dev/ttyUSB0 ok, controller is :mc601
+2024-06-20 17:41:40,156 vehicle_base.py [line:169] INFO:mecanum init
+2024-06-20 17:41:40,463 car_wb.py [line:70] INFO:open camera
+2024-06-20 17:41:41,747 car_wb.py [line:72] INFO:front camera success
+2024-06-20 17:41:43,029 car_wb.py [line:74] INFO:grap camera success
+2024-06-20 17:41:47,673 car_wb.py [line:322] INFO:turn right
+2024-06-20 17:41:49,692 car_wb.py [line:429] INFO:turn ok
+2024-06-20 17:41:50,212 car_wb.py [line:240] INFO:start lane_cross
+2024-06-20 17:41:53,613 car_wb.py [line:240] INFO:start lane_cross
+2024-06-20 17:41:57,694 car_wb.py [line:267] INFO:cross dis out
+2024-06-20 17:41:57,696 car_wb.py [line:322] INFO:turn right
+2024-06-20 17:41:59,486 car_wb.py [line:382] INFO:lane pos ok
+2024-06-20 17:41:59,487 car_wb.py [line:429] INFO:turn ok
+2024-06-20 17:41:59,515 car_wb.py [line:289] WARNING:dis=2.393
+2024-06-20 17:41:59,517 car_wb.py [line:300] INFO:pass1
+2024-06-20 17:41:59,544 car_wb.py [line:289] WARNING:dis=2.398
+2024-06-20 17:41:59,570 car_wb.py [line:289] WARNING:dis=2.248
+2024-06-20 17:41:59,597 car_wb.py [line:289] WARNING:dis=2.373
+2024-06-20 17:41:59,623 car_wb.py [line:289] WARNING:dis=2.355
+2024-06-20 17:41:59,650 car_wb.py [line:289] WARNING:dis=2.376
+2024-06-20 17:41:59,676 car_wb.py [line:289] WARNING:dis=2.402
+2024-06-20 17:41:59,703 car_wb.py [line:289] WARNING:dis=2.394
+2024-06-20 17:41:59,731 car_wb.py [line:289] WARNING:dis=2.357
+2024-06-20 17:41:59,761 car_wb.py [line:289] WARNING:dis=2.31
+2024-06-20 17:41:59,791 car_wb.py [line:289] WARNING:dis=2.298
+2024-06-20 17:41:59,821 car_wb.py [line:289] WARNING:dis=2.408
+2024-06-20 17:41:59,850 car_wb.py [line:289] WARNING:dis=2.336
+2024-06-20 17:41:59,878 car_wb.py [line:289] WARNING:dis=2.402
+2024-06-20 17:41:59,906 car_wb.py [line:289] WARNING:dis=2.42
+2024-06-20 17:41:59,937 car_wb.py [line:289] WARNING:dis=2.328
+2024-06-20 17:41:59,965 car_wb.py [line:289] WARNING:dis=2.319
+2024-06-20 17:41:59,993 car_wb.py [line:289] WARNING:dis=2.458
+2024-06-20 17:42:00,022 car_wb.py [line:289] WARNING:dis=2.372
+2024-06-20 17:42:00,050 car_wb.py [line:289] WARNING:dis=2.435
+2024-06-20 17:42:00,078 car_wb.py [line:289] WARNING:dis=2.322
+2024-06-20 17:42:00,106 car_wb.py [line:289] WARNING:dis=2.36
+2024-06-20 17:42:00,134 car_wb.py [line:289] WARNING:dis=2.289
+2024-06-20 17:42:00,162 car_wb.py [line:289] WARNING:dis=2.366
+2024-06-20 17:42:00,191 car_wb.py [line:289] WARNING:dis=2.373
+2024-06-20 17:42:00,219 car_wb.py [line:289] WARNING:dis=2.424
+2024-06-20 17:42:00,247 car_wb.py [line:289] WARNING:dis=2.374
+2024-06-20 17:42:00,276 car_wb.py [line:289] WARNING:dis=2.296
+2024-06-20 17:42:00,304 car_wb.py [line:289] WARNING:dis=2.363
+2024-06-20 17:42:00,332 car_wb.py [line:289] WARNING:dis=2.399
+2024-06-20 17:42:00,361 car_wb.py [line:289] WARNING:dis=2.442
+2024-06-20 17:42:00,389 car_wb.py [line:289] WARNING:dis=2.345
+2024-06-20 17:42:00,418 car_wb.py [line:289] WARNING:dis=2.3
+2024-06-20 17:42:00,446 car_wb.py [line:289] WARNING:dis=2.396
+2024-06-20 17:42:00,474 car_wb.py [line:289] WARNING:dis=2.386
+2024-06-20 17:42:00,502 car_wb.py [line:289] WARNING:dis=2.387
+2024-06-20 17:42:00,530 car_wb.py [line:289] WARNING:dis=2.418
+2024-06-20 17:42:00,559 car_wb.py [line:289] WARNING:dis=2.385
+2024-06-20 17:42:00,587 car_wb.py [line:289] WARNING:dis=2.43
+2024-06-20 17:42:00,617 car_wb.py [line:289] WARNING:dis=2.271
+2024-06-20 17:42:00,645 car_wb.py [line:289] WARNING:dis=2.413
+2024-06-20 17:42:00,673 car_wb.py [line:289] WARNING:dis=2.376
+2024-06-20 17:42:00,701 car_wb.py [line:289] WARNING:dis=2.332
+2024-06-20 17:42:00,729 car_wb.py [line:289] WARNING:dis=2.318
+2024-06-20 17:42:00,758 car_wb.py [line:289] WARNING:dis=2.409
+2024-06-20 17:42:00,787 car_wb.py [line:289] WARNING:dis=2.377
+2024-06-20 17:42:00,819 car_wb.py [line:289] WARNING:dis=2.408
+2024-06-20 17:42:00,847 car_wb.py [line:289] WARNING:dis=2.288
+2024-06-20 17:42:00,876 car_wb.py [line:289] WARNING:dis=2.358
+2024-06-20 17:42:00,904 car_wb.py [line:289] WARNING:dis=2.396
+2024-06-20 17:42:00,932 car_wb.py [line:289] WARNING:dis=2.292
+2024-06-20 17:42:00,961 car_wb.py [line:289] WARNING:dis=2.404
+2024-06-20 17:42:00,990 car_wb.py [line:289] WARNING:dis=2.339
+2024-06-20 17:42:01,019 car_wb.py [line:289] WARNING:dis=2.282
+2024-06-20 17:42:01,047 car_wb.py [line:289] WARNING:dis=2.451
+2024-06-20 17:42:01,077 car_wb.py [line:289] WARNING:dis=2.412
+2024-06-20 17:42:01,105 car_wb.py [line:289] WARNING:dis=2.413
+2024-06-20 17:42:01,133 car_wb.py [line:289] WARNING:dis=2.324
+2024-06-20 17:42:01,161 car_wb.py [line:289] WARNING:dis=2.26
+2024-06-20 17:42:01,191 car_wb.py [line:289] WARNING:dis=2.386
+2024-06-20 17:42:01,222 car_wb.py [line:289] WARNING:dis=2.404
+2024-06-20 17:42:01,251 car_wb.py [line:289] WARNING:dis=2.336
+2024-06-20 17:42:01,281 car_wb.py [line:289] WARNING:dis=2.295
+2024-06-20 17:42:01,309 car_wb.py [line:289] WARNING:dis=2.328
+2024-06-20 17:42:01,337 car_wb.py [line:289] WARNING:dis=2.371
+2024-06-20 17:42:01,365 car_wb.py [line:289] WARNING:dis=2.364
+2024-06-20 17:42:01,394 car_wb.py [line:289] WARNING:dis=2.363
+2024-06-20 17:42:01,424 car_wb.py [line:289] WARNING:dis=2.221
+2024-06-20 17:42:01,454 car_wb.py [line:289] WARNING:dis=2.326
+2024-06-20 17:42:01,483 car_wb.py [line:289] WARNING:dis=2.288
+2024-06-20 17:42:01,512 car_wb.py [line:289] WARNING:dis=2.354
+2024-06-20 17:42:01,540 car_wb.py [line:289] WARNING:dis=2.417
+2024-06-20 17:42:01,568 car_wb.py [line:289] WARNING:dis=2.386
+2024-06-20 17:42:01,596 car_wb.py [line:289] WARNING:dis=2.372
+2024-06-20 17:42:01,626 car_wb.py [line:289] WARNING:dis=2.223
+2024-06-20 17:42:01,654 car_wb.py [line:289] WARNING:dis=2.076
+2024-06-20 17:42:01,683 car_wb.py [line:289] WARNING:dis=1.496
+2024-06-20 17:42:01,712 car_wb.py [line:289] WARNING:dis=0.216
+2024-06-20 17:42:01,713 car_wb.py [line:296] INFO:advance ok
+2024-06-20 17:42:54,329 serial_wrap.py [line:246] INFO:ping mc602
+2024-06-20 17:42:57,450 serial_wrap.py [line:214] INFO:ping mc601
+2024-06-20 17:42:57,558 serial_wrap.py [line:116] INFO:ping:/dev/ttyUSB0 ok, controller is :mc601
+2024-06-20 17:42:57,902 vehicle_base.py [line:169] INFO:mecanum init
+2024-06-20 17:42:58,208 car_wb.py [line:70] INFO:open camera
+2024-06-20 17:42:59,491 car_wb.py [line:72] INFO:front camera success
+2024-06-20 17:43:00,774 car_wb.py [line:74] INFO:grap camera success
+2024-06-20 17:43:05,456 car_wb.py [line:322] INFO:turn right
+2024-06-20 17:43:07,487 car_wb.py [line:429] INFO:turn ok
+2024-06-20 17:43:08,010 car_wb.py [line:240] INFO:start lane_cross
+2024-06-20 17:43:11,438 car_wb.py [line:240] INFO:start lane_cross
+2024-06-20 17:43:15,562 car_wb.py [line:322] INFO:turn right
+2024-06-20 17:43:17,344 car_wb.py [line:382] INFO:lane pos ok
+2024-06-20 17:43:17,345 car_wb.py [line:429] INFO:turn ok
+2024-06-20 17:43:17,374 car_wb.py [line:289] WARNING:dis=2.358
+2024-06-20 17:43:17,375 car_wb.py [line:300] INFO:pass1
+2024-06-20 17:43:17,401 car_wb.py [line:289] WARNING:dis=2.298
+2024-06-20 17:43:17,428 car_wb.py [line:289] WARNING:dis=2.333
+2024-06-20 17:43:17,456 car_wb.py [line:289] WARNING:dis=2.336
+2024-06-20 17:43:17,484 car_wb.py [line:289] WARNING:dis=2.345
+2024-06-20 17:43:17,510 car_wb.py [line:289] WARNING:dis=2.327
+2024-06-20 17:43:17,537 car_wb.py [line:289] WARNING:dis=2.385
+2024-06-20 17:43:17,564 car_wb.py [line:289] WARNING:dis=2.383
+2024-06-20 17:43:17,590 car_wb.py [line:289] WARNING:dis=2.348
+2024-06-20 17:43:17,618 car_wb.py [line:289] WARNING:dis=2.444
+2024-06-20 17:43:17,647 car_wb.py [line:289] WARNING:dis=2.328
+2024-06-20 17:43:17,675 car_wb.py [line:289] WARNING:dis=2.384
+2024-06-20 17:43:17,702 car_wb.py [line:289] WARNING:dis=2.385
+2024-06-20 17:43:17,731 car_wb.py [line:289] WARNING:dis=2.422
+2024-06-20 17:43:17,760 car_wb.py [line:289] WARNING:dis=2.37
+2024-06-20 17:43:17,788 car_wb.py [line:289] WARNING:dis=2.277
+2024-06-20 17:43:17,817 car_wb.py [line:289] WARNING:dis=2.354
+2024-06-20 17:43:17,845 car_wb.py [line:289] WARNING:dis=2.415
+2024-06-20 17:43:17,873 car_wb.py [line:289] WARNING:dis=2.382
+2024-06-20 17:43:17,902 car_wb.py [line:289] WARNING:dis=2.325
+2024-06-20 17:43:17,930 car_wb.py [line:289] WARNING:dis=2.344
+2024-06-20 17:43:17,958 car_wb.py [line:289] WARNING:dis=2.383
+2024-06-20 17:43:17,986 car_wb.py [line:289] WARNING:dis=2.286
+2024-06-20 17:43:18,015 car_wb.py [line:289] WARNING:dis=2.374
+2024-06-20 17:43:18,043 car_wb.py [line:289] WARNING:dis=2.396
+2024-06-20 17:43:18,071 car_wb.py [line:289] WARNING:dis=2.307
+2024-06-20 17:43:18,102 car_wb.py [line:289] WARNING:dis=2.364
+2024-06-20 17:43:18,131 car_wb.py [line:289] WARNING:dis=2.4
+2024-06-20 17:43:18,165 car_wb.py [line:289] WARNING:dis=2.371
+2024-06-20 17:43:18,193 car_wb.py [line:289] WARNING:dis=2.426
+2024-06-20 17:43:18,221 car_wb.py [line:289] WARNING:dis=2.333
+2024-06-20 17:43:18,250 car_wb.py [line:289] WARNING:dis=2.422
+2024-06-20 17:43:18,278 car_wb.py [line:289] WARNING:dis=2.351
+2024-06-20 17:43:18,307 car_wb.py [line:289] WARNING:dis=2.315
+2024-06-20 17:43:18,337 car_wb.py [line:289] WARNING:dis=2.327
+2024-06-20 17:43:18,366 car_wb.py [line:289] WARNING:dis=2.394
+2024-06-20 17:43:18,394 car_wb.py [line:289] WARNING:dis=2.282
+2024-06-20 17:43:18,425 car_wb.py [line:289] WARNING:dis=2.291
+2024-06-20 17:43:18,454 car_wb.py [line:289] WARNING:dis=2.344
+2024-06-20 17:43:18,483 car_wb.py [line:289] WARNING:dis=2.328
+2024-06-20 17:43:18,511 car_wb.py [line:289] WARNING:dis=2.291
+2024-06-20 17:43:18,539 car_wb.py [line:289] WARNING:dis=2.378
+2024-06-20 17:43:18,570 car_wb.py [line:289] WARNING:dis=2.392
+2024-06-20 17:43:18,599 car_wb.py [line:289] WARNING:dis=2.412
+2024-06-20 17:43:18,627 car_wb.py [line:289] WARNING:dis=2.336
+2024-06-20 17:43:18,655 car_wb.py [line:289] WARNING:dis=2.387
+2024-06-20 17:43:18,686 car_wb.py [line:289] WARNING:dis=2.387
+2024-06-20 17:43:18,716 car_wb.py [line:289] WARNING:dis=2.242
+2024-06-20 17:43:18,744 car_wb.py [line:289] WARNING:dis=2.446
+2024-06-20 17:43:18,770 car_wb.py [line:289] WARNING:dis=2.402
+2024-06-20 17:43:18,799 car_wb.py [line:289] WARNING:dis=2.262
+2024-06-20 17:43:18,827 car_wb.py [line:289] WARNING:dis=2.372
+2024-06-20 17:43:18,854 car_wb.py [line:289] WARNING:dis=2.431
+2024-06-20 17:43:18,883 car_wb.py [line:289] WARNING:dis=2.284
+2024-06-20 17:43:18,911 car_wb.py [line:289] WARNING:dis=2.403
+2024-06-20 17:43:18,941 car_wb.py [line:289] WARNING:dis=2.406
+2024-06-20 17:43:18,969 car_wb.py [line:289] WARNING:dis=2.336
+2024-06-20 17:43:18,997 car_wb.py [line:289] WARNING:dis=2.35
+2024-06-20 17:43:19,026 car_wb.py [line:289] WARNING:dis=2.381
+2024-06-20 17:43:19,053 car_wb.py [line:289] WARNING:dis=2.316
+2024-06-20 17:43:19,083 car_wb.py [line:289] WARNING:dis=2.388
+2024-06-20 17:43:19,111 car_wb.py [line:289] WARNING:dis=2.336
+2024-06-20 17:43:19,139 car_wb.py [line:289] WARNING:dis=2.364
+2024-06-20 17:43:19,169 car_wb.py [line:289] WARNING:dis=2.422
+2024-06-20 17:43:19,198 car_wb.py [line:289] WARNING:dis=2.345
+2024-06-20 17:43:19,228 car_wb.py [line:289] WARNING:dis=2.39
+2024-06-20 17:43:19,257 car_wb.py [line:289] WARNING:dis=2.401
+2024-06-20 17:43:19,286 car_wb.py [line:289] WARNING:dis=2.37
+2024-06-20 17:43:19,317 car_wb.py [line:289] WARNING:dis=2.383
+2024-06-20 17:43:19,345 car_wb.py [line:289] WARNING:dis=2.32
+2024-06-20 17:43:19,374 car_wb.py [line:289] WARNING:dis=2.33
+2024-06-20 17:43:19,402 car_wb.py [line:289] WARNING:dis=2.351
+2024-06-20 17:43:19,431 car_wb.py [line:289] WARNING:dis=2.282
+2024-06-20 17:43:19,459 car_wb.py [line:289] WARNING:dis=2.29
+2024-06-20 17:43:19,488 car_wb.py [line:289] WARNING:dis=2.368
+2024-06-20 17:43:19,517 car_wb.py [line:289] WARNING:dis=2.308
+2024-06-20 17:43:19,545 car_wb.py [line:289] WARNING:dis=2.286
+2024-06-20 17:43:19,573 car_wb.py [line:289] WARNING:dis=2.01
+2024-06-20 17:43:19,601 car_wb.py [line:289] WARNING:dis=0.838
+2024-06-20 17:43:19,602 car_wb.py [line:296] INFO:advance ok
+2024-06-20 17:44:40,500 serial_wrap.py [line:246] INFO:ping mc602
+2024-06-20 17:44:43,619 serial_wrap.py [line:214] INFO:ping mc601
+2024-06-20 17:44:43,724 serial_wrap.py [line:116] INFO:ping:/dev/ttyUSB0 ok, controller is :mc601
+2024-06-20 17:44:44,043 vehicle_base.py [line:169] INFO:mecanum init
+2024-06-20 17:44:44,357 car_wb.py [line:70] INFO:open camera
+2024-06-20 17:44:45,641 car_wb.py [line:72] INFO:front camera success
+2024-06-20 17:44:46,926 car_wb.py [line:74] INFO:grap camera success
+2024-06-20 17:44:59,361 car_wb.py [line:322] INFO:turn right
+2024-06-20 17:45:01,367 car_wb.py [line:382] INFO:lane pos ok
+2024-06-20 17:45:01,368 car_wb.py [line:429] INFO:turn ok
+2024-06-20 17:45:01,895 car_wb.py [line:240] INFO:start lane_cross
+2024-06-20 17:45:05,358 car_wb.py [line:240] INFO:start lane_cross
+2024-06-20 17:45:09,365 car_wb.py [line:322] INFO:turn right
+2024-06-20 17:45:11,368 car_wb.py [line:406] INFO:lane angle ok
+2024-06-20 17:45:11,369 car_wb.py [line:429] INFO:turn ok
+2024-06-20 17:45:11,398 car_wb.py [line:289] WARNING:dis=2.382
+2024-06-20 17:45:11,400 car_wb.py [line:300] INFO:pass1
+2024-06-20 17:45:11,427 car_wb.py [line:289] WARNING:dis=2.292
+2024-06-20 17:45:11,455 car_wb.py [line:289] WARNING:dis=2.369
+2024-06-20 17:45:11,483 car_wb.py [line:289] WARNING:dis=2.404
+2024-06-20 17:45:11,511 car_wb.py [line:289] WARNING:dis=2.339
+2024-06-20 17:45:11,543 car_wb.py [line:289] WARNING:dis=2.321
+2024-06-20 17:45:11,572 car_wb.py [line:289] WARNING:dis=2.34
+2024-06-20 17:45:11,602 car_wb.py [line:289] WARNING:dis=2.284
+2024-06-20 17:45:11,631 car_wb.py [line:289] WARNING:dis=2.374
+2024-06-20 17:45:11,660 car_wb.py [line:289] WARNING:dis=2.411
+2024-06-20 17:45:11,689 car_wb.py [line:289] WARNING:dis=2.35
+2024-06-20 17:45:11,718 car_wb.py [line:289] WARNING:dis=2.437
+2024-06-20 17:45:11,742 car_wb.py [line:289] WARNING:dis=2.384
+2024-06-20 17:45:11,770 car_wb.py [line:289] WARNING:dis=2.41
+2024-06-20 17:45:11,798 car_wb.py [line:289] WARNING:dis=2.395
+2024-06-20 17:45:11,826 car_wb.py [line:289] WARNING:dis=2.392
+2024-06-20 17:45:11,854 car_wb.py [line:289] WARNING:dis=2.291
+2024-06-20 17:45:11,882 car_wb.py [line:289] WARNING:dis=2.316
+2024-06-20 17:45:11,910 car_wb.py [line:289] WARNING:dis=2.306
+2024-06-20 17:45:11,937 car_wb.py [line:289] WARNING:dis=2.229
+2024-06-20 17:45:11,966 car_wb.py [line:289] WARNING:dis=2.352
+2024-06-20 17:45:11,994 car_wb.py [line:289] WARNING:dis=2.392
+2024-06-20 17:45:12,023 car_wb.py [line:289] WARNING:dis=2.285
+2024-06-20 17:45:12,053 car_wb.py [line:289] WARNING:dis=2.405
+2024-06-20 17:45:12,081 car_wb.py [line:289] WARNING:dis=2.362
+2024-06-20 17:45:12,109 car_wb.py [line:289] WARNING:dis=2.237
+2024-06-20 17:45:12,137 car_wb.py [line:289] WARNING:dis=2.265
+2024-06-20 17:45:12,167 car_wb.py [line:289] WARNING:dis=2.289
+2024-06-20 17:45:12,195 car_wb.py [line:289] WARNING:dis=2.284
+2024-06-20 17:45:12,223 car_wb.py [line:289] WARNING:dis=2.382
+2024-06-20 17:45:12,252 car_wb.py [line:289] WARNING:dis=2.408
+2024-06-20 17:45:12,280 car_wb.py [line:289] WARNING:dis=2.389
+2024-06-20 17:45:12,310 car_wb.py [line:289] WARNING:dis=2.352
+2024-06-20 17:45:12,337 car_wb.py [line:289] WARNING:dis=2.383
+2024-06-20 17:45:12,366 car_wb.py [line:289] WARNING:dis=2.463
+2024-06-20 17:45:12,394 car_wb.py [line:289] WARNING:dis=2.37
+2024-06-20 17:45:12,423 car_wb.py [line:289] WARNING:dis=2.373
+2024-06-20 17:45:12,452 car_wb.py [line:289] WARNING:dis=2.31
+2024-06-20 17:45:12,481 car_wb.py [line:289] WARNING:dis=2.258
+2024-06-20 17:45:12,511 car_wb.py [line:289] WARNING:dis=2.265
+2024-06-20 17:45:12,540 car_wb.py [line:289] WARNING:dis=2.38
+2024-06-20 17:45:12,570 car_wb.py [line:289] WARNING:dis=2.284
+2024-06-20 17:45:12,600 car_wb.py [line:289] WARNING:dis=2.379
+2024-06-20 17:45:12,629 car_wb.py [line:289] WARNING:dis=2.386
+2024-06-20 17:45:12,658 car_wb.py [line:289] WARNING:dis=2.324
+2024-06-20 17:45:12,688 car_wb.py [line:289] WARNING:dis=2.338
+2024-06-20 17:45:12,718 car_wb.py [line:289] WARNING:dis=2.313
+2024-06-20 17:45:12,748 car_wb.py [line:289] WARNING:dis=2.266
+2024-06-20 17:45:12,777 car_wb.py [line:289] WARNING:dis=2.331
+2024-06-20 17:45:12,809 car_wb.py [line:289] WARNING:dis=2.439
+2024-06-20 17:45:12,837 car_wb.py [line:289] WARNING:dis=2.318
+2024-06-20 17:45:12,866 car_wb.py [line:289] WARNING:dis=2.376
+2024-06-20 17:45:12,894 car_wb.py [line:289] WARNING:dis=2.38
+2024-06-20 17:45:12,923 car_wb.py [line:289] WARNING:dis=2.27
+2024-06-20 17:45:12,952 car_wb.py [line:289] WARNING:dis=2.297
+2024-06-20 17:45:12,982 car_wb.py [line:289] WARNING:dis=2.378
+2024-06-20 17:45:13,010 car_wb.py [line:289] WARNING:dis=2.37
+2024-06-20 17:45:13,038 car_wb.py [line:289] WARNING:dis=2.372
+2024-06-20 17:45:13,067 car_wb.py [line:289] WARNING:dis=2.402
+2024-06-20 17:45:13,095 car_wb.py [line:289] WARNING:dis=2.374
+2024-06-20 17:45:13,123 car_wb.py [line:289] WARNING:dis=2.332
+2024-06-20 17:45:13,149 car_wb.py [line:289] WARNING:dis=2.341
+2024-06-20 17:45:13,178 car_wb.py [line:289] WARNING:dis=2.261
+2024-06-20 17:45:13,209 car_wb.py [line:289] WARNING:dis=2.353
+2024-06-20 17:45:13,238 car_wb.py [line:289] WARNING:dis=2.325
+2024-06-20 17:45:13,266 car_wb.py [line:289] WARNING:dis=2.217
+2024-06-20 17:45:13,294 car_wb.py [line:289] WARNING:dis=2.322
+2024-06-20 17:45:13,324 car_wb.py [line:289] WARNING:dis=2.362
+2024-06-20 17:45:13,350 car_wb.py [line:289] WARNING:dis=2.268
+2024-06-20 17:45:13,379 car_wb.py [line:289] WARNING:dis=2.369
+2024-06-20 17:45:13,409 car_wb.py [line:289] WARNING:dis=2.348
+2024-06-20 17:45:13,439 car_wb.py [line:289] WARNING:dis=2.327
+2024-06-20 17:45:13,468 car_wb.py [line:289] WARNING:dis=2.332
+2024-06-20 17:45:13,498 car_wb.py [line:289] WARNING:dis=2.365
+2024-06-20 17:45:13,526 car_wb.py [line:289] WARNING:dis=2.31
+2024-06-20 17:45:13,556 car_wb.py [line:289] WARNING:dis=2.126
+2024-06-20 17:45:13,587 car_wb.py [line:289] WARNING:dis=1.318
+2024-06-20 17:45:13,617 car_wb.py [line:289] WARNING:dis=0.034
+2024-06-20 17:45:13,618 car_wb.py [line:296] INFO:advance ok
+2024-06-20 17:45:21,824 car_wb.py [line:240] INFO:start lane_cross
+2024-06-20 17:45:22,461 car_wb.py [line:320] INFO:turn left
+2024-06-20 17:45:24,433 car_wb.py [line:382] INFO:lane pos ok
+2024-06-20 17:45:24,434 car_wb.py [line:429] INFO:turn ok
+2024-06-20 17:45:24,939 car_wb.py [line:240] INFO:start lane_cross
+2024-06-20 17:45:28,883 car_wb.py [line:289] WARNING:dis=2.322
+2024-06-20 17:45:28,884 car_wb.py [line:300] INFO:pass1
+2024-06-20 17:45:28,918 car_wb.py [line:289] WARNING:dis=2.325
+2024-06-20 17:45:28,950 car_wb.py [line:289] WARNING:dis=2.363
+2024-06-20 17:45:28,978 car_wb.py [line:289] WARNING:dis=2.354
+2024-06-20 17:45:29,006 car_wb.py [line:289] WARNING:dis=2.426
+2024-06-20 17:45:29,035 car_wb.py [line:289] WARNING:dis=2.347
+2024-06-20 17:45:29,064 car_wb.py [line:289] WARNING:dis=2.408
+2024-06-20 17:45:29,092 car_wb.py [line:289] WARNING:dis=2.356
+2024-06-20 17:45:29,121 car_wb.py [line:289] WARNING:dis=2.394
+2024-06-20 17:45:29,150 car_wb.py [line:289] WARNING:dis=2.403
+2024-06-20 17:45:29,178 car_wb.py [line:289] WARNING:dis=2.387
+2024-06-20 17:45:29,205 car_wb.py [line:289] WARNING:dis=2.388
+2024-06-20 17:45:29,234 car_wb.py [line:289] WARNING:dis=2.375
+2024-06-20 17:45:29,263 car_wb.py [line:289] WARNING:dis=2.38
+2024-06-20 17:45:29,291 car_wb.py [line:289] WARNING:dis=2.358
+2024-06-20 17:45:29,319 car_wb.py [line:289] WARNING:dis=2.444
+2024-06-20 17:45:29,347 car_wb.py [line:289] WARNING:dis=2.41
+2024-06-20 17:45:29,375 car_wb.py [line:289] WARNING:dis=2.32
+2024-06-20 17:45:29,403 car_wb.py [line:289] WARNING:dis=2.312
+2024-06-20 17:45:29,431 car_wb.py [line:289] WARNING:dis=2.344
+2024-06-20 17:45:29,459 car_wb.py [line:289] WARNING:dis=2.267
+2024-06-20 17:45:29,488 car_wb.py [line:289] WARNING:dis=2.422
+2024-06-20 17:45:29,517 car_wb.py [line:289] WARNING:dis=2.362
+2024-06-20 17:45:29,545 car_wb.py [line:289] WARNING:dis=2.346
+2024-06-20 17:45:29,572 car_wb.py [line:289] WARNING:dis=2.334
+2024-06-20 17:45:29,602 car_wb.py [line:289] WARNING:dis=2.392
+2024-06-20 17:45:29,630 car_wb.py [line:289] WARNING:dis=2.388
+2024-06-20 17:45:29,658 car_wb.py [line:289] WARNING:dis=2.276
+2024-06-20 17:45:29,687 car_wb.py [line:289] WARNING:dis=2.35
+2024-06-20 17:45:29,718 car_wb.py [line:289] WARNING:dis=2.277
+2024-06-20 17:45:29,746 car_wb.py [line:289] WARNING:dis=2.218
+2024-06-20 17:45:29,775 car_wb.py [line:289] WARNING:dis=2.354
+2024-06-20 17:45:29,803 car_wb.py [line:289] WARNING:dis=2.374
+2024-06-20 17:45:29,831 car_wb.py [line:289] WARNING:dis=2.34
+2024-06-20 17:45:29,859 car_wb.py [line:289] WARNING:dis=2.348
+2024-06-20 17:45:29,889 car_wb.py [line:289] WARNING:dis=2.352
+2024-06-20 17:45:29,918 car_wb.py [line:289] WARNING:dis=2.386
+2024-06-20 17:45:29,946 car_wb.py [line:289] WARNING:dis=2.285
+2024-06-20 17:45:29,977 car_wb.py [line:289] WARNING:dis=2.362
+2024-06-20 17:45:30,005 car_wb.py [line:289] WARNING:dis=2.319
+2024-06-20 17:45:30,034 car_wb.py [line:289] WARNING:dis=2.253
+2024-06-20 17:45:30,062 car_wb.py [line:289] WARNING:dis=2.372
+2024-06-20 17:45:30,090 car_wb.py [line:289] WARNING:dis=2.372
+2024-06-20 17:45:30,119 car_wb.py [line:289] WARNING:dis=2.328
+2024-06-20 17:45:30,147 car_wb.py [line:289] WARNING:dis=2.374
+2024-06-20 17:45:30,174 car_wb.py [line:289] WARNING:dis=2.458
+2024-06-20 17:45:30,203 car_wb.py [line:289] WARNING:dis=2.383
+2024-06-20 17:45:30,234 car_wb.py [line:289] WARNING:dis=2.251
+2024-06-20 17:45:30,263 car_wb.py [line:289] WARNING:dis=2.318
+2024-06-20 17:45:30,291 car_wb.py [line:289] WARNING:dis=2.364
+2024-06-20 17:45:30,320 car_wb.py [line:289] WARNING:dis=2.438
+2024-06-20 17:45:30,349 car_wb.py [line:289] WARNING:dis=2.326
+2024-06-20 17:45:30,377 car_wb.py [line:289] WARNING:dis=2.421
+2024-06-20 17:45:30,405 car_wb.py [line:289] WARNING:dis=2.354
+2024-06-20 17:45:30,433 car_wb.py [line:289] WARNING:dis=2.22
+2024-06-20 17:45:30,462 car_wb.py [line:289] WARNING:dis=2.264
+2024-06-20 17:45:30,494 car_wb.py [line:289] WARNING:dis=2.356
+2024-06-20 17:45:30,522 car_wb.py [line:289] WARNING:dis=2.376
+2024-06-20 17:45:30,551 car_wb.py [line:289] WARNING:dis=2.367
+2024-06-20 17:45:30,579 car_wb.py [line:289] WARNING:dis=2.29
+2024-06-20 17:45:30,607 car_wb.py [line:289] WARNING:dis=2.395
+2024-06-20 17:45:30,635 car_wb.py [line:289] WARNING:dis=2.205
+2024-06-20 17:45:30,664 car_wb.py [line:289] WARNING:dis=2.268
+2024-06-20 17:45:30,692 car_wb.py [line:289] WARNING:dis=2.339
+2024-06-20 17:45:30,720 car_wb.py [line:289] WARNING:dis=2.298
+2024-06-20 17:45:30,753 car_wb.py [line:289] WARNING:dis=2.327
+2024-06-20 17:45:30,783 car_wb.py [line:289] WARNING:dis=2.354
+2024-06-20 17:45:30,812 car_wb.py [line:289] WARNING:dis=2.279
+2024-06-20 17:45:30,841 car_wb.py [line:289] WARNING:dis=2.268
+2024-06-20 17:45:30,868 car_wb.py [line:289] WARNING:dis=2.233
+2024-06-20 17:45:30,896 car_wb.py [line:289] WARNING:dis=2.348
+2024-06-20 17:45:30,924 car_wb.py [line:289] WARNING:dis=2.224
+2024-06-20 17:45:30,956 car_wb.py [line:289] WARNING:dis=2.168
+2024-06-20 17:45:30,989 car_wb.py [line:289] WARNING:dis=2.034
+2024-06-20 17:45:31,023 car_wb.py [line:289] WARNING:dis=1.802
+2024-06-20 17:45:31,059 car_wb.py [line:289] WARNING:dis=1.599
+2024-06-20 17:45:31,094 car_wb.py [line:289] WARNING:dis=1.352
+2024-06-20 17:45:31,130 car_wb.py [line:289] WARNING:dis=1.107
+2024-06-20 17:45:31,165 car_wb.py [line:289] WARNING:dis=1.018
+2024-06-20 17:45:31,200 car_wb.py [line:289] WARNING:dis=0.506
+2024-06-20 17:45:31,201 car_wb.py [line:296] INFO:advance ok
+2024-06-20 17:45:39,759 camera.py [line:82] ERROR:read:读取图像错误!!!!
+2024-06-20 17:45:39,773 camera.py [line:51] ERROR:摄像头/dev/cam3不存在
+2024-06-20 17:46:23,749 serial_wrap.py [line:246] INFO:ping mc602
+2024-06-20 17:46:26,871 serial_wrap.py [line:214] INFO:ping mc601
+2024-06-20 17:46:26,978 serial_wrap.py [line:116] INFO:ping:/dev/ttyUSB0 ok, controller is :mc601
+2024-06-20 17:46:27,323 vehicle_base.py [line:169] INFO:mecanum init
+2024-06-20 17:46:27,630 car_wb.py [line:70] INFO:open camera
+2024-06-20 17:46:28,913 car_wb.py [line:72] INFO:front camera success
+2024-06-20 17:46:30,197 car_wb.py [line:74] INFO:grap camera success
+2024-06-20 17:46:38,998 car_wb.py [line:322] INFO:turn right
+2024-06-20 17:46:41,017 car_wb.py [line:429] INFO:turn ok
+2024-06-20 17:46:41,540 car_wb.py [line:240] INFO:start lane_cross
+2024-06-20 17:46:44,861 car_wb.py [line:240] INFO:start lane_cross
+2024-06-20 17:46:48,965 car_wb.py [line:322] INFO:turn right
+2024-06-20 17:46:50,985 car_wb.py [line:406] INFO:lane angle ok
+2024-06-20 17:46:50,986 car_wb.py [line:429] INFO:turn ok
+2024-06-20 17:46:51,018 car_wb.py [line:289] WARNING:dis=2.346
+2024-06-20 17:46:51,020 car_wb.py [line:300] INFO:pass1
+2024-06-20 17:46:51,047 car_wb.py [line:289] WARNING:dis=2.398
+2024-06-20 17:46:51,076 car_wb.py [line:289] WARNING:dis=2.385
+2024-06-20 17:46:51,104 car_wb.py [line:289] WARNING:dis=2.304
+2024-06-20 17:46:51,133 car_wb.py [line:289] WARNING:dis=2.371
+2024-06-20 17:46:51,161 car_wb.py [line:289] WARNING:dis=2.377
+2024-06-20 17:46:51,191 car_wb.py [line:289] WARNING:dis=2.375
+2024-06-20 17:46:51,219 car_wb.py [line:289] WARNING:dis=2.361
+2024-06-20 17:46:51,247 car_wb.py [line:289] WARNING:dis=2.385
+2024-06-20 17:46:51,276 car_wb.py [line:289] WARNING:dis=2.297
+2024-06-20 17:46:51,304 car_wb.py [line:289] WARNING:dis=2.356
+2024-06-20 17:46:51,332 car_wb.py [line:289] WARNING:dis=2.376
+2024-06-20 17:46:51,360 car_wb.py [line:289] WARNING:dis=2.232
+2024-06-20 17:46:51,389 car_wb.py [line:289] WARNING:dis=2.38
+2024-06-20 17:46:51,417 car_wb.py [line:289] WARNING:dis=2.327
+2024-06-20 17:46:51,444 car_wb.py [line:289] WARNING:dis=2.21
+2024-06-20 17:46:51,473 car_wb.py [line:289] WARNING:dis=2.276
+2024-06-20 17:46:51,501 car_wb.py [line:289] WARNING:dis=2.296
+2024-06-20 17:46:51,529 car_wb.py [line:289] WARNING:dis=2.32
+2024-06-20 17:46:51,558 car_wb.py [line:289] WARNING:dis=2.3
+2024-06-20 17:46:51,588 car_wb.py [line:289] WARNING:dis=2.311
+2024-06-20 17:46:51,617 car_wb.py [line:289] WARNING:dis=2.423
+2024-06-20 17:46:51,650 car_wb.py [line:289] WARNING:dis=2.314
+2024-06-20 17:46:51,679 car_wb.py [line:289] WARNING:dis=2.396
+2024-06-20 17:46:51,709 car_wb.py [line:289] WARNING:dis=2.372
+2024-06-20 17:46:51,739 car_wb.py [line:289] WARNING:dis=2.35
+2024-06-20 17:46:51,769 car_wb.py [line:289] WARNING:dis=2.405
+2024-06-20 17:46:51,798 car_wb.py [line:289] WARNING:dis=2.406
+2024-06-20 17:46:51,828 car_wb.py [line:289] WARNING:dis=2.399
+2024-06-20 17:46:51,857 car_wb.py [line:289] WARNING:dis=2.36
+2024-06-20 17:46:51,885 car_wb.py [line:289] WARNING:dis=2.404
+2024-06-20 17:46:51,913 car_wb.py [line:289] WARNING:dis=2.336
+2024-06-20 17:46:51,941 car_wb.py [line:289] WARNING:dis=2.338
+2024-06-20 17:46:51,969 car_wb.py [line:289] WARNING:dis=2.376
+2024-06-20 17:46:51,998 car_wb.py [line:289] WARNING:dis=2.268
+2024-06-20 17:46:52,030 car_wb.py [line:289] WARNING:dis=2.378
+2024-06-20 17:46:52,059 car_wb.py [line:289] WARNING:dis=2.347
+2024-06-20 17:46:52,087 car_wb.py [line:289] WARNING:dis=2.294
+2024-06-20 17:46:52,115 car_wb.py [line:289] WARNING:dis=2.332
+2024-06-20 17:46:52,144 car_wb.py [line:289] WARNING:dis=2.342
+2024-06-20 17:46:52,172 car_wb.py [line:289] WARNING:dis=2.287
+2024-06-20 17:46:52,200 car_wb.py [line:289] WARNING:dis=2.32
+2024-06-20 17:46:52,229 car_wb.py [line:289] WARNING:dis=2.356
+2024-06-20 17:46:52,257 car_wb.py [line:289] WARNING:dis=2.369
+2024-06-20 17:46:52,289 car_wb.py [line:289] WARNING:dis=2.406
+2024-06-20 17:46:52,317 car_wb.py [line:289] WARNING:dis=2.378
+2024-06-20 17:46:52,345 car_wb.py [line:289] WARNING:dis=2.377
+2024-06-20 17:46:52,374 car_wb.py [line:289] WARNING:dis=2.368
+2024-06-20 17:46:52,401 car_wb.py [line:289] WARNING:dis=2.348
+2024-06-20 17:46:52,429 car_wb.py [line:289] WARNING:dis=2.408
+2024-06-20 17:46:52,458 car_wb.py [line:289] WARNING:dis=2.376
+2024-06-20 17:46:52,486 car_wb.py [line:289] WARNING:dis=2.378
+2024-06-20 17:46:52,513 car_wb.py [line:289] WARNING:dis=2.369
+2024-06-20 17:46:52,544 car_wb.py [line:289] WARNING:dis=2.356
+2024-06-20 17:46:52,573 car_wb.py [line:289] WARNING:dis=2.39
+2024-06-20 17:46:52,601 car_wb.py [line:289] WARNING:dis=2.395
+2024-06-20 17:46:52,629 car_wb.py [line:289] WARNING:dis=2.336
+2024-06-20 17:46:52,657 car_wb.py [line:289] WARNING:dis=2.372
+2024-06-20 17:46:52,686 car_wb.py [line:289] WARNING:dis=2.425
+2024-06-20 17:46:52,714 car_wb.py [line:289] WARNING:dis=2.38
+2024-06-20 17:46:52,743 car_wb.py [line:289] WARNING:dis=2.397
+2024-06-20 17:46:52,772 car_wb.py [line:289] WARNING:dis=2.372
+2024-06-20 17:46:52,803 car_wb.py [line:289] WARNING:dis=2.39
+2024-06-20 17:46:52,831 car_wb.py [line:289] WARNING:dis=2.395
+2024-06-20 17:46:52,860 car_wb.py [line:289] WARNING:dis=2.399
+2024-06-20 17:46:52,888 car_wb.py [line:289] WARNING:dis=2.394
+2024-06-20 17:46:52,917 car_wb.py [line:289] WARNING:dis=2.296
+2024-06-20 17:46:52,945 car_wb.py [line:289] WARNING:dis=2.392
+2024-06-20 17:46:52,974 car_wb.py [line:289] WARNING:dis=2.379
+2024-06-20 17:46:53,002 car_wb.py [line:289] WARNING:dis=2.43
+2024-06-20 17:46:53,030 car_wb.py [line:289] WARNING:dis=2.389
+2024-06-20 17:46:53,063 car_wb.py [line:289] WARNING:dis=2.378
+2024-06-20 17:46:53,092 car_wb.py [line:289] WARNING:dis=2.327
+2024-06-20 17:46:53,120 car_wb.py [line:289] WARNING:dis=2.425
+2024-06-20 17:46:53,149 car_wb.py [line:289] WARNING:dis=2.222
+2024-06-20 17:46:53,178 car_wb.py [line:289] WARNING:dis=1.66
+2024-06-20 17:46:53,209 car_wb.py [line:289] WARNING:dis=0.216
+2024-06-20 17:46:53,210 car_wb.py [line:296] INFO:advance ok
+2024-06-20 17:47:01,431 car_wb.py [line:240] INFO:start lane_cross
+2024-06-20 17:47:02,058 car_wb.py [line:320] INFO:turn left
+2024-06-20 17:47:04,038 car_wb.py [line:382] INFO:lane pos ok
+2024-06-20 17:47:04,040 car_wb.py [line:429] INFO:turn ok
+2024-06-20 17:47:04,553 car_wb.py [line:240] INFO:start lane_cross
+2024-06-20 17:47:08,450 car_wb.py [line:289] WARNING:dis=2.337
+2024-06-20 17:47:08,452 car_wb.py [line:300] INFO:pass1
+2024-06-20 17:47:08,485 car_wb.py [line:289] WARNING:dis=2.365
+2024-06-20 17:47:08,520 car_wb.py [line:289] WARNING:dis=2.399
+2024-06-20 17:47:08,552 car_wb.py [line:289] WARNING:dis=2.319
+2024-06-20 17:47:08,581 car_wb.py [line:289] WARNING:dis=2.386
+2024-06-20 17:47:08,609 car_wb.py [line:289] WARNING:dis=2.319
+2024-06-20 17:47:08,638 car_wb.py [line:289] WARNING:dis=2.299
+2024-06-20 17:47:08,665 car_wb.py [line:289] WARNING:dis=2.281
+2024-06-20 17:47:08,693 car_wb.py [line:289] WARNING:dis=2.428
+2024-06-20 17:47:08,721 car_wb.py [line:289] WARNING:dis=2.264
+2024-06-20 17:47:08,753 car_wb.py [line:289] WARNING:dis=2.354
+2024-06-20 17:47:08,781 car_wb.py [line:289] WARNING:dis=2.426
+2024-06-20 17:47:08,809 car_wb.py [line:289] WARNING:dis=2.23
+2024-06-20 17:47:08,839 car_wb.py [line:289] WARNING:dis=2.286
+2024-06-20 17:47:08,867 car_wb.py [line:289] WARNING:dis=2.228
+2024-06-20 17:47:08,896 car_wb.py [line:289] WARNING:dis=2.298
+2024-06-20 17:47:08,925 car_wb.py [line:289] WARNING:dis=2.32
+2024-06-20 17:47:08,953 car_wb.py [line:289] WARNING:dis=2.419
+2024-06-20 17:47:08,980 car_wb.py [line:289] WARNING:dis=2.388
+2024-06-20 17:47:09,013 car_wb.py [line:289] WARNING:dis=2.312
+2024-06-20 17:47:09,041 car_wb.py [line:289] WARNING:dis=2.392
+2024-06-20 17:47:09,069 car_wb.py [line:289] WARNING:dis=2.327
+2024-06-20 17:47:09,098 car_wb.py [line:289] WARNING:dis=2.346
+2024-06-20 17:47:09,128 car_wb.py [line:289] WARNING:dis=2.318
+2024-06-20 17:47:09,156 car_wb.py [line:289] WARNING:dis=2.351
+2024-06-20 17:47:09,184 car_wb.py [line:289] WARNING:dis=2.352
+2024-06-20 17:47:09,212 car_wb.py [line:289] WARNING:dis=2.171
+2024-06-20 17:47:09,240 car_wb.py [line:289] WARNING:dis=2.342
+2024-06-20 17:47:09,272 car_wb.py [line:289] WARNING:dis=2.33
+2024-06-20 17:47:09,301 car_wb.py [line:289] WARNING:dis=2.27
+2024-06-20 17:47:09,329 car_wb.py [line:289] WARNING:dis=2.291
+2024-06-20 17:47:09,358 car_wb.py [line:289] WARNING:dis=2.264
+2024-06-20 17:47:09,386 car_wb.py [line:289] WARNING:dis=2.16
+2024-06-20 17:47:09,413 car_wb.py [line:289] WARNING:dis=2.317
+2024-06-20 17:47:09,441 car_wb.py [line:289] WARNING:dis=2.235
+2024-06-20 17:47:09,469 car_wb.py [line:289] WARNING:dis=2.376
+2024-06-20 17:47:09,497 car_wb.py [line:289] WARNING:dis=2.177
+2024-06-20 17:47:09,529 car_wb.py [line:289] WARNING:dis=2.286
+2024-06-20 17:47:09,558 car_wb.py [line:289] WARNING:dis=2.284
+2024-06-20 17:47:09,585 car_wb.py [line:289] WARNING:dis=2.171
+2024-06-20 17:47:09,614 car_wb.py [line:289] WARNING:dis=2.35
+2024-06-20 17:47:09,641 car_wb.py [line:289] WARNING:dis=2.352
+2024-06-20 17:47:09,669 car_wb.py [line:289] WARNING:dis=2.315
+2024-06-20 17:47:09,697 car_wb.py [line:289] WARNING:dis=2.258
+2024-06-20 17:47:09,726 car_wb.py [line:289] WARNING:dis=2.219
+2024-06-20 17:47:09,755 car_wb.py [line:289] WARNING:dis=2.26
+2024-06-20 17:47:09,783 car_wb.py [line:289] WARNING:dis=2.29
+2024-06-20 17:47:09,811 car_wb.py [line:289] WARNING:dis=2.302
+2024-06-20 17:47:09,839 car_wb.py [line:289] WARNING:dis=2.159
+2024-06-20 17:47:09,868 car_wb.py [line:289] WARNING:dis=2.257
+2024-06-20 17:47:09,896 car_wb.py [line:289] WARNING:dis=2.258
+2024-06-20 17:47:09,924 car_wb.py [line:289] WARNING:dis=2.256
+2024-06-20 17:47:09,952 car_wb.py [line:289] WARNING:dis=2.294
+2024-06-20 17:47:09,982 car_wb.py [line:289] WARNING:dis=2.314
+2024-06-20 17:47:10,009 car_wb.py [line:289] WARNING:dis=2.235
+2024-06-20 17:47:10,038 car_wb.py [line:289] WARNING:dis=2.298
+2024-06-20 17:47:10,066 car_wb.py [line:289] WARNING:dis=2.234
+2024-06-20 17:47:10,093 car_wb.py [line:289] WARNING:dis=2.29
+2024-06-20 17:47:10,122 car_wb.py [line:289] WARNING:dis=2.324
+2024-06-20 17:47:10,151 car_wb.py [line:289] WARNING:dis=2.362
+2024-06-20 17:47:10,179 car_wb.py [line:289] WARNING:dis=2.38
+2024-06-20 17:47:10,207 car_wb.py [line:289] WARNING:dis=2.294
+2024-06-20 17:47:10,236 car_wb.py [line:289] WARNING:dis=2.238
+2024-06-20 17:47:10,264 car_wb.py [line:289] WARNING:dis=2.316
+2024-06-20 17:47:10,292 car_wb.py [line:289] WARNING:dis=2.255
+2024-06-20 17:47:10,320 car_wb.py [line:289] WARNING:dis=2.237
+2024-06-20 17:47:10,349 car_wb.py [line:289] WARNING:dis=2.27
+2024-06-20 17:47:10,377 car_wb.py [line:289] WARNING:dis=2.172
+2024-06-20 17:47:10,409 car_wb.py [line:289] WARNING:dis=2.292
+2024-06-20 17:47:10,438 car_wb.py [line:289] WARNING:dis=2.29
+2024-06-20 17:47:10,467 car_wb.py [line:289] WARNING:dis=2.068
+2024-06-20 17:47:10,495 car_wb.py [line:289] WARNING:dis=2.236
+2024-06-20 17:47:10,523 car_wb.py [line:289] WARNING:dis=2.184
+2024-06-20 17:47:10,555 car_wb.py [line:289] WARNING:dis=2.146
+2024-06-20 17:47:10,586 car_wb.py [line:289] WARNING:dis=2.034
+2024-06-20 17:47:10,620 car_wb.py [line:289] WARNING:dis=1.879
+2024-06-20 17:47:10,652 car_wb.py [line:289] WARNING:dis=1.786
+2024-06-20 17:47:10,686 car_wb.py [line:289] WARNING:dis=1.376
+2024-06-20 17:47:10,720 car_wb.py [line:289] WARNING:dis=1.294
+2024-06-20 17:47:10,754 car_wb.py [line:289] WARNING:dis=0.994
+2024-06-20 17:47:10,791 car_wb.py [line:289] WARNING:dis=0.63
+2024-06-20 17:47:10,792 car_wb.py [line:296] INFO:advance ok
+2024-06-20 17:51:20,803 camera.py [line:51] ERROR:摄像头/dev/cam0不存在
+2024-06-20 17:51:21,806 camera.py [line:51] ERROR:摄像头/dev/cam0不存在
+2024-06-20 17:51:22,809 camera.py [line:51] ERROR:摄像头/dev/cam0不存在
+2024-06-20 17:51:23,812 camera.py [line:51] ERROR:摄像头/dev/cam0不存在
+2024-06-20 17:51:24,816 camera.py [line:51] ERROR:摄像头/dev/cam0不存在
+2024-06-20 19:34:04,188 serial_wrap.py [line:246] INFO:ping mc602
+2024-06-20 19:34:07,307 serial_wrap.py [line:214] INFO:ping mc601
+2024-06-20 19:34:07,415 serial_wrap.py [line:116] INFO:ping:/dev/ttyUSB0 ok, controller is :mc601
+2024-06-20 19:34:07,761 vehicle_base.py [line:169] INFO:mecanum init
+2024-06-20 19:34:08,068 car_wb.py [line:70] INFO:open camera
+2024-06-20 19:34:09,352 car_wb.py [line:72] INFO:front camera success
+2024-06-20 19:34:10,633 car_wb.py [line:74] INFO:grap camera success
+2024-06-20 19:34:19,309 car_wb.py [line:322] INFO:turn right
+2024-06-20 19:34:21,329 car_wb.py [line:429] INFO:turn ok
+2024-06-20 19:34:21,838 car_wb.py [line:240] INFO:start lane_cross
+2024-06-20 19:34:25,282 car_wb.py [line:240] INFO:start lane_cross
+2024-06-20 19:34:29,416 car_wb.py [line:322] INFO:turn right
+2024-06-20 19:34:31,419 car_wb.py [line:429] INFO:turn ok
+2024-06-20 19:34:31,448 car_wb.py [line:289] WARNING:dis=2.222
+2024-06-20 19:34:31,449 car_wb.py [line:300] INFO:pass1
+2024-06-20 19:34:31,478 car_wb.py [line:289] WARNING:dis=2.231
+2024-06-20 19:34:31,507 car_wb.py [line:289] WARNING:dis=2.292
+2024-06-20 19:34:31,535 car_wb.py [line:289] WARNING:dis=2.304
+2024-06-20 19:34:31,564 car_wb.py [line:289] WARNING:dis=2.314
+2024-06-20 19:34:31,596 car_wb.py [line:289] WARNING:dis=2.333
+2024-06-20 19:34:31,625 car_wb.py [line:289] WARNING:dis=2.376
+2024-06-20 19:34:31,654 car_wb.py [line:289] WARNING:dis=2.375
+2024-06-20 19:34:31,684 car_wb.py [line:289] WARNING:dis=2.372
+2024-06-20 19:34:31,713 car_wb.py [line:289] WARNING:dis=2.325
+2024-06-20 19:34:31,743 car_wb.py [line:289] WARNING:dis=2.416
+2024-06-20 19:34:31,773 car_wb.py [line:289] WARNING:dis=2.371
+2024-06-20 19:34:31,802 car_wb.py [line:289] WARNING:dis=2.407
+2024-06-20 19:34:31,832 car_wb.py [line:289] WARNING:dis=2.321
+2024-06-20 19:34:31,861 car_wb.py [line:289] WARNING:dis=2.278
+2024-06-20 19:34:31,890 car_wb.py [line:289] WARNING:dis=2.293
+2024-06-20 19:34:31,919 car_wb.py [line:289] WARNING:dis=2.215
+2024-06-20 19:34:31,947 car_wb.py [line:289] WARNING:dis=2.28
+2024-06-20 19:34:31,977 car_wb.py [line:289] WARNING:dis=2.28
+2024-06-20 19:34:32,007 car_wb.py [line:289] WARNING:dis=2.256
+2024-06-20 19:34:32,037 car_wb.py [line:289] WARNING:dis=2.313
+2024-06-20 19:34:32,065 car_wb.py [line:289] WARNING:dis=2.325
+2024-06-20 19:34:32,093 car_wb.py [line:289] WARNING:dis=2.318
+2024-06-20 19:34:32,121 car_wb.py [line:289] WARNING:dis=2.316
+2024-06-20 19:34:32,149 car_wb.py [line:289] WARNING:dis=2.216
+2024-06-20 19:34:32,178 car_wb.py [line:289] WARNING:dis=2.319
+2024-06-20 19:34:32,207 car_wb.py [line:289] WARNING:dis=2.408
+2024-06-20 19:34:32,235 car_wb.py [line:289] WARNING:dis=2.352
+2024-06-20 19:34:32,264 car_wb.py [line:289] WARNING:dis=2.456
+2024-06-20 19:34:32,293 car_wb.py [line:289] WARNING:dis=2.403
+2024-06-20 19:34:32,321 car_wb.py [line:289] WARNING:dis=2.394
+2024-06-20 19:34:32,353 car_wb.py [line:289] WARNING:dis=2.365
+2024-06-20 19:34:32,382 car_wb.py [line:289] WARNING:dis=2.438
+2024-06-20 19:34:32,411 car_wb.py [line:289] WARNING:dis=2.364
+2024-06-20 19:34:32,440 car_wb.py [line:289] WARNING:dis=2.404
+2024-06-20 19:34:32,468 car_wb.py [line:289] WARNING:dis=2.336
+2024-06-20 19:34:32,497 car_wb.py [line:289] WARNING:dis=2.384
+2024-06-20 19:34:32,524 car_wb.py [line:289] WARNING:dis=2.401
+2024-06-20 19:34:32,553 car_wb.py [line:289] WARNING:dis=2.294
+2024-06-20 19:34:32,582 car_wb.py [line:289] WARNING:dis=2.448
+2024-06-20 19:34:32,610 car_wb.py [line:289] WARNING:dis=2.375
+2024-06-20 19:34:32,639 car_wb.py [line:289] WARNING:dis=2.309
+2024-06-20 19:34:32,668 car_wb.py [line:289] WARNING:dis=2.396
+2024-06-20 19:34:32,697 car_wb.py [line:289] WARNING:dis=2.41
+2024-06-20 19:34:32,727 car_wb.py [line:289] WARNING:dis=2.404
+2024-06-20 19:34:32,756 car_wb.py [line:289] WARNING:dis=2.447
+2024-06-20 19:34:32,784 car_wb.py [line:289] WARNING:dis=2.397
+2024-06-20 19:34:32,813 car_wb.py [line:289] WARNING:dis=2.402
+2024-06-20 19:34:32,841 car_wb.py [line:289] WARNING:dis=2.378
+2024-06-20 19:34:32,869 car_wb.py [line:289] WARNING:dis=2.406
+2024-06-20 19:34:32,897 car_wb.py [line:289] WARNING:dis=2.392
+2024-06-20 19:34:32,925 car_wb.py [line:289] WARNING:dis=2.371
+2024-06-20 19:34:32,954 car_wb.py [line:289] WARNING:dis=2.32
+2024-06-20 19:34:32,985 car_wb.py [line:289] WARNING:dis=2.352
+2024-06-20 19:34:33,014 car_wb.py [line:289] WARNING:dis=2.436
+2024-06-20 19:34:33,042 car_wb.py [line:289] WARNING:dis=2.345
+2024-06-20 19:34:33,071 car_wb.py [line:289] WARNING:dis=2.402
+2024-06-20 19:34:33,099 car_wb.py [line:289] WARNING:dis=2.393
+2024-06-20 19:34:33,128 car_wb.py [line:289] WARNING:dis=2.365
+2024-06-20 19:34:33,156 car_wb.py [line:289] WARNING:dis=2.372
+2024-06-20 19:34:33,184 car_wb.py [line:289] WARNING:dis=2.315
+2024-06-20 19:34:33,213 car_wb.py [line:289] WARNING:dis=2.427
+2024-06-20 19:34:33,245 car_wb.py [line:289] WARNING:dis=2.401
+2024-06-20 19:34:33,273 car_wb.py [line:289] WARNING:dis=2.35
+2024-06-20 19:34:33,301 car_wb.py [line:289] WARNING:dis=2.377
+2024-06-20 19:34:33,330 car_wb.py [line:289] WARNING:dis=2.366
+2024-06-20 19:34:33,357 car_wb.py [line:289] WARNING:dis=2.342
+2024-06-20 19:34:33,387 car_wb.py [line:289] WARNING:dis=2.387
+2024-06-20 19:34:33,416 car_wb.py [line:289] WARNING:dis=2.384
+2024-06-20 19:34:33,444 car_wb.py [line:289] WARNING:dis=2.36
+2024-06-20 19:34:33,473 car_wb.py [line:289] WARNING:dis=2.348
+2024-06-20 19:34:33,505 car_wb.py [line:289] WARNING:dis=2.277
+2024-06-20 19:34:33,534 car_wb.py [line:289] WARNING:dis=2.353
+2024-06-20 19:34:33,563 car_wb.py [line:289] WARNING:dis=2.39
+2024-06-20 19:34:33,591 car_wb.py [line:289] WARNING:dis=2.267
+2024-06-20 19:34:33,619 car_wb.py [line:289] WARNING:dis=2.084
+2024-06-20 19:34:33,648 car_wb.py [line:289] WARNING:dis=1.052
+2024-06-20 19:34:33,677 car_wb.py [line:289] WARNING:dis=0.022
+2024-06-20 19:34:33,678 car_wb.py [line:296] INFO:advance ok
+2024-06-20 19:34:41,891 car_wb.py [line:240] INFO:start lane_cross
+2024-06-20 19:34:42,551 car_wb.py [line:320] INFO:turn left
+2024-06-20 19:34:44,561 car_wb.py [line:382] INFO:lane pos ok
+2024-06-20 19:34:44,562 car_wb.py [line:429] INFO:turn ok
+2024-06-20 19:34:45,067 car_wb.py [line:240] INFO:start lane_cross
+2024-06-20 19:34:49,017 car_wb.py [line:289] WARNING:dis=2.408
+2024-06-20 19:34:49,018 car_wb.py [line:300] INFO:pass1
+2024-06-20 19:34:49,054 car_wb.py [line:289] WARNING:dis=2.26
+2024-06-20 19:34:49,090 car_wb.py [line:289] WARNING:dis=2.376
+2024-06-20 19:34:49,118 car_wb.py [line:289] WARNING:dis=2.425
+2024-06-20 19:34:49,144 car_wb.py [line:289] WARNING:dis=2.244
+2024-06-20 19:34:49,172 car_wb.py [line:289] WARNING:dis=2.416
+2024-06-20 19:34:49,200 car_wb.py [line:289] WARNING:dis=2.375
+2024-06-20 19:34:49,229 car_wb.py [line:289] WARNING:dis=2.362
+2024-06-20 19:34:49,257 car_wb.py [line:289] WARNING:dis=2.361
+2024-06-20 19:34:49,287 car_wb.py [line:289] WARNING:dis=2.348
+2024-06-20 19:34:49,316 car_wb.py [line:289] WARNING:dis=2.381
+2024-06-20 19:34:49,347 car_wb.py [line:289] WARNING:dis=2.406
+2024-06-20 19:34:49,376 car_wb.py [line:289] WARNING:dis=2.318
+2024-06-20 19:34:49,407 car_wb.py [line:289] WARNING:dis=2.319
+2024-06-20 19:34:49,437 car_wb.py [line:289] WARNING:dis=2.227
+2024-06-20 19:34:49,466 car_wb.py [line:289] WARNING:dis=2.383
+2024-06-20 19:34:49,496 car_wb.py [line:289] WARNING:dis=2.412
+2024-06-20 19:34:49,524 car_wb.py [line:289] WARNING:dis=2.244
+2024-06-20 19:34:49,552 car_wb.py [line:289] WARNING:dis=2.358
+2024-06-20 19:34:49,580 car_wb.py [line:289] WARNING:dis=2.338
+2024-06-20 19:34:49,608 car_wb.py [line:289] WARNING:dis=2.332
+2024-06-20 19:34:49,637 car_wb.py [line:289] WARNING:dis=2.35
+2024-06-20 19:34:49,665 car_wb.py [line:289] WARNING:dis=2.357
+2024-06-20 19:34:49,693 car_wb.py [line:289] WARNING:dis=2.334
+2024-06-20 19:34:49,721 car_wb.py [line:289] WARNING:dis=2.126
+2024-06-20 19:34:49,750 car_wb.py [line:289] WARNING:dis=2.255
+2024-06-20 19:34:49,778 car_wb.py [line:289] WARNING:dis=2.334
+2024-06-20 19:34:49,807 car_wb.py [line:289] WARNING:dis=2.404
+2024-06-20 19:34:49,835 car_wb.py [line:289] WARNING:dis=2.311
+2024-06-20 19:34:49,864 car_wb.py [line:289] WARNING:dis=2.347
+2024-06-20 19:34:49,892 car_wb.py [line:289] WARNING:dis=2.31
+2024-06-20 19:34:49,920 car_wb.py [line:289] WARNING:dis=2.2
+2024-06-20 19:34:49,949 car_wb.py [line:289] WARNING:dis=2.315
+2024-06-20 19:34:49,976 car_wb.py [line:289] WARNING:dis=2.351
+2024-06-20 19:34:50,006 car_wb.py [line:289] WARNING:dis=2.346
+2024-06-20 19:34:50,034 car_wb.py [line:289] WARNING:dis=2.334
+2024-06-20 19:34:50,064 car_wb.py [line:289] WARNING:dis=2.329
+2024-06-20 19:34:50,091 car_wb.py [line:289] WARNING:dis=2.383
+2024-06-20 19:34:50,119 car_wb.py [line:289] WARNING:dis=2.367
+2024-06-20 19:34:50,149 car_wb.py [line:289] WARNING:dis=2.353
+2024-06-20 19:34:50,177 car_wb.py [line:289] WARNING:dis=2.268
+2024-06-20 19:34:50,206 car_wb.py [line:289] WARNING:dis=2.278
+2024-06-20 19:34:50,233 car_wb.py [line:289] WARNING:dis=2.306
+2024-06-20 19:34:50,265 car_wb.py [line:289] WARNING:dis=2.388
+2024-06-20 19:34:50,293 car_wb.py [line:289] WARNING:dis=2.376
+2024-06-20 19:34:50,324 car_wb.py [line:289] WARNING:dis=2.314
+2024-06-20 19:34:50,354 car_wb.py [line:289] WARNING:dis=2.398
+2024-06-20 19:34:50,384 car_wb.py [line:289] WARNING:dis=2.376
+2024-06-20 19:34:50,413 car_wb.py [line:289] WARNING:dis=2.394
+2024-06-20 19:34:50,442 car_wb.py [line:289] WARNING:dis=2.196
+2024-06-20 19:34:50,472 car_wb.py [line:289] WARNING:dis=2.314
+2024-06-20 19:34:50,501 car_wb.py [line:289] WARNING:dis=2.1
+2024-06-20 19:34:50,530 car_wb.py [line:289] WARNING:dis=2.378
+2024-06-20 19:34:50,561 car_wb.py [line:289] WARNING:dis=2.317
+2024-06-20 19:34:50,590 car_wb.py [line:289] WARNING:dis=2.316
+2024-06-20 19:34:50,619 car_wb.py [line:289] WARNING:dis=2.357
+2024-06-20 19:34:50,649 car_wb.py [line:289] WARNING:dis=2.298
+2024-06-20 19:34:50,677 car_wb.py [line:289] WARNING:dis=2.384
+2024-06-20 19:34:50,706 car_wb.py [line:289] WARNING:dis=2.383
+2024-06-20 19:34:50,734 car_wb.py [line:289] WARNING:dis=2.36
+2024-06-20 19:34:50,762 car_wb.py [line:289] WARNING:dis=1.982
+2024-06-20 19:34:50,790 car_wb.py [line:289] WARNING:dis=2.373
+2024-06-20 19:34:50,818 car_wb.py [line:289] WARNING:dis=2.258
+2024-06-20 19:34:50,847 car_wb.py [line:289] WARNING:dis=2.285
+2024-06-20 19:34:50,876 car_wb.py [line:289] WARNING:dis=2.322
+2024-06-20 19:34:50,906 car_wb.py [line:289] WARNING:dis=2.318
+2024-06-20 19:34:50,937 car_wb.py [line:289] WARNING:dis=2.324
+2024-06-20 19:34:50,965 car_wb.py [line:289] WARNING:dis=2.286
+2024-06-20 19:34:50,996 car_wb.py [line:289] WARNING:dis=2.259
+2024-06-20 19:34:51,028 car_wb.py [line:289] WARNING:dis=2.29
+2024-06-20 19:34:51,060 car_wb.py [line:289] WARNING:dis=2.214
+2024-06-20 19:34:51,093 car_wb.py [line:289] WARNING:dis=2.216
+2024-06-20 19:34:51,128 car_wb.py [line:289] WARNING:dis=1.985
+2024-06-20 19:34:51,161 car_wb.py [line:289] WARNING:dis=1.87
+2024-06-20 19:34:51,196 car_wb.py [line:289] WARNING:dis=1.841
+2024-06-20 19:34:51,231 car_wb.py [line:289] WARNING:dis=1.649
+2024-06-20 19:34:51,265 car_wb.py [line:289] WARNING:dis=1.478
+2024-06-20 19:34:51,299 car_wb.py [line:289] WARNING:dis=1.162
+2024-06-20 19:34:51,333 car_wb.py [line:289] WARNING:dis=1.102
+2024-06-20 19:34:51,368 car_wb.py [line:289] WARNING:dis=0.826
+2024-06-20 19:34:51,369 car_wb.py [line:296] INFO:advance ok
+2024-06-20 19:35:03,678 car_wb.py [line:240] INFO:start lane_cross
+2024-06-20 19:35:04,878 car_wb.py [line:289] WARNING:dis=2.291
+2024-06-20 19:35:04,879 car_wb.py [line:300] INFO:pass1
+2024-06-20 19:35:04,918 car_wb.py [line:289] WARNING:dis=2.163
+2024-06-20 19:35:04,953 car_wb.py [line:289] WARNING:dis=2.282
+2024-06-20 19:35:04,982 car_wb.py [line:289] WARNING:dis=2.25
+2024-06-20 19:35:05,011 car_wb.py [line:289] WARNING:dis=2.356
+2024-06-20 19:35:05,040 car_wb.py [line:289] WARNING:dis=2.491
+2024-06-20 19:35:05,069 car_wb.py [line:289] WARNING:dis=2.339
+2024-06-20 19:35:05,097 car_wb.py [line:289] WARNING:dis=2.336
+2024-06-20 19:35:05,125 car_wb.py [line:289] WARNING:dis=2.354
+2024-06-20 19:35:05,154 car_wb.py [line:289] WARNING:dis=2.446
+2024-06-20 19:35:05,183 car_wb.py [line:289] WARNING:dis=2.474
+2024-06-20 19:35:05,211 car_wb.py [line:289] WARNING:dis=2.416
+2024-06-20 19:35:05,239 car_wb.py [line:289] WARNING:dis=2.415
+2024-06-20 19:35:05,269 car_wb.py [line:289] WARNING:dis=2.272
+2024-06-20 19:35:05,298 car_wb.py [line:289] WARNING:dis=2.394
+2024-06-20 19:35:05,328 car_wb.py [line:289] WARNING:dis=2.376
+2024-06-20 19:35:05,356 car_wb.py [line:289] WARNING:dis=2.288
+2024-06-20 19:35:05,384 car_wb.py [line:289] WARNING:dis=2.228
+2024-06-20 19:35:05,413 car_wb.py [line:289] WARNING:dis=2.156
+2024-06-20 19:35:05,442 car_wb.py [line:289] WARNING:dis=2.347
+2024-06-20 19:35:05,471 car_wb.py [line:289] WARNING:dis=2.456
+2024-06-20 19:35:05,499 car_wb.py [line:289] WARNING:dis=2.368
+2024-06-20 19:35:05,528 car_wb.py [line:289] WARNING:dis=2.335
+2024-06-20 19:35:05,560 car_wb.py [line:289] WARNING:dis=2.288
+2024-06-20 19:35:05,588 car_wb.py [line:289] WARNING:dis=2.378
+2024-06-20 19:35:05,617 car_wb.py [line:289] WARNING:dis=2.373
+2024-06-20 19:35:05,646 car_wb.py [line:289] WARNING:dis=2.408
+2024-06-20 19:35:05,675 car_wb.py [line:289] WARNING:dis=2.38
+2024-06-20 19:35:05,703 car_wb.py [line:289] WARNING:dis=2.236
+2024-06-20 19:35:05,732 car_wb.py [line:289] WARNING:dis=2.252
+2024-06-20 19:35:05,760 car_wb.py [line:289] WARNING:dis=2.24
+2024-06-20 19:35:05,788 car_wb.py [line:289] WARNING:dis=2.215
+2024-06-20 19:35:05,817 car_wb.py [line:289] WARNING:dis=2.134
+2024-06-20 19:35:05,846 car_wb.py [line:289] WARNING:dis=2.133
+2024-06-20 19:35:05,874 car_wb.py [line:289] WARNING:dis=2.157
+2024-06-20 19:35:05,902 car_wb.py [line:289] WARNING:dis=2.103
+2024-06-20 19:35:05,930 car_wb.py [line:289] WARNING:dis=2.206
+2024-06-20 19:35:05,959 car_wb.py [line:289] WARNING:dis=2.235
+2024-06-20 19:35:05,987 car_wb.py [line:289] WARNING:dis=2.238
+2024-06-20 19:35:06,016 car_wb.py [line:289] WARNING:dis=2.271
+2024-06-20 19:35:06,044 car_wb.py [line:289] WARNING:dis=2.336
+2024-06-20 19:35:06,073 car_wb.py [line:289] WARNING:dis=2.375
+2024-06-20 19:35:06,101 car_wb.py [line:289] WARNING:dis=2.422
+2024-06-20 19:35:06,129 car_wb.py [line:289] WARNING:dis=2.351
+2024-06-20 19:35:06,156 car_wb.py [line:289] WARNING:dis=2.342
+2024-06-20 19:35:06,185 car_wb.py [line:289] WARNING:dis=2.298
+2024-06-20 19:35:06,216 car_wb.py [line:289] WARNING:dis=2.174
+2024-06-20 19:35:06,245 car_wb.py [line:289] WARNING:dis=2.328
+2024-06-20 19:35:06,275 car_wb.py [line:289] WARNING:dis=2.427
+2024-06-20 19:35:06,305 car_wb.py [line:289] WARNING:dis=2.34
+2024-06-20 19:35:06,334 car_wb.py [line:289] WARNING:dis=2.434
+2024-06-20 19:35:06,363 car_wb.py [line:289] WARNING:dis=2.356
+2024-06-20 19:35:06,393 car_wb.py [line:289] WARNING:dis=2.321
+2024-06-20 19:35:06,422 car_wb.py [line:289] WARNING:dis=2.322
+2024-06-20 19:35:06,451 car_wb.py [line:289] WARNING:dis=2.093
+2024-06-20 19:35:06,479 car_wb.py [line:289] WARNING:dis=2.276
+2024-06-20 19:35:06,507 car_wb.py [line:289] WARNING:dis=2.12
+2024-06-20 19:35:06,536 car_wb.py [line:289] WARNING:dis=2.168
+2024-06-20 19:35:06,564 car_wb.py [line:289] WARNING:dis=2.167
+2024-06-20 19:35:06,597 car_wb.py [line:289] WARNING:dis=2.112
+2024-06-20 19:35:06,633 car_wb.py [line:289] WARNING:dis=2.203
+2024-06-20 19:35:06,666 car_wb.py [line:289] WARNING:dis=2.228
+2024-06-20 19:35:06,705 car_wb.py [line:289] WARNING:dis=2.358
+2024-06-20 19:35:06,741 car_wb.py [line:289] WARNING:dis=2.244
+2024-06-20 19:35:06,777 car_wb.py [line:289] WARNING:dis=2.382
+2024-06-20 19:35:06,813 car_wb.py [line:289] WARNING:dis=2.361
+2024-06-20 19:35:06,850 car_wb.py [line:289] WARNING:dis=2.356
+2024-06-20 19:35:06,887 car_wb.py [line:289] WARNING:dis=2.342
+2024-06-20 19:35:06,922 car_wb.py [line:289] WARNING:dis=2.218
+2024-06-20 19:35:06,962 car_wb.py [line:289] WARNING:dis=2.202
+2024-06-20 19:35:06,997 car_wb.py [line:289] WARNING:dis=2.245
+2024-06-20 19:35:07,032 car_wb.py [line:289] WARNING:dis=2.316
+2024-06-20 19:35:07,070 car_wb.py [line:289] WARNING:dis=2.44
+2024-06-20 19:35:07,104 car_wb.py [line:289] WARNING:dis=2.357
+2024-06-20 19:35:07,139 car_wb.py [line:289] WARNING:dis=2.256
+2024-06-20 19:35:07,175 car_wb.py [line:289] WARNING:dis=2.108
+2024-06-20 19:35:07,210 car_wb.py [line:289] WARNING:dis=1.932
+2024-06-20 19:35:07,247 car_wb.py [line:289] WARNING:dis=1.112
+2024-06-20 19:35:07,284 car_wb.py [line:289] WARNING:dis=0.288
+2024-06-20 19:35:07,285 car_wb.py [line:296] INFO:advance ok
+2024-06-20 19:35:39,838 car_wb.py [line:322] INFO:turn right
+2024-06-20 19:35:41,842 car_wb.py [line:429] INFO:turn ok
+2024-06-20 19:35:54,001 car_wb.py [line:240] INFO:start lane_cross
+2024-06-20 19:35:56,196 car_wb.py [line:322] INFO:turn right
+2024-06-20 19:35:57,216 car_wb.py [line:382] INFO:lane pos ok
+2024-06-20 19:35:57,217 car_wb.py [line:429] INFO:turn ok
+2024-06-20 19:35:57,737 car_wb.py [line:240] INFO:start lane_cross
+2024-06-20 19:35:59,639 car_wb.py [line:322] INFO:turn right
+2024-06-20 19:36:00,627 car_wb.py [line:382] INFO:lane pos ok
+2024-06-20 19:36:00,630 car_wb.py [line:429] INFO:turn ok
+2024-06-20 19:36:01,660 car_wb.py [line:289] WARNING:dis=2.284
+2024-06-20 19:36:01,662 car_wb.py [line:300] INFO:pass1
+2024-06-20 19:36:01,689 car_wb.py [line:289] WARNING:dis=2.328
+2024-06-20 19:36:01,718 car_wb.py [line:289] WARNING:dis=2.348
+2024-06-20 19:36:01,745 car_wb.py [line:289] WARNING:dis=2.246
+2024-06-20 19:36:01,773 car_wb.py [line:289] WARNING:dis=2.317
+2024-06-20 19:36:01,801 car_wb.py [line:289] WARNING:dis=2.217
+2024-06-20 19:36:01,831 car_wb.py [line:289] WARNING:dis=2.304
+2024-06-20 19:36:01,860 car_wb.py [line:289] WARNING:dis=2.325
+2024-06-20 19:36:01,888 car_wb.py [line:289] WARNING:dis=2.326
+2024-06-20 19:36:01,917 car_wb.py [line:289] WARNING:dis=2.361
+2024-06-20 19:36:01,945 car_wb.py [line:289] WARNING:dis=2.275
+2024-06-20 19:36:01,973 car_wb.py [line:289] WARNING:dis=2.28
+2024-06-20 19:36:02,001 car_wb.py [line:289] WARNING:dis=2.272
+2024-06-20 19:36:02,029 car_wb.py [line:289] WARNING:dis=2.26
+2024-06-20 19:36:02,057 car_wb.py [line:289] WARNING:dis=2.258
+2024-06-20 19:36:02,086 car_wb.py [line:289] WARNING:dis=2.24
+2024-06-20 19:36:02,114 car_wb.py [line:289] WARNING:dis=2.342
+2024-06-20 19:36:02,141 car_wb.py [line:289] WARNING:dis=2.346
+2024-06-20 19:36:02,170 car_wb.py [line:289] WARNING:dis=2.318
+2024-06-20 19:36:02,199 car_wb.py [line:289] WARNING:dis=2.342
+2024-06-20 19:36:02,228 car_wb.py [line:289] WARNING:dis=2.331
+2024-06-20 19:36:02,257 car_wb.py [line:289] WARNING:dis=2.3
+2024-06-20 19:36:02,285 car_wb.py [line:289] WARNING:dis=2.288
+2024-06-20 19:36:02,313 car_wb.py [line:289] WARNING:dis=2.338
+2024-06-20 19:36:02,346 car_wb.py [line:289] WARNING:dis=2.365
+2024-06-20 19:36:02,381 car_wb.py [line:289] WARNING:dis=2.29
+2024-06-20 19:36:02,414 car_wb.py [line:289] WARNING:dis=2.359
+2024-06-20 19:36:02,448 car_wb.py [line:289] WARNING:dis=2.361
+2024-06-20 19:36:02,482 car_wb.py [line:289] WARNING:dis=2.348
+2024-06-20 19:36:02,516 car_wb.py [line:289] WARNING:dis=2.295
+2024-06-20 19:36:02,549 car_wb.py [line:289] WARNING:dis=2.276
+2024-06-20 19:36:02,587 car_wb.py [line:289] WARNING:dis=2.359
+2024-06-20 19:36:02,621 car_wb.py [line:289] WARNING:dis=2.301
+2024-06-20 19:36:02,657 car_wb.py [line:289] WARNING:dis=2.102
+2024-06-20 19:36:02,692 car_wb.py [line:289] WARNING:dis=0.978
+2024-06-20 19:36:02,693 car_wb.py [line:296] INFO:advance ok
+2024-06-20 19:36:17,020 car_wb.py [line:240] INFO:start lane_cross
+2024-06-20 19:36:17,150 car_wb.py [line:267] INFO:cross dis out
+2024-06-20 19:36:18,272 car_wb.py [line:322] INFO:turn right
+2024-06-20 19:36:19,121 car_wb.py [line:382] INFO:lane pos ok
+2024-06-20 19:36:19,122 car_wb.py [line:429] INFO:turn ok
+2024-06-20 19:36:19,690 car_wb.py [line:289] WARNING:dis=2.268
+2024-06-20 19:36:19,691 car_wb.py [line:300] INFO:pass1
+2024-06-20 19:36:19,718 car_wb.py [line:289] WARNING:dis=2.343
+2024-06-20 19:36:19,744 car_wb.py [line:289] WARNING:dis=2.317
+2024-06-20 19:36:19,770 car_wb.py [line:289] WARNING:dis=2.376
+2024-06-20 19:36:19,798 car_wb.py [line:289] WARNING:dis=2.359
+2024-06-20 19:36:19,825 car_wb.py [line:289] WARNING:dis=2.338
+2024-06-20 19:36:19,853 car_wb.py [line:289] WARNING:dis=2.314
+2024-06-20 19:36:19,881 car_wb.py [line:289] WARNING:dis=2.24
+2024-06-20 19:36:19,908 car_wb.py [line:289] WARNING:dis=2.328
+2024-06-20 19:36:19,936 car_wb.py [line:289] WARNING:dis=2.387
+2024-06-20 19:36:19,964 car_wb.py [line:289] WARNING:dis=2.432
+2024-06-20 19:36:19,991 car_wb.py [line:289] WARNING:dis=2.331
+2024-06-20 19:36:20,017 car_wb.py [line:289] WARNING:dis=2.265
+2024-06-20 19:36:20,044 car_wb.py [line:289] WARNING:dis=2.242
+2024-06-20 19:36:20,072 car_wb.py [line:289] WARNING:dis=2.404
+2024-06-20 19:36:20,099 car_wb.py [line:289] WARNING:dis=2.284
+2024-06-20 19:36:20,125 car_wb.py [line:289] WARNING:dis=2.324
+2024-06-20 19:36:20,152 car_wb.py [line:289] WARNING:dis=2.326
+2024-06-20 19:36:20,178 car_wb.py [line:289] WARNING:dis=2.075
+2024-06-20 19:36:20,207 car_wb.py [line:289] WARNING:dis=1.794
+2024-06-20 19:36:20,236 car_wb.py [line:289] WARNING:dis=1.081
+2024-06-20 19:36:20,265 car_wb.py [line:289] WARNING:dis=0.443
+2024-06-20 19:36:20,266 car_wb.py [line:296] INFO:advance ok
+2024-06-20 19:36:20,295 car_wb.py [line:289] WARNING:dis=0.214
+2024-06-20 19:36:20,325 car_wb.py [line:289] WARNING:dis=0.034
+2024-06-20 19:36:20,353 car_wb.py [line:289] WARNING:dis=0.024
+2024-06-20 19:36:20,381 car_wb.py [line:289] WARNING:dis=0.026
+2024-06-20 19:36:20,409 car_wb.py [line:289] WARNING:dis=0.042
+2024-06-20 19:36:20,437 car_wb.py [line:289] WARNING:dis=0.022
+2024-06-20 19:36:20,466 car_wb.py [line:289] WARNING:dis=0.024
+2024-06-20 19:36:20,494 car_wb.py [line:289] WARNING:dis=0.02
+2024-06-20 19:36:20,523 car_wb.py [line:289] WARNING:dis=0.02
+2024-06-20 19:36:20,551 car_wb.py [line:289] WARNING:dis=0.056
+2024-06-20 19:36:20,580 car_wb.py [line:289] WARNING:dis=0.038
+2024-06-20 19:36:20,608 car_wb.py [line:289] WARNING:dis=0.024
+2024-06-20 19:36:20,637 car_wb.py [line:289] WARNING:dis=0.142
+2024-06-20 19:36:20,665 car_wb.py [line:289] WARNING:dis=0.154
+2024-06-20 19:36:20,696 car_wb.py [line:289] WARNING:dis=0.114
+2024-06-20 19:36:20,726 car_wb.py [line:289] WARNING:dis=0.994
+2024-06-20 19:36:20,727 car_wb.py [line:300] INFO:pass1
+2024-06-20 19:36:20,755 car_wb.py [line:289] WARNING:dis=1.434
+2024-06-20 19:36:20,785 car_wb.py [line:289] WARNING:dis=1.704
+2024-06-20 19:36:20,813 car_wb.py [line:289] WARNING:dis=1.864
+2024-06-20 19:36:20,841 car_wb.py [line:289] WARNING:dis=1.953
+2024-06-20 19:36:20,874 car_wb.py [line:289] WARNING:dis=2.075
+2024-06-20 19:36:20,908 car_wb.py [line:289] WARNING:dis=2.133
+2024-06-20 19:36:20,943 car_wb.py [line:289] WARNING:dis=2.059
+2024-06-20 19:36:20,979 car_wb.py [line:289] WARNING:dis=2.167
+2024-06-20 19:36:21,013 car_wb.py [line:289] WARNING:dis=2.203
+2024-06-20 19:36:21,046 car_wb.py [line:289] WARNING:dis=2.212
+2024-06-20 19:36:21,084 car_wb.py [line:289] WARNING:dis=2.18
+2024-06-20 19:36:21,118 car_wb.py [line:289] WARNING:dis=2.207
+2024-06-20 19:36:21,153 car_wb.py [line:289] WARNING:dis=2.242
+2024-06-20 19:36:21,186 car_wb.py [line:289] WARNING:dis=2.3
+2024-06-20 19:36:21,224 car_wb.py [line:289] WARNING:dis=2.248
+2024-06-20 19:36:21,260 car_wb.py [line:289] WARNING:dis=2.182
+2024-06-20 19:36:21,294 car_wb.py [line:289] WARNING:dis=2.052
+2024-06-20 19:36:21,328 car_wb.py [line:289] WARNING:dis=1.972
+2024-06-20 19:36:21,368 car_wb.py [line:289] WARNING:dis=1.942
+2024-06-20 19:36:21,405 car_wb.py [line:289] WARNING:dis=1.953
+2024-06-20 19:36:21,447 car_wb.py [line:289] WARNING:dis=1.847
+2024-06-20 19:36:21,492 car_wb.py [line:289] WARNING:dis=1.888
+2024-06-20 19:36:21,529 car_wb.py [line:289] WARNING:dis=1.682
+2024-06-20 19:36:21,565 car_wb.py [line:289] WARNING:dis=1.643
+2024-06-20 19:36:21,600 car_wb.py [line:289] WARNING:dis=1.518
+2024-06-20 19:36:21,635 car_wb.py [line:289] WARNING:dis=1.521
+2024-06-20 19:36:21,670 car_wb.py [line:289] WARNING:dis=1.158
+2024-06-20 19:36:21,706 car_wb.py [line:289] WARNING:dis=0.866
+2024-06-20 19:36:21,745 car_wb.py [line:289] WARNING:dis=0.588
+2024-06-20 19:36:21,779 car_wb.py [line:289] WARNING:dis=0.685
+2024-06-20 19:36:21,812 car_wb.py [line:289] WARNING:dis=0.75
+2024-06-20 19:36:21,844 car_wb.py [line:289] WARNING:dis=1.124
+2024-06-20 19:36:21,876 car_wb.py [line:289] WARNING:dis=1.405
+2024-06-20 19:36:21,911 car_wb.py [line:289] WARNING:dis=1.74
+2024-06-20 19:36:21,944 car_wb.py [line:289] WARNING:dis=2.074
+2024-06-20 19:36:21,971 car_wb.py [line:289] WARNING:dis=2.146
+2024-06-20 19:36:22,002 car_wb.py [line:289] WARNING:dis=2.248
+2024-06-20 19:36:22,037 car_wb.py [line:289] WARNING:dis=2.204
+2024-06-20 19:36:22,072 car_wb.py [line:289] WARNING:dis=2.255
+2024-06-20 19:36:22,107 car_wb.py [line:289] WARNING:dis=2.247
+2024-06-20 19:36:22,146 car_wb.py [line:289] WARNING:dis=2.174
+2024-06-20 19:36:22,181 car_wb.py [line:289] WARNING:dis=2.202
+2024-06-20 19:36:22,217 car_wb.py [line:289] WARNING:dis=2.29
+2024-06-20 19:36:22,251 car_wb.py [line:289] WARNING:dis=2.176
+2024-06-20 19:36:22,289 car_wb.py [line:289] WARNING:dis=2.294
+2024-06-20 19:36:22,323 car_wb.py [line:289] WARNING:dis=2.126
+2024-06-20 19:36:22,357 car_wb.py [line:289] WARNING:dis=2.228
+2024-06-20 19:36:22,391 car_wb.py [line:289] WARNING:dis=2.241
+2024-06-20 19:36:22,429 car_wb.py [line:289] WARNING:dis=2.282
+2024-06-20 19:36:22,463 car_wb.py [line:289] WARNING:dis=2.302
+2024-06-20 19:36:22,497 car_wb.py [line:289] WARNING:dis=2.252
+2024-06-20 19:36:22,531 car_wb.py [line:289] WARNING:dis=2.32
+2024-06-20 19:36:22,565 car_wb.py [line:289] WARNING:dis=2.296
+2024-06-20 19:36:22,601 car_wb.py [line:289] WARNING:dis=2.331
+2024-06-20 19:36:22,636 car_wb.py [line:289] WARNING:dis=2.3
+2024-06-20 19:36:22,672 car_wb.py [line:289] WARNING:dis=2.402
+2024-06-20 19:36:22,707 car_wb.py [line:289] WARNING:dis=2.388
+2024-06-20 19:36:22,743 car_wb.py [line:289] WARNING:dis=2.307
+2024-06-20 19:36:22,777 car_wb.py [line:289] WARNING:dis=2.226
+2024-06-20 19:36:22,815 car_wb.py [line:289] WARNING:dis=2.336
+2024-06-20 19:36:22,849 car_wb.py [line:289] WARNING:dis=2.289
+2024-06-20 19:36:22,881 car_wb.py [line:289] WARNING:dis=2.4
+2024-06-20 19:36:22,912 car_wb.py [line:289] WARNING:dis=2.266
+2024-06-20 19:36:22,940 car_wb.py [line:289] WARNING:dis=2.329
+2024-06-20 19:36:22,969 car_wb.py [line:289] WARNING:dis=2.38
+2024-06-20 19:36:22,997 car_wb.py [line:289] WARNING:dis=2.262
+2024-06-20 19:36:23,025 car_wb.py [line:289] WARNING:dis=2.347
+2024-06-20 19:36:23,054 car_wb.py [line:289] WARNING:dis=2.276
+2024-06-20 19:36:23,082 car_wb.py [line:289] WARNING:dis=2.348
+2024-06-20 19:36:23,110 car_wb.py [line:289] WARNING:dis=2.316
+2024-06-20 19:36:23,138 car_wb.py [line:289] WARNING:dis=2.354
+2024-06-20 19:36:23,167 car_wb.py [line:289] WARNING:dis=2.291
+2024-06-20 19:36:23,196 car_wb.py [line:289] WARNING:dis=2.197
+2024-06-20 19:36:23,226 car_wb.py [line:289] WARNING:dis=2.302
+2024-06-20 19:36:23,258 car_wb.py [line:289] WARNING:dis=2.389
+2024-06-20 19:36:23,287 car_wb.py [line:289] WARNING:dis=2.344
+2024-06-20 19:36:23,316 car_wb.py [line:289] WARNING:dis=2.412
+2024-06-20 19:36:23,345 car_wb.py [line:289] WARNING:dis=2.226
+2024-06-20 19:36:23,374 car_wb.py [line:289] WARNING:dis=2.327
+2024-06-20 19:36:23,403 car_wb.py [line:289] WARNING:dis=2.432
+2024-06-20 19:36:23,432 car_wb.py [line:289] WARNING:dis=2.324
+2024-06-20 19:36:23,462 car_wb.py [line:289] WARNING:dis=2.378
+2024-06-20 19:36:23,491 car_wb.py [line:289] WARNING:dis=2.264
+2024-06-20 19:36:23,520 car_wb.py [line:289] WARNING:dis=2.249
+2024-06-20 19:36:23,548 car_wb.py [line:289] WARNING:dis=2.366
+2024-06-20 19:36:23,575 car_wb.py [line:289] WARNING:dis=2.314
+2024-06-20 19:36:23,606 car_wb.py [line:289] WARNING:dis=2.331
+2024-06-20 19:36:23,636 car_wb.py [line:289] WARNING:dis=2.292
+2024-06-20 19:36:23,664 car_wb.py [line:289] WARNING:dis=2.363
+2024-06-20 19:36:23,698 car_wb.py [line:289] WARNING:dis=2.291
+2024-06-20 19:36:23,730 car_wb.py [line:289] WARNING:dis=2.362
+2024-06-20 19:36:23,758 car_wb.py [line:289] WARNING:dis=2.384
+2024-06-20 19:36:23,789 car_wb.py [line:289] WARNING:dis=2.297
+2024-06-20 19:36:23,817 car_wb.py [line:289] WARNING:dis=2.274
+2024-06-20 19:36:23,849 car_wb.py [line:289] WARNING:dis=2.32
+2024-06-20 19:36:23,883 car_wb.py [line:289] WARNING:dis=2.345
+2024-06-20 19:36:23,916 car_wb.py [line:289] WARNING:dis=2.368
+2024-06-20 19:36:23,950 car_wb.py [line:289] WARNING:dis=2.335
+2024-06-20 19:36:23,984 car_wb.py [line:289] WARNING:dis=2.384
+2024-06-20 19:36:24,012 car_wb.py [line:289] WARNING:dis=2.245
+2024-06-20 19:36:24,041 car_wb.py [line:289] WARNING:dis=2.29
+2024-06-20 19:36:24,070 car_wb.py [line:289] WARNING:dis=2.366
+2024-06-20 19:36:24,104 car_wb.py [line:289] WARNING:dis=2.368
+2024-06-20 19:36:24,140 car_wb.py [line:289] WARNING:dis=2.382
+2024-06-20 19:36:24,173 car_wb.py [line:289] WARNING:dis=2.298
+2024-06-20 19:36:24,207 car_wb.py [line:289] WARNING:dis=2.301
+2024-06-20 19:36:24,243 car_wb.py [line:289] WARNING:dis=2.397
+2024-06-20 19:36:24,274 car_wb.py [line:289] WARNING:dis=2.43
+2024-06-20 19:36:24,308 car_wb.py [line:289] WARNING:dis=2.286
+2024-06-20 19:36:24,347 car_wb.py [line:289] WARNING:dis=2.278
+2024-06-20 19:36:24,381 car_wb.py [line:289] WARNING:dis=2.382
+2024-06-20 19:36:24,415 car_wb.py [line:289] WARNING:dis=2.354
+2024-06-20 19:36:24,449 car_wb.py [line:289] WARNING:dis=2.283
+2024-06-20 19:36:24,480 car_wb.py [line:289] WARNING:dis=2.337
+2024-06-20 19:36:24,512 car_wb.py [line:289] WARNING:dis=2.314
+2024-06-20 19:36:24,547 car_wb.py [line:289] WARNING:dis=2.33
+2024-06-20 19:36:24,579 car_wb.py [line:289] WARNING:dis=2.328
+2024-06-20 19:36:24,612 car_wb.py [line:289] WARNING:dis=2.323
+2024-06-20 19:36:24,645 car_wb.py [line:289] WARNING:dis=2.306
+2024-06-20 19:36:24,677 car_wb.py [line:289] WARNING:dis=2.234
+2024-06-20 19:36:24,706 car_wb.py [line:289] WARNING:dis=2.248
+2024-06-20 19:36:24,741 car_wb.py [line:289] WARNING:dis=2.2
+2024-06-20 19:36:24,778 car_wb.py [line:289] WARNING:dis=2.28
+2024-06-20 19:36:24,813 car_wb.py [line:289] WARNING:dis=2.236
+2024-06-20 19:36:24,850 car_wb.py [line:289] WARNING:dis=2.326
+2024-06-20 19:36:24,889 car_wb.py [line:289] WARNING:dis=2.274
+2024-06-20 19:36:24,925 car_wb.py [line:289] WARNING:dis=2.417
+2024-06-20 19:36:24,961 car_wb.py [line:289] WARNING:dis=2.305
+2024-06-20 19:36:24,997 car_wb.py [line:289] WARNING:dis=2.336
+2024-06-20 19:36:25,038 car_wb.py [line:289] WARNING:dis=2.464
+2024-06-20 19:36:25,073 car_wb.py [line:289] WARNING:dis=2.408
+2024-06-20 19:36:25,108 car_wb.py [line:289] WARNING:dis=2.353
+2024-06-20 19:36:25,143 car_wb.py [line:289] WARNING:dis=2.366
+2024-06-20 19:36:25,181 car_wb.py [line:289] WARNING:dis=2.35
+2024-06-20 19:36:25,216 car_wb.py [line:289] WARNING:dis=2.217
+2024-06-20 19:36:25,249 car_wb.py [line:289] WARNING:dis=2.292
+2024-06-20 19:36:25,284 car_wb.py [line:289] WARNING:dis=2.381
+2024-06-20 19:36:25,320 car_wb.py [line:289] WARNING:dis=2.352
+2024-06-20 19:36:25,355 car_wb.py [line:289] WARNING:dis=2.398
+2024-06-20 19:36:25,390 car_wb.py [line:289] WARNING:dis=2.383
+2024-06-20 19:36:25,424 car_wb.py [line:289] WARNING:dis=2.444
+2024-06-20 19:36:25,463 car_wb.py [line:289] WARNING:dis=2.273
+2024-06-20 19:36:25,498 car_wb.py [line:289] WARNING:dis=2.31
+2024-06-20 19:36:25,530 car_wb.py [line:289] WARNING:dis=2.296
+2024-06-20 19:36:25,561 car_wb.py [line:289] WARNING:dis=2.312
+2024-06-20 19:36:25,593 car_wb.py [line:289] WARNING:dis=2.377
+2024-06-20 19:36:25,621 car_wb.py [line:289] WARNING:dis=2.306
+2024-06-20 19:36:25,650 car_wb.py [line:289] WARNING:dis=2.33
+2024-06-20 19:36:25,678 car_wb.py [line:289] WARNING:dis=2.309
+2024-06-20 19:36:25,707 car_wb.py [line:289] WARNING:dis=2.298
+2024-06-20 19:36:25,736 car_wb.py [line:289] WARNING:dis=2.333
+2024-06-20 19:36:25,764 car_wb.py [line:289] WARNING:dis=2.048
+2024-06-20 19:36:25,793 car_wb.py [line:289] WARNING:dis=2.05
+2024-06-20 19:36:25,822 car_wb.py [line:289] WARNING:dis=1.983
+2024-06-20 19:36:25,850 car_wb.py [line:289] WARNING:dis=1.896
+2024-06-20 19:36:25,877 car_wb.py [line:289] WARNING:dis=1.725
+2024-06-20 19:36:25,906 car_wb.py [line:289] WARNING:dis=1.55
+2024-06-20 19:36:25,935 car_wb.py [line:289] WARNING:dis=1.449
+2024-06-20 19:36:25,963 car_wb.py [line:289] WARNING:dis=1.356
+2024-06-20 19:36:25,991 car_wb.py [line:289] WARNING:dis=1.166
+2024-06-20 19:36:26,019 car_wb.py [line:289] WARNING:dis=1.237
+2024-06-20 19:36:26,047 car_wb.py [line:289] WARNING:dis=1.242
+2024-06-20 19:36:26,075 car_wb.py [line:289] WARNING:dis=1.206
+2024-06-20 19:36:26,103 car_wb.py [line:289] WARNING:dis=1.254
+2024-06-20 19:36:26,131 car_wb.py [line:289] WARNING:dis=1.243
+2024-06-20 19:36:26,159 car_wb.py [line:289] WARNING:dis=1.417
+2024-06-20 19:36:26,187 car_wb.py [line:289] WARNING:dis=1.574
+2024-06-20 19:36:26,216 car_wb.py [line:289] WARNING:dis=1.638
+2024-06-20 19:36:26,245 car_wb.py [line:289] WARNING:dis=1.87
+2024-06-20 19:36:26,272 car_wb.py [line:289] WARNING:dis=1.951
+2024-06-20 19:36:26,301 car_wb.py [line:289] WARNING:dis=2.062
+2024-06-20 19:36:26,329 car_wb.py [line:289] WARNING:dis=2.026
+2024-06-20 19:36:26,358 car_wb.py [line:289] WARNING:dis=2.075
+2024-06-20 19:36:26,387 car_wb.py [line:289] WARNING:dis=2.162
+2024-06-20 19:36:26,415 car_wb.py [line:289] WARNING:dis=2.273
+2024-06-20 19:36:26,443 car_wb.py [line:289] WARNING:dis=2.238
+2024-06-20 19:36:26,475 car_wb.py [line:289] WARNING:dis=2.288
+2024-06-20 19:36:26,504 car_wb.py [line:289] WARNING:dis=2.408
+2024-06-20 19:36:26,532 car_wb.py [line:289] WARNING:dis=2.292
+2024-06-20 19:36:26,560 car_wb.py [line:289] WARNING:dis=2.332
+2024-06-20 19:36:26,589 car_wb.py [line:289] WARNING:dis=2.254
+2024-06-20 19:36:26,617 car_wb.py [line:289] WARNING:dis=2.335
+2024-06-20 19:36:26,645 car_wb.py [line:289] WARNING:dis=2.376
+2024-06-20 19:36:26,674 car_wb.py [line:289] WARNING:dis=2.291
+2024-06-20 19:36:26,702 car_wb.py [line:289] WARNING:dis=2.393
+2024-06-20 19:36:26,734 car_wb.py [line:289] WARNING:dis=2.37
+2024-06-20 19:36:26,762 car_wb.py [line:289] WARNING:dis=2.302
+2024-06-20 19:36:26,790 car_wb.py [line:289] WARNING:dis=2.344
+2024-06-20 19:36:26,818 car_wb.py [line:289] WARNING:dis=2.27
+2024-06-20 19:36:26,847 car_wb.py [line:289] WARNING:dis=2.417
+2024-06-20 19:36:26,875 car_wb.py [line:289] WARNING:dis=2.349
+2024-06-20 19:36:26,903 car_wb.py [line:289] WARNING:dis=2.403
+2024-06-20 19:36:26,932 car_wb.py [line:289] WARNING:dis=2.376
+2024-06-20 19:36:26,963 car_wb.py [line:289] WARNING:dis=2.382
+2024-06-20 19:36:27,000 car_wb.py [line:289] WARNING:dis=2.34
+2024-06-20 19:36:27,036 car_wb.py [line:289] WARNING:dis=2.222
+2024-06-20 19:36:27,073 car_wb.py [line:289] WARNING:dis=2.39
+2024-06-20 19:36:27,109 car_wb.py [line:289] WARNING:dis=2.256
+2024-06-20 19:36:27,145 car_wb.py [line:289] WARNING:dis=2.395
+2024-06-20 19:36:27,180 car_wb.py [line:289] WARNING:dis=2.269
+2024-06-20 19:36:27,216 car_wb.py [line:289] WARNING:dis=2.362
+2024-06-20 19:36:27,255 car_wb.py [line:289] WARNING:dis=2.246
+2024-06-20 19:36:27,293 car_wb.py [line:289] WARNING:dis=2.315
+2024-06-20 19:36:27,328 car_wb.py [line:289] WARNING:dis=2.194
+2024-06-20 19:36:27,368 car_wb.py [line:289] WARNING:dis=2.364
+2024-06-20 19:36:27,408 car_wb.py [line:289] WARNING:dis=2.35
+2024-06-20 19:36:27,448 car_wb.py [line:289] WARNING:dis=2.446
+2024-06-20 19:36:27,486 car_wb.py [line:289] WARNING:dis=2.308
+2024-06-20 19:36:27,524 car_wb.py [line:289] WARNING:dis=2.36
+2024-06-20 19:36:27,563 car_wb.py [line:289] WARNING:dis=2.368
+2024-06-20 19:36:27,603 car_wb.py [line:289] WARNING:dis=2.37
+2024-06-20 19:36:27,647 car_wb.py [line:289] WARNING:dis=2.355
+2024-06-20 19:36:27,682 car_wb.py [line:289] WARNING:dis=2.198
+2024-06-20 19:36:27,720 car_wb.py [line:289] WARNING:dis=2.341
+2024-06-20 19:36:27,754 car_wb.py [line:289] WARNING:dis=2.281
+2024-06-20 19:36:27,792 car_wb.py [line:289] WARNING:dis=2.397
+2024-06-20 19:36:27,826 car_wb.py [line:289] WARNING:dis=2.172
+2024-06-20 19:36:27,860 car_wb.py [line:289] WARNING:dis=2.333
+2024-06-20 19:36:27,893 car_wb.py [line:289] WARNING:dis=2.308
+2024-06-20 19:36:27,926 car_wb.py [line:289] WARNING:dis=2.359
+2024-06-20 19:36:27,961 car_wb.py [line:289] WARNING:dis=2.29
+2024-06-20 19:36:27,991 car_wb.py [line:289] WARNING:dis=2.256
+2024-06-20 19:36:28,022 car_wb.py [line:289] WARNING:dis=2.296
+2024-06-20 19:36:28,057 car_wb.py [line:289] WARNING:dis=2.312
+2024-06-20 19:36:28,088 car_wb.py [line:289] WARNING:dis=2.328
+2024-06-20 19:36:28,119 car_wb.py [line:289] WARNING:dis=2.306
+2024-06-20 19:36:28,154 car_wb.py [line:289] WARNING:dis=2.404
+2024-06-20 19:36:28,192 car_wb.py [line:289] WARNING:dis=2.235
+2024-06-20 19:36:28,228 car_wb.py [line:289] WARNING:dis=2.272
+2024-06-20 19:36:28,263 car_wb.py [line:289] WARNING:dis=2.248
+2024-06-20 19:36:28,300 car_wb.py [line:289] WARNING:dis=2.327
+2024-06-20 19:36:28,337 car_wb.py [line:289] WARNING:dis=2.302
+2024-06-20 19:36:28,373 car_wb.py [line:289] WARNING:dis=2.35
+2024-06-20 19:36:28,408 car_wb.py [line:289] WARNING:dis=2.332
+2024-06-20 19:36:28,444 car_wb.py [line:289] WARNING:dis=2.341
+2024-06-20 19:36:28,478 car_wb.py [line:289] WARNING:dis=2.288
+2024-06-20 19:36:28,514 car_wb.py [line:289] WARNING:dis=2.278
+2024-06-20 19:36:28,547 car_wb.py [line:289] WARNING:dis=2.408
+2024-06-20 19:36:28,582 car_wb.py [line:289] WARNING:dis=2.364
+2024-06-20 19:36:28,616 car_wb.py [line:289] WARNING:dis=2.372
+2024-06-20 19:36:28,650 car_wb.py [line:289] WARNING:dis=2.363
+2024-06-20 19:36:28,684 car_wb.py [line:289] WARNING:dis=2.313
+2024-06-20 19:36:28,721 car_wb.py [line:289] WARNING:dis=2.214
+2024-06-20 19:36:28,755 car_wb.py [line:289] WARNING:dis=2.315
+2024-06-20 19:36:28,789 car_wb.py [line:289] WARNING:dis=2.309
+2024-06-20 19:36:28,822 car_wb.py [line:289] WARNING:dis=2.409
+2024-06-20 19:36:28,858 car_wb.py [line:289] WARNING:dis=2.331
+2024-06-20 19:36:28,891 car_wb.py [line:289] WARNING:dis=2.272
+2024-06-20 19:36:28,922 car_wb.py [line:289] WARNING:dis=2.34
+2024-06-20 19:36:28,952 car_wb.py [line:289] WARNING:dis=2.274
+2024-06-20 19:36:28,985 car_wb.py [line:289] WARNING:dis=2.363
+2024-06-20 19:36:29,015 car_wb.py [line:289] WARNING:dis=2.342
+2024-06-20 19:36:29,044 car_wb.py [line:289] WARNING:dis=2.297
+2024-06-20 19:36:29,073 car_wb.py [line:289] WARNING:dis=2.292
+2024-06-20 19:36:29,102 car_wb.py [line:289] WARNING:dis=2.21
+2024-06-20 19:36:29,132 car_wb.py [line:289] WARNING:dis=2.318
+2024-06-20 19:36:29,161 car_wb.py [line:289] WARNING:dis=2.385
+2024-06-20 19:36:29,190 car_wb.py [line:289] WARNING:dis=2.336
+2024-06-20 19:36:29,217 car_wb.py [line:289] WARNING:dis=2.362
+2024-06-20 19:36:29,245 car_wb.py [line:289] WARNING:dis=2.305
+2024-06-20 19:36:29,273 car_wb.py [line:289] WARNING:dis=2.354
+2024-06-20 19:36:29,302 car_wb.py [line:289] WARNING:dis=2.302
+2024-06-20 19:36:29,330 car_wb.py [line:289] WARNING:dis=2.24
+2024-06-20 19:36:29,361 car_wb.py [line:289] WARNING:dis=2.25
+2024-06-20 19:36:29,390 car_wb.py [line:289] WARNING:dis=2.344
+2024-06-20 19:36:29,418 car_wb.py [line:289] WARNING:dis=2.323
+2024-06-20 19:36:29,446 car_wb.py [line:289] WARNING:dis=2.364
+2024-06-20 19:36:29,476 car_wb.py [line:289] WARNING:dis=2.291
+2024-06-20 19:36:29,506 car_wb.py [line:289] WARNING:dis=2.375
+2024-06-20 19:36:29,537 car_wb.py [line:289] WARNING:dis=2.349
+2024-06-20 19:36:29,566 car_wb.py [line:289] WARNING:dis=2.35
+2024-06-20 19:36:29,597 car_wb.py [line:289] WARNING:dis=2.387
+2024-06-20 19:36:29,625 car_wb.py [line:289] WARNING:dis=2.25
+2024-06-20 19:36:29,653 car_wb.py [line:289] WARNING:dis=2.266
+2024-06-20 19:36:29,681 car_wb.py [line:289] WARNING:dis=2.302
+2024-06-20 19:36:29,710 car_wb.py [line:289] WARNING:dis=2.319
+2024-06-20 19:36:29,739 car_wb.py [line:289] WARNING:dis=2.334
+2024-06-20 19:36:29,768 car_wb.py [line:289] WARNING:dis=2.282
+2024-06-20 19:36:29,796 car_wb.py [line:289] WARNING:dis=2.401
+2024-06-20 19:36:29,825 car_wb.py [line:289] WARNING:dis=2.346
+2024-06-20 19:36:29,853 car_wb.py [line:289] WARNING:dis=2.396
+2024-06-20 19:36:29,882 car_wb.py [line:289] WARNING:dis=2.345
+2024-06-20 19:36:29,909 car_wb.py [line:289] WARNING:dis=2.306
+2024-06-20 19:36:29,938 car_wb.py [line:289] WARNING:dis=2.25
+2024-06-20 19:36:29,968 car_wb.py [line:289] WARNING:dis=2.358
+2024-06-20 19:36:29,997 car_wb.py [line:289] WARNING:dis=2.273
+2024-06-20 19:36:30,026 car_wb.py [line:289] WARNING:dis=2.33
+2024-06-20 19:36:30,054 car_wb.py [line:289] WARNING:dis=2.246
+2024-06-20 19:36:30,082 car_wb.py [line:289] WARNING:dis=2.002
+2024-06-20 19:36:30,109 car_wb.py [line:289] WARNING:dis=1.464
+2024-06-20 19:36:30,139 car_wb.py [line:289] WARNING:dis=0.614
+2024-06-20 19:36:30,169 car_wb.py [line:289] WARNING:dis=0.142
+2024-06-20 19:36:30,170 car_wb.py [line:296] INFO:advance ok
+2024-06-20 19:36:32,975 camera.py [line:82] ERROR:read:读取图像错误!!!!
+2024-06-20 19:36:33,016 camera.py [line:51] ERROR:摄像头/dev/cam3不存在
+2024-06-20 19:36:47,672 car_wb.py [line:240] INFO:start lane_cross
+2024-06-20 19:36:47,834 car_wb.py [line:267] INFO:cross dis out
+2024-06-20 19:36:48,975 car_wb.py [line:322] INFO:turn right
+2024-06-20 19:36:49,819 car_wb.py [line:382] INFO:lane pos ok
+2024-06-20 19:36:49,820 car_wb.py [line:429] INFO:turn ok
+2024-06-20 19:36:50,398 car_wb.py [line:289] WARNING:dis=2.294
+2024-06-20 19:36:50,400 car_wb.py [line:300] INFO:pass1
+2024-06-20 19:36:50,428 car_wb.py [line:289] WARNING:dis=2.259
+2024-06-20 19:36:50,455 car_wb.py [line:289] WARNING:dis=2.33
+2024-06-20 19:36:50,482 car_wb.py [line:289] WARNING:dis=2.336
+2024-06-20 19:36:50,508 car_wb.py [line:289] WARNING:dis=2.318
+2024-06-20 19:36:50,534 car_wb.py [line:289] WARNING:dis=2.331
+2024-06-20 19:36:50,561 car_wb.py [line:289] WARNING:dis=2.316
+2024-06-20 19:36:50,587 car_wb.py [line:289] WARNING:dis=2.196
+2024-06-20 19:36:50,613 car_wb.py [line:289] WARNING:dis=2.312
+2024-06-20 19:36:50,640 car_wb.py [line:289] WARNING:dis=2.322
+2024-06-20 19:36:50,666 car_wb.py [line:289] WARNING:dis=2.326
+2024-06-20 19:36:50,694 car_wb.py [line:289] WARNING:dis=2.322
+2024-06-20 19:36:50,721 car_wb.py [line:289] WARNING:dis=2.286
+2024-06-20 19:36:50,747 car_wb.py [line:289] WARNING:dis=2.253
+2024-06-20 19:36:50,777 car_wb.py [line:289] WARNING:dis=2.326
+2024-06-20 19:36:50,804 car_wb.py [line:289] WARNING:dis=2.247
+2024-06-20 19:36:50,831 car_wb.py [line:289] WARNING:dis=2.282
+2024-06-20 19:36:50,857 car_wb.py [line:289] WARNING:dis=2.336
+2024-06-20 19:36:50,884 car_wb.py [line:289] WARNING:dis=2.086
+2024-06-20 19:36:50,913 car_wb.py [line:289] WARNING:dis=1.907
+2024-06-20 19:36:50,942 car_wb.py [line:289] WARNING:dis=1.173
+2024-06-20 19:36:50,972 car_wb.py [line:289] WARNING:dis=0.29
+2024-06-20 19:36:50,974 car_wb.py [line:296] INFO:advance ok
+2024-06-20 19:36:51,005 car_wb.py [line:289] WARNING:dis=0.12
+2024-06-20 19:36:51,033 car_wb.py [line:289] WARNING:dis=0.058
+2024-06-20 19:36:51,070 car_wb.py [line:289] WARNING:dis=0.035
+2024-06-20 19:36:51,098 car_wb.py [line:289] WARNING:dis=0.036
+2024-06-20 19:36:51,126 car_wb.py [line:289] WARNING:dis=0.022
+2024-06-20 19:36:51,157 car_wb.py [line:289] WARNING:dis=0.024
+2024-06-20 19:36:51,185 car_wb.py [line:289] WARNING:dis=0.024
+2024-06-20 19:36:51,213 car_wb.py [line:289] WARNING:dis=0.022
+2024-06-20 19:36:51,241 car_wb.py [line:289] WARNING:dis=0.022
+2024-06-20 19:36:51,271 car_wb.py [line:289] WARNING:dis=0.056
+2024-06-20 19:36:51,303 car_wb.py [line:289] WARNING:dis=0.024
+2024-06-20 19:36:51,331 car_wb.py [line:289] WARNING:dis=0.06
+2024-06-20 19:36:51,361 car_wb.py [line:289] WARNING:dis=0.132
+2024-06-20 19:36:51,389 car_wb.py [line:289] WARNING:dis=0.191
+2024-06-20 19:36:51,416 car_wb.py [line:289] WARNING:dis=0.324
+2024-06-20 19:36:51,444 car_wb.py [line:289] WARNING:dis=1.228
+2024-06-20 19:36:51,445 car_wb.py [line:300] INFO:pass1
+2024-06-20 19:36:51,473 car_wb.py [line:289] WARNING:dis=1.583
+2024-06-20 19:36:51,502 car_wb.py [line:289] WARNING:dis=1.714
+2024-06-20 19:36:51,530 car_wb.py [line:289] WARNING:dis=1.886
+2024-06-20 19:36:51,566 car_wb.py [line:289] WARNING:dis=1.959
+2024-06-20 19:36:51,598 car_wb.py [line:289] WARNING:dis=2.096
+2024-06-20 19:36:51,631 car_wb.py [line:289] WARNING:dis=2.122
+2024-06-20 19:36:51,664 car_wb.py [line:289] WARNING:dis=2.234
+2024-06-20 19:36:51,702 car_wb.py [line:289] WARNING:dis=2.205
+2024-06-20 19:36:51,738 car_wb.py [line:289] WARNING:dis=2.187
+2024-06-20 19:36:51,773 car_wb.py [line:289] WARNING:dis=2.23
+2024-06-20 19:36:51,808 car_wb.py [line:289] WARNING:dis=2.109
+2024-06-20 19:36:51,847 car_wb.py [line:289] WARNING:dis=2.21
+2024-06-20 19:36:51,883 car_wb.py [line:289] WARNING:dis=2.194
+2024-06-20 19:36:51,918 car_wb.py [line:289] WARNING:dis=2.254
+2024-06-20 19:36:51,954 car_wb.py [line:289] WARNING:dis=2.215
+2024-06-20 19:36:51,992 car_wb.py [line:289] WARNING:dis=2.08
+2024-06-20 19:36:52,028 car_wb.py [line:289] WARNING:dis=2.122
+2024-06-20 19:36:52,062 car_wb.py [line:289] WARNING:dis=2.03
+2024-06-20 19:36:52,099 car_wb.py [line:289] WARNING:dis=2.012
+2024-06-20 19:36:52,140 car_wb.py [line:289] WARNING:dis=1.863
+2024-06-20 19:36:52,180 car_wb.py [line:289] WARNING:dis=1.876
+2024-06-20 19:36:52,221 car_wb.py [line:289] WARNING:dis=1.835
+2024-06-20 19:36:52,255 car_wb.py [line:289] WARNING:dis=1.894
+2024-06-20 19:36:52,289 car_wb.py [line:289] WARNING:dis=1.67
+2024-06-20 19:36:52,323 car_wb.py [line:289] WARNING:dis=1.671
+2024-06-20 19:36:52,356 car_wb.py [line:289] WARNING:dis=1.619
+2024-06-20 19:36:52,393 car_wb.py [line:289] WARNING:dis=1.43
+2024-06-20 19:36:52,430 car_wb.py [line:289] WARNING:dis=1.125
+2024-06-20 19:36:52,464 car_wb.py [line:289] WARNING:dis=0.734
+2024-06-20 19:36:52,496 car_wb.py [line:289] WARNING:dis=0.628
+2024-06-20 19:36:52,528 car_wb.py [line:289] WARNING:dis=0.697
+2024-06-20 19:36:52,570 car_wb.py [line:289] WARNING:dis=0.976
+2024-06-20 19:36:52,608 car_wb.py [line:289] WARNING:dis=1.414
+2024-06-20 19:36:52,640 car_wb.py [line:289] WARNING:dis=1.756
+2024-06-20 19:36:52,672 car_wb.py [line:289] WARNING:dis=1.934
+2024-06-20 19:36:52,706 car_wb.py [line:289] WARNING:dis=1.873
+2024-06-20 19:36:52,740 car_wb.py [line:289] WARNING:dis=1.976
+2024-06-20 19:36:52,775 car_wb.py [line:289] WARNING:dis=2.056
+2024-06-20 19:36:52,810 car_wb.py [line:289] WARNING:dis=2.034
+2024-06-20 19:36:52,846 car_wb.py [line:289] WARNING:dis=2.096
+2024-06-20 19:36:52,880 car_wb.py [line:289] WARNING:dis=2.14
+2024-06-20 19:36:52,916 car_wb.py [line:289] WARNING:dis=2.188
+2024-06-20 19:36:52,951 car_wb.py [line:289] WARNING:dis=2.15
+2024-06-20 19:36:52,986 car_wb.py [line:289] WARNING:dis=2.216
+2024-06-20 19:36:53,020 car_wb.py [line:289] WARNING:dis=2.085
+2024-06-20 19:36:53,059 car_wb.py [line:289] WARNING:dis=2.239
+2024-06-20 19:36:53,094 car_wb.py [line:289] WARNING:dis=2.234
+2024-06-20 19:36:53,129 car_wb.py [line:289] WARNING:dis=2.26
+2024-06-20 19:36:53,163 car_wb.py [line:289] WARNING:dis=2.251
+2024-06-20 19:36:53,201 car_wb.py [line:289] WARNING:dis=2.221
+2024-06-20 19:36:54,335 car_wb.py [line:289] WARNING:dis=2.221
+2024-06-20 19:36:54,370 car_wb.py [line:289] WARNING:dis=2.25
+2024-06-20 19:36:54,404 car_wb.py [line:289] WARNING:dis=2.247
+2024-06-20 19:36:54,441 car_wb.py [line:289] WARNING:dis=2.295
+2024-06-20 19:36:54,479 car_wb.py [line:289] WARNING:dis=2.305
+2024-06-20 19:36:54,515 car_wb.py [line:289] WARNING:dis=2.266
+2024-06-20 19:36:54,551 car_wb.py [line:289] WARNING:dis=2.328
+2024-06-20 19:36:54,586 car_wb.py [line:289] WARNING:dis=2.192
+2024-06-20 19:36:54,623 car_wb.py [line:289] WARNING:dis=2.278
+2024-06-20 19:36:54,658 car_wb.py [line:289] WARNING:dis=2.326
+2024-06-20 19:36:54,693 car_wb.py [line:289] WARNING:dis=2.312
+2024-06-20 19:36:54,727 car_wb.py [line:289] WARNING:dis=2.383
+2024-06-20 19:36:54,765 car_wb.py [line:289] WARNING:dis=2.311
+2024-06-20 19:36:54,799 car_wb.py [line:289] WARNING:dis=2.316
+2024-06-20 19:36:54,835 car_wb.py [line:289] WARNING:dis=2.286
+2024-06-20 19:36:54,870 car_wb.py [line:289] WARNING:dis=2.299
+2024-06-20 19:36:54,905 car_wb.py [line:289] WARNING:dis=2.264
+2024-06-20 19:36:54,941 car_wb.py [line:289] WARNING:dis=2.347
+2024-06-20 19:36:54,976 car_wb.py [line:289] WARNING:dis=2.312
+2024-06-20 19:36:55,012 car_wb.py [line:289] WARNING:dis=2.351
+2024-06-20 19:36:55,048 car_wb.py [line:289] WARNING:dis=2.26
+2024-06-20 19:36:55,083 car_wb.py [line:289] WARNING:dis=2.262
+2024-06-20 19:36:55,117 car_wb.py [line:289] WARNING:dis=2.33
+2024-06-20 19:36:55,160 car_wb.py [line:289] WARNING:dis=2.351
+2024-06-20 19:36:55,196 car_wb.py [line:289] WARNING:dis=2.328
+2024-06-20 19:36:55,232 car_wb.py [line:289] WARNING:dis=2.286
+2024-06-20 19:36:55,279 car_wb.py [line:289] WARNING:dis=2.173
+2024-06-20 19:36:55,329 car_wb.py [line:289] WARNING:dis=2.318
+2024-06-20 19:36:55,376 car_wb.py [line:289] WARNING:dis=2.324
+2024-06-20 19:36:55,425 car_wb.py [line:289] WARNING:dis=2.374
+2024-06-20 19:36:55,458 car_wb.py [line:289] WARNING:dis=2.326
+2024-06-20 19:36:55,493 car_wb.py [line:289] WARNING:dis=2.28
+2024-06-20 19:36:55,526 car_wb.py [line:289] WARNING:dis=2.384
+2024-06-20 19:36:55,561 car_wb.py [line:289] WARNING:dis=2.383
+2024-06-20 19:36:55,595 car_wb.py [line:289] WARNING:dis=2.332
+2024-06-20 19:36:55,631 car_wb.py [line:289] WARNING:dis=2.343
+2024-06-20 19:36:55,666 car_wb.py [line:289] WARNING:dis=2.282
+2024-06-20 19:36:55,702 car_wb.py [line:289] WARNING:dis=2.295
+2024-06-20 19:36:55,737 car_wb.py [line:289] WARNING:dis=2.344
+2024-06-20 19:36:55,772 car_wb.py [line:289] WARNING:dis=2.405
+2024-06-20 19:36:55,808 car_wb.py [line:289] WARNING:dis=2.294
+2024-06-20 19:36:55,842 car_wb.py [line:289] WARNING:dis=2.336
+2024-06-20 19:36:55,878 car_wb.py [line:289] WARNING:dis=2.312
+2024-06-20 19:36:55,914 car_wb.py [line:289] WARNING:dis=2.33
+2024-06-20 19:36:55,948 car_wb.py [line:289] WARNING:dis=2.311
+2024-06-20 19:36:55,983 car_wb.py [line:289] WARNING:dis=2.293
+2024-06-20 19:36:56,018 car_wb.py [line:289] WARNING:dis=2.387
+2024-06-20 19:36:56,053 car_wb.py [line:289] WARNING:dis=2.352
+2024-06-20 19:36:56,089 car_wb.py [line:289] WARNING:dis=2.432
+2024-06-20 19:36:56,126 car_wb.py [line:289] WARNING:dis=2.413
+2024-06-20 19:36:56,161 car_wb.py [line:289] WARNING:dis=2.349
+2024-06-20 19:36:56,196 car_wb.py [line:289] WARNING:dis=2.362
+2024-06-20 19:36:56,225 car_wb.py [line:289] WARNING:dis=2.343
+2024-06-20 19:36:56,253 car_wb.py [line:289] WARNING:dis=2.338
+2024-06-20 19:36:56,281 car_wb.py [line:289] WARNING:dis=2.336
+2024-06-20 19:36:56,309 car_wb.py [line:289] WARNING:dis=2.34
+2024-06-20 19:36:56,339 car_wb.py [line:289] WARNING:dis=2.132
+2024-06-20 19:36:56,368 car_wb.py [line:289] WARNING:dis=2.188
+2024-06-20 19:36:56,397 car_wb.py [line:289] WARNING:dis=2.112
+2024-06-20 19:36:56,424 car_wb.py [line:289] WARNING:dis=2.008
+2024-06-20 19:36:56,454 car_wb.py [line:289] WARNING:dis=2.035
+2024-06-20 19:36:56,482 car_wb.py [line:289] WARNING:dis=1.852
+2024-06-20 19:36:56,511 car_wb.py [line:289] WARNING:dis=1.752
+2024-06-20 19:36:56,540 car_wb.py [line:289] WARNING:dis=1.418
+2024-06-20 19:36:56,568 car_wb.py [line:289] WARNING:dis=1.302
+2024-06-20 19:36:56,598 car_wb.py [line:289] WARNING:dis=1.146
+2024-06-20 19:36:56,625 car_wb.py [line:289] WARNING:dis=0.994
+2024-06-20 19:36:56,654 car_wb.py [line:289] WARNING:dis=0.892
+2024-06-20 19:36:56,682 car_wb.py [line:289] WARNING:dis=0.988
+2024-06-20 19:36:56,711 car_wb.py [line:289] WARNING:dis=1.12
+2024-06-20 19:36:56,740 car_wb.py [line:289] WARNING:dis=1.118
+2024-06-20 19:36:56,768 car_wb.py [line:289] WARNING:dis=1.242
+2024-06-20 19:36:56,797 car_wb.py [line:289] WARNING:dis=1.368
+2024-06-20 19:36:56,829 car_wb.py [line:289] WARNING:dis=1.5
+2024-06-20 19:36:56,858 car_wb.py [line:289] WARNING:dis=1.656
+2024-06-20 19:36:56,887 car_wb.py [line:289] WARNING:dis=1.799
+2024-06-20 19:36:56,915 car_wb.py [line:289] WARNING:dis=1.928
+2024-06-20 19:36:56,943 car_wb.py [line:289] WARNING:dis=2.096
+2024-06-20 19:36:56,972 car_wb.py [line:289] WARNING:dis=2.027
+2024-06-20 19:36:56,999 car_wb.py [line:289] WARNING:dis=2.19
+2024-06-20 19:36:57,028 car_wb.py [line:289] WARNING:dis=2.313
+2024-06-20 19:36:57,057 car_wb.py [line:289] WARNING:dis=2.256
+2024-06-20 19:36:57,088 car_wb.py [line:289] WARNING:dis=2.287
+2024-06-20 19:36:57,117 car_wb.py [line:289] WARNING:dis=2.222
+2024-06-20 19:36:57,145 car_wb.py [line:289] WARNING:dis=2.33
+2024-06-20 19:36:57,173 car_wb.py [line:289] WARNING:dis=2.357
+2024-06-20 19:36:57,202 car_wb.py [line:289] WARNING:dis=2.215
+2024-06-20 19:36:57,230 car_wb.py [line:289] WARNING:dis=2.3
+2024-06-20 19:36:57,258 car_wb.py [line:289] WARNING:dis=2.287
+2024-06-20 19:36:57,287 car_wb.py [line:289] WARNING:dis=2.236
+2024-06-20 19:36:57,315 car_wb.py [line:289] WARNING:dis=2.248
+2024-06-20 19:36:57,346 car_wb.py [line:289] WARNING:dis=2.328
+2024-06-20 19:36:57,375 car_wb.py [line:289] WARNING:dis=2.334
+2024-06-20 19:36:57,403 car_wb.py [line:289] WARNING:dis=2.414
+2024-06-20 19:36:57,432 car_wb.py [line:289] WARNING:dis=2.241
+2024-06-20 19:36:57,461 car_wb.py [line:289] WARNING:dis=2.34
+2024-06-20 19:36:57,489 car_wb.py [line:289] WARNING:dis=2.374
+2024-06-20 19:36:57,517 car_wb.py [line:289] WARNING:dis=2.29
+2024-06-20 19:36:57,546 car_wb.py [line:289] WARNING:dis=2.372
+2024-06-20 19:36:57,574 car_wb.py [line:289] WARNING:dis=2.354
+2024-06-20 19:36:57,605 car_wb.py [line:289] WARNING:dis=2.306
+2024-06-20 19:36:57,640 car_wb.py [line:289] WARNING:dis=2.428
+2024-06-20 19:36:57,678 car_wb.py [line:289] WARNING:dis=2.319
+2024-06-20 19:36:57,713 car_wb.py [line:289] WARNING:dis=2.398
+2024-06-20 19:36:57,748 car_wb.py [line:289] WARNING:dis=2.38
+2024-06-20 19:36:57,783 car_wb.py [line:289] WARNING:dis=2.343
+2024-06-20 19:36:57,818 car_wb.py [line:289] WARNING:dis=2.298
+2024-06-20 19:36:57,854 car_wb.py [line:289] WARNING:dis=2.25
+2024-06-20 19:36:57,888 car_wb.py [line:289] WARNING:dis=2.343
+2024-06-20 19:36:57,921 car_wb.py [line:289] WARNING:dis=2.312
+2024-06-20 19:36:57,955 car_wb.py [line:289] WARNING:dis=2.263
+2024-06-20 19:36:57,989 car_wb.py [line:289] WARNING:dis=2.289
+2024-06-20 19:36:58,023 car_wb.py [line:289] WARNING:dis=2.29
+2024-06-20 19:36:58,061 car_wb.py [line:289] WARNING:dis=2.295
+2024-06-20 19:36:58,099 car_wb.py [line:289] WARNING:dis=2.223
+2024-06-20 19:36:58,140 car_wb.py [line:289] WARNING:dis=2.282
+2024-06-20 19:36:58,180 car_wb.py [line:289] WARNING:dis=2.269
+2024-06-20 19:36:58,221 car_wb.py [line:289] WARNING:dis=2.374
+2024-06-20 19:36:58,265 car_wb.py [line:289] WARNING:dis=2.263
+2024-06-20 19:36:58,308 car_wb.py [line:289] WARNING:dis=2.326
+2024-06-20 19:36:58,345 car_wb.py [line:289] WARNING:dis=2.289
+2024-06-20 19:36:58,381 car_wb.py [line:289] WARNING:dis=2.396
+2024-06-20 19:36:58,419 car_wb.py [line:289] WARNING:dis=2.23
+2024-06-20 19:36:58,455 car_wb.py [line:289] WARNING:dis=2.293
+2024-06-20 19:36:58,490 car_wb.py [line:289] WARNING:dis=2.294
+2024-06-20 19:36:58,527 car_wb.py [line:289] WARNING:dis=2.333
+2024-06-20 19:36:58,561 car_wb.py [line:289] WARNING:dis=2.434
+2024-06-20 19:36:58,594 car_wb.py [line:289] WARNING:dis=2.364
+2024-06-20 19:36:58,624 car_wb.py [line:289] WARNING:dis=2.393
+2024-06-20 19:36:58,652 car_wb.py [line:289] WARNING:dis=2.317
+2024-06-20 19:36:58,681 car_wb.py [line:289] WARNING:dis=2.345
+2024-06-20 19:36:58,712 car_wb.py [line:289] WARNING:dis=2.295
+2024-06-20 19:36:58,743 car_wb.py [line:289] WARNING:dis=2.218
+2024-06-20 19:36:58,776 car_wb.py [line:289] WARNING:dis=2.294
+2024-06-20 19:36:58,811 car_wb.py [line:289] WARNING:dis=2.348
+2024-06-20 19:36:58,843 car_wb.py [line:289] WARNING:dis=2.31
+2024-06-20 19:36:58,878 car_wb.py [line:289] WARNING:dis=2.28
+2024-06-20 19:36:58,917 car_wb.py [line:289] WARNING:dis=2.308
+2024-06-20 19:36:58,953 car_wb.py [line:289] WARNING:dis=2.346
+2024-06-20 19:36:58,988 car_wb.py [line:289] WARNING:dis=2.335
+2024-06-20 19:36:59,021 car_wb.py [line:289] WARNING:dis=2.354
+2024-06-20 19:36:59,057 car_wb.py [line:289] WARNING:dis=2.291
+2024-06-20 19:36:59,091 car_wb.py [line:289] WARNING:dis=2.325
+2024-06-20 19:36:59,124 car_wb.py [line:289] WARNING:dis=2.35
+2024-06-20 19:36:59,158 car_wb.py [line:289] WARNING:dis=2.352
+2024-06-20 19:36:59,192 car_wb.py [line:289] WARNING:dis=2.41
+2024-06-20 19:36:59,226 car_wb.py [line:289] WARNING:dis=2.314
+2024-06-20 19:36:59,260 car_wb.py [line:289] WARNING:dis=2.374
+2024-06-20 19:36:59,294 car_wb.py [line:289] WARNING:dis=2.274
+2024-06-20 19:36:59,330 car_wb.py [line:289] WARNING:dis=2.258
+2024-06-20 19:36:59,364 car_wb.py [line:289] WARNING:dis=2.275
+2024-06-20 19:36:59,397 car_wb.py [line:289] WARNING:dis=2.325
+2024-06-20 19:36:59,435 car_wb.py [line:289] WARNING:dis=2.368
+2024-06-20 19:36:59,471 car_wb.py [line:289] WARNING:dis=2.328
+2024-06-20 19:36:59,506 car_wb.py [line:289] WARNING:dis=2.334
+2024-06-20 19:36:59,538 car_wb.py [line:289] WARNING:dis=2.278
+2024-06-20 19:36:59,568 car_wb.py [line:289] WARNING:dis=2.256
+2024-06-20 19:36:59,597 car_wb.py [line:289] WARNING:dis=2.256
+2024-06-20 19:36:59,625 car_wb.py [line:289] WARNING:dis=2.314
+2024-06-20 19:36:59,653 car_wb.py [line:289] WARNING:dis=2.314
+2024-06-20 19:36:59,681 car_wb.py [line:289] WARNING:dis=2.328
+2024-06-20 19:36:59,710 car_wb.py [line:289] WARNING:dis=2.34
+2024-06-20 19:36:59,739 car_wb.py [line:289] WARNING:dis=2.343
+2024-06-20 19:36:59,767 car_wb.py [line:289] WARNING:dis=2.232
+2024-06-20 19:36:59,796 car_wb.py [line:289] WARNING:dis=2.351
+2024-06-20 19:36:59,824 car_wb.py [line:289] WARNING:dis=2.353
+2024-06-20 19:36:59,852 car_wb.py [line:289] WARNING:dis=2.271
+2024-06-20 19:36:59,881 car_wb.py [line:289] WARNING:dis=2.258
+2024-06-20 19:36:59,909 car_wb.py [line:289] WARNING:dis=2.361
+2024-06-20 19:36:59,941 car_wb.py [line:289] WARNING:dis=2.35
+2024-06-20 19:36:59,971 car_wb.py [line:289] WARNING:dis=2.355
+2024-06-20 19:37:00,000 car_wb.py [line:289] WARNING:dis=2.262
+2024-06-20 19:37:00,030 car_wb.py [line:289] WARNING:dis=2.35
+2024-06-20 19:37:00,060 car_wb.py [line:289] WARNING:dis=2.326
+2024-06-20 19:37:00,088 car_wb.py [line:289] WARNING:dis=2.209
+2024-06-20 19:37:00,116 car_wb.py [line:289] WARNING:dis=2.386
+2024-06-20 19:37:00,144 car_wb.py [line:289] WARNING:dis=2.346
+2024-06-20 19:37:00,172 car_wb.py [line:289] WARNING:dis=2.334
+2024-06-20 19:37:00,200 car_wb.py [line:289] WARNING:dis=2.334
+2024-06-20 19:37:00,229 car_wb.py [line:289] WARNING:dis=2.338
+2024-06-20 19:37:00,257 car_wb.py [line:289] WARNING:dis=2.246
+2024-06-20 19:37:00,285 car_wb.py [line:289] WARNING:dis=2.277
+2024-06-20 19:37:00,314 car_wb.py [line:289] WARNING:dis=2.292
+2024-06-20 19:37:00,341 car_wb.py [line:289] WARNING:dis=2.342
+2024-06-20 19:37:00,371 car_wb.py [line:289] WARNING:dis=2.362
+2024-06-20 19:37:00,399 car_wb.py [line:289] WARNING:dis=2.343
+2024-06-20 19:37:00,428 car_wb.py [line:289] WARNING:dis=2.336
+2024-06-20 19:37:00,456 car_wb.py [line:289] WARNING:dis=2.325
+2024-06-20 19:37:00,484 car_wb.py [line:289] WARNING:dis=2.267
+2024-06-20 19:37:00,512 car_wb.py [line:289] WARNING:dis=2.282
+2024-06-20 19:37:00,540 car_wb.py [line:289] WARNING:dis=2.386
+2024-06-20 19:37:00,573 car_wb.py [line:289] WARNING:dis=2.345
+2024-06-20 19:37:00,602 car_wb.py [line:289] WARNING:dis=2.392
+2024-06-20 19:37:00,630 car_wb.py [line:289] WARNING:dis=2.277
+2024-06-20 19:37:00,658 car_wb.py [line:289] WARNING:dis=2.335
+2024-06-20 19:37:00,688 car_wb.py [line:289] WARNING:dis=2.232
+2024-06-20 19:37:00,717 car_wb.py [line:289] WARNING:dis=2.021
+2024-06-20 19:37:00,747 car_wb.py [line:289] WARNING:dis=1.444
+2024-06-20 19:37:00,775 car_wb.py [line:289] WARNING:dis=0.46
+2024-06-20 19:37:00,777 car_wb.py [line:296] INFO:advance ok
+2024-06-20 19:37:04,206 camera.py [line:82] ERROR:read:读取图像错误!!!!
+2024-06-20 19:37:04,246 camera.py [line:51] ERROR:摄像头/dev/cam3不存在
+2024-06-20 19:37:34,309 serial_wrap.py [line:246] INFO:ping mc602
+2024-06-20 19:37:37,429 serial_wrap.py [line:214] INFO:ping mc601
+2024-06-20 19:37:37,534 serial_wrap.py [line:116] INFO:ping:/dev/ttyUSB0 ok, controller is :mc601
+2024-06-20 19:37:37,771 vehicle_base.py [line:169] INFO:mecanum init
+2024-06-20 19:37:38,104 car_wb.py [line:70] INFO:open camera
+2024-06-20 19:37:39,391 car_wb.py [line:72] INFO:front camera success
+2024-06-20 19:37:40,674 car_wb.py [line:74] INFO:grap camera success
+2024-06-20 19:37:46,877 car_wb.py [line:240] INFO:start lane_cross
+2024-06-20 19:37:47,015 car_wb.py [line:267] INFO:cross dis out
+2024-06-20 19:37:48,200 car_wb.py [line:322] INFO:turn right
+2024-06-20 19:37:49,116 car_wb.py [line:382] INFO:lane pos ok
+2024-06-20 19:37:49,117 car_wb.py [line:429] INFO:turn ok
+2024-06-20 19:37:49,618 car_wb.py [line:289] WARNING:dis=2.356
+2024-06-20 19:37:49,619 car_wb.py [line:300] INFO:pass1
+2024-06-20 19:37:49,646 car_wb.py [line:289] WARNING:dis=2.318
+2024-06-20 19:37:49,673 car_wb.py [line:289] WARNING:dis=2.286
+2024-06-20 19:37:49,700 car_wb.py [line:289] WARNING:dis=2.318
+2024-06-20 19:37:49,728 car_wb.py [line:289] WARNING:dis=2.333
+2024-06-20 19:37:49,756 car_wb.py [line:289] WARNING:dis=2.353
+2024-06-20 19:37:49,784 car_wb.py [line:289] WARNING:dis=2.337
+2024-06-20 19:37:49,811 car_wb.py [line:289] WARNING:dis=2.246
+2024-06-20 19:37:49,838 car_wb.py [line:289] WARNING:dis=2.339
+2024-06-20 19:37:49,864 car_wb.py [line:289] WARNING:dis=2.372
+2024-06-20 19:37:49,891 car_wb.py [line:289] WARNING:dis=2.176
+2024-06-20 19:37:49,917 car_wb.py [line:289] WARNING:dis=2.279
+2024-06-20 19:37:49,945 car_wb.py [line:289] WARNING:dis=2.279
+2024-06-20 19:37:49,973 car_wb.py [line:289] WARNING:dis=2.216
+2024-06-20 19:37:50,001 car_wb.py [line:289] WARNING:dis=2.358
+2024-06-20 19:37:50,029 car_wb.py [line:289] WARNING:dis=2.35
+2024-06-20 19:37:50,056 car_wb.py [line:289] WARNING:dis=2.317
+2024-06-20 19:37:50,084 car_wb.py [line:289] WARNING:dis=2.292
+2024-06-20 19:37:50,111 car_wb.py [line:289] WARNING:dis=2.239
+2024-06-20 19:37:50,138 car_wb.py [line:289] WARNING:dis=2.286
+2024-06-20 19:37:50,164 car_wb.py [line:289] WARNING:dis=2.146
+2024-06-20 19:37:50,192 car_wb.py [line:289] WARNING:dis=1.796
+2024-06-20 19:37:50,218 car_wb.py [line:289] WARNING:dis=1.214
+2024-06-20 19:37:50,246 car_wb.py [line:289] WARNING:dis=0.234
+2024-06-20 19:37:50,247 car_wb.py [line:296] INFO:advance ok
+2024-06-20 19:37:50,275 car_wb.py [line:289] WARNING:dis=0.13
+2024-06-20 19:37:50,302 car_wb.py [line:289] WARNING:dis=0.026
+2024-06-20 19:37:50,331 car_wb.py [line:289] WARNING:dis=0.022
+2024-06-20 19:37:50,359 car_wb.py [line:289] WARNING:dis=0.024
+2024-06-20 19:37:50,387 car_wb.py [line:289] WARNING:dis=0.06
+2024-06-20 19:37:50,416 car_wb.py [line:289] WARNING:dis=0.022
+2024-06-20 19:37:50,445 car_wb.py [line:289] WARNING:dis=0.02
+2024-06-20 19:37:50,473 car_wb.py [line:289] WARNING:dis=0.022
+2024-06-20 19:37:50,502 car_wb.py [line:289] WARNING:dis=0.024
+2024-06-20 19:37:50,531 car_wb.py [line:289] WARNING:dis=0.022
+2024-06-20 19:37:50,560 car_wb.py [line:289] WARNING:dis=0.022
+2024-06-20 19:37:50,588 car_wb.py [line:289] WARNING:dis=0.024
+2024-06-20 19:37:50,618 car_wb.py [line:289] WARNING:dis=0.034
+2024-06-20 19:37:50,647 car_wb.py [line:289] WARNING:dis=0.082
+2024-06-20 19:37:50,677 car_wb.py [line:289] WARNING:dis=0.206
+2024-06-20 19:37:50,705 car_wb.py [line:289] WARNING:dis=0.342
+2024-06-20 19:37:50,736 car_wb.py [line:289] WARNING:dis=1.059
+2024-06-20 19:37:50,738 car_wb.py [line:300] INFO:pass1
+2024-06-20 19:37:50,768 car_wb.py [line:289] WARNING:dis=1.494
+2024-06-20 19:37:50,798 car_wb.py [line:289] WARNING:dis=1.565
+2024-06-20 19:37:50,827 car_wb.py [line:289] WARNING:dis=1.774
+2024-06-20 19:37:50,858 car_wb.py [line:289] WARNING:dis=1.971
+2024-06-20 19:37:50,888 car_wb.py [line:289] WARNING:dis=1.986
+2024-06-20 19:37:50,918 car_wb.py [line:289] WARNING:dis=1.994
+2024-06-20 19:37:50,948 car_wb.py [line:289] WARNING:dis=2.046
+2024-06-20 19:37:50,983 car_wb.py [line:289] WARNING:dis=2.139
+2024-06-20 19:37:51,022 car_wb.py [line:289] WARNING:dis=2.14
+2024-06-20 19:37:51,058 car_wb.py [line:289] WARNING:dis=2.184
+2024-06-20 19:37:51,093 car_wb.py [line:289] WARNING:dis=2.234
+2024-06-20 19:37:51,129 car_wb.py [line:289] WARNING:dis=2.274
+2024-06-20 19:37:51,167 car_wb.py [line:289] WARNING:dis=2.225
+2024-06-20 19:37:51,203 car_wb.py [line:289] WARNING:dis=2.253
+2024-06-20 19:37:51,239 car_wb.py [line:289] WARNING:dis=2.282
+2024-06-20 19:37:51,279 car_wb.py [line:289] WARNING:dis=2.2
+2024-06-20 19:37:51,314 car_wb.py [line:289] WARNING:dis=2.14
+2024-06-20 19:37:51,349 car_wb.py [line:289] WARNING:dis=2.009
+2024-06-20 19:37:51,384 car_wb.py [line:289] WARNING:dis=1.95
+2024-06-20 19:37:51,423 car_wb.py [line:289] WARNING:dis=1.914
+2024-06-20 19:37:51,462 car_wb.py [line:289] WARNING:dis=1.993
+2024-06-20 19:37:51,505 car_wb.py [line:289] WARNING:dis=1.858
+2024-06-20 19:37:51,542 car_wb.py [line:289] WARNING:dis=1.865
+2024-06-20 19:37:51,578 car_wb.py [line:289] WARNING:dis=1.795
+2024-06-20 19:37:51,614 car_wb.py [line:289] WARNING:dis=1.722
+2024-06-20 19:37:51,649 car_wb.py [line:289] WARNING:dis=1.652
+2024-06-20 19:37:51,689 car_wb.py [line:289] WARNING:dis=1.454
+2024-06-20 19:37:51,723 car_wb.py [line:289] WARNING:dis=1.276
+2024-06-20 19:37:51,758 car_wb.py [line:289] WARNING:dis=0.96
+2024-06-20 19:37:51,793 car_wb.py [line:289] WARNING:dis=0.59
+2024-06-20 19:37:51,794 car_wb.py [line:296] INFO:advance ok
+2024-06-20 19:37:55,151 camera.py [line:82] ERROR:read:读取图像错误!!!!
+2024-06-20 19:37:55,210 camera.py [line:51] ERROR:摄像头/dev/cam3不存在
+2024-06-20 19:38:09,375 car_wb.py [line:320] INFO:turn left
+2024-06-20 19:38:11,403 car_wb.py [line:429] INFO:turn ok
+2024-06-20 19:38:12,298 camera.py [line:82] ERROR:read:读取图像错误!!!!
+2024-06-20 19:38:12,312 camera.py [line:51] ERROR:摄像头/dev/cam3不存在
+2024-06-20 19:38:16,394 camera.py [line:82] ERROR:read:读取图像错误!!!!
+2024-06-20 19:38:16,445 camera.py [line:51] ERROR:摄像头/dev/cam3不存在
+2024-06-20 19:38:17,500 camera.py [line:51] ERROR:摄像头/dev/cam3不存在
+2024-06-20 19:38:18,577 camera.py [line:51] ERROR:摄像头/dev/cam3不存在
+2024-06-20 19:38:30,578 car_wb.py [line:240] INFO:start lane_cross
+2024-06-20 19:38:31,449 car_wb.py [line:267] INFO:cross dis out
+2024-06-20 19:38:32,723 car_wb.py [line:322] INFO:turn right
+2024-06-20 19:38:33,483 car_wb.py [line:382] INFO:lane pos ok
+2024-06-20 19:38:33,484 car_wb.py [line:429] INFO:turn ok
+2024-06-20 19:38:33,993 car_wb.py [line:240] INFO:start lane_cross
+2024-06-20 19:38:36,510 car_wb.py [line:322] INFO:turn right
+2024-06-20 19:38:37,310 car_wb.py [line:639] INFO:[0, -10, -47, -30]
+2024-06-20 19:38:43,200 car_wb.py [line:240] INFO:start lane_cross
+2024-06-20 19:38:44,081 car_wb.py [line:267] INFO:cross dis out
+2024-06-20 19:38:45,248 car_wb.py [line:322] INFO:turn right
+2024-06-20 19:38:47,186 car_wb.py [line:382] INFO:lane pos ok
+2024-06-20 19:38:47,187 car_wb.py [line:429] INFO:turn ok
+2024-06-20 19:38:47,696 car_wb.py [line:240] INFO:start lane_cross
+2024-06-20 19:38:49,179 car_wb.py [line:322] INFO:turn right
+2024-06-20 19:38:50,152 car_wb.py [line:382] INFO:lane pos ok
+2024-06-20 19:38:50,153 car_wb.py [line:429] INFO:turn ok
+2024-06-20 19:38:53,279 car_wb.py [line:639] INFO:[0, -10, -47, -30]
+2024-06-20 19:39:01,726 car_wb.py [line:240] INFO:start lane_cross
+2024-06-20 19:39:05,391 car_wb.py [line:267] INFO:cross dis out
+2024-06-20 19:39:06,300 car_wb.py [line:322] INFO:turn right
+2024-06-20 19:39:07,495 car_wb.py [line:426] INFO:cross ok
+2024-06-20 19:39:07,497 car_wb.py [line:429] INFO:turn ok
+2024-06-20 19:39:08,023 car_wb.py [line:240] INFO:start lane_cross
+2024-06-20 19:39:09,149 car_wb.py [line:322] INFO:turn right
+2024-06-20 19:39:09,951 car_wb.py [line:639] INFO:[0, -10, -47, -30]
+2024-06-20 19:39:53,961 serial_wrap.py [line:246] INFO:ping mc602
+2024-06-20 19:39:57,081 serial_wrap.py [line:214] INFO:ping mc601
+2024-06-20 19:39:57,188 serial_wrap.py [line:116] INFO:ping:/dev/ttyUSB0 ok, controller is :mc601
+2024-06-20 19:39:57,455 vehicle_base.py [line:169] INFO:mecanum init
+2024-06-20 19:39:57,763 car_wb.py [line:70] INFO:open camera
+2024-06-20 19:39:59,046 car_wb.py [line:72] INFO:front camera success
+2024-06-20 19:40:00,328 car_wb.py [line:74] INFO:grap camera success
+2024-06-20 19:40:05,536 car_wb.py [line:240] INFO:start lane_cross
+2024-06-20 19:40:20,938 car_wb.py [line:240] INFO:start lane_cross
+2024-06-20 19:40:21,872 car_wb.py [line:322] INFO:turn right
+2024-06-20 19:40:22,779 car_wb.py [line:382] INFO:lane pos ok
+2024-06-20 19:40:22,780 car_wb.py [line:429] INFO:turn ok
+2024-06-20 19:40:23,286 car_wb.py [line:240] INFO:start lane_cross
+2024-06-20 19:40:25,565 car_wb.py [line:322] INFO:turn right
+2024-06-20 19:40:26,705 car_wb.py [line:382] INFO:lane pos ok
+2024-06-20 19:40:26,707 car_wb.py [line:429] INFO:turn ok
+2024-06-20 19:40:43,861 car_wb.py [line:240] INFO:start lane_cross
+2024-06-20 19:40:44,788 car_wb.py [line:322] INFO:turn right
+2024-06-20 19:40:45,651 car_wb.py [line:382] INFO:lane pos ok
+2024-06-20 19:40:45,652 car_wb.py [line:429] INFO:turn ok
+2024-06-20 19:40:46,167 car_wb.py [line:240] INFO:start lane_cross
+2024-06-20 19:40:47,266 car_wb.py [line:267] INFO:cross dis out
+2024-06-20 19:40:48,390 car_wb.py [line:322] INFO:turn right
+2024-06-20 19:40:49,515 car_wb.py [line:382] INFO:lane pos ok
+2024-06-20 19:40:49,517 car_wb.py [line:429] INFO:turn ok

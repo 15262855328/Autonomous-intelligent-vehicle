@@ -1,0 +1,15 @@
+2024-04-25 13:25:29,694 serial_wrap.py [line:246] INFO:ping mc602
+2024-04-25 13:25:29,699 serial_wrap.py [line:116] INFO:ping:/dev/ttyUSB0 ok, controller is :mc602
+2024-04-25 13:25:29,931 vehicle_base.py [line:169] INFO:mecanum init
+2024-04-25 13:25:30,049 car_wb.py [line:57] INFO:init camera
+2024-04-25 13:25:31,349 car_wb.py [line:60] INFO:init camera ok
+2024-04-25 13:25:31,350 car_wb.py [line:46] INFO:end init
+2024-04-25 13:25:31,351 camera.py [line:52] ERROR:摄像头/dev/cam0不存在
+2024-04-25 13:25:32,354 camera.py [line:52] ERROR:摄像头/dev/cam0不存在
+2024-04-25 13:25:33,358 camera.py [line:52] ERROR:摄像头/dev/cam0不存在
+2024-04-25 13:25:34,368 camera.py [line:52] ERROR:摄像头/dev/cam0不存在
+2024-04-25 13:25:35,372 camera.py [line:52] ERROR:摄像头/dev/cam0不存在
+2024-04-25 13:25:36,377 camera.py [line:52] ERROR:摄像头/dev/cam0不存在
+2024-04-25 13:25:37,381 camera.py [line:52] ERROR:摄像头/dev/cam0不存在
+
+FATAL: exception not rethrown

@@ -1,0 +1,251 @@
+2024-06-23 19:26:56,886 camera.py [line:82] ERROR:read:读取图像错误!!!!
+2024-06-23 19:26:56,902 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:27:07,638 camera.py [line:82] ERROR:read:读取图像错误!!!!
+2024-06-23 19:27:07,654 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:27:08,667 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:27:09,742 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:27:28,891 camera.py [line:82] ERROR:read:读取图像错误!!!!
+2024-06-23 19:27:28,912 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:27:30,185 camera.py [line:82] ERROR:read:读取图像错误!!!!
+2024-06-23 19:27:30,235 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:28:46,969 camera.py [line:82] ERROR:read:读取图像错误!!!!
+2024-06-23 19:28:47,030 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:28:48,257 camera.py [line:82] ERROR:read:读取图像错误!!!!
+2024-06-23 19:28:48,322 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:32:19,191 camera.py [line:82] ERROR:read:读取图像错误!!!!
+2024-06-23 19:32:19,208 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:32:20,216 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:37:08,216 camera.py [line:82] ERROR:read:读取图像错误!!!!
+2024-06-23 19:37:08,234 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:38:36,536 camera.py [line:82] ERROR:read:读取图像错误!!!!
+2024-06-23 19:38:36,552 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:39:03,161 camera.py [line:82] ERROR:read:读取图像错误!!!!
+2024-06-23 19:39:03,177 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:39:04,192 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:39:06,489 camera.py [line:82] ERROR:read:读取图像错误!!!!
+2024-06-23 19:39:06,504 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:39:11,098 camera.py [line:82] ERROR:read:读取图像错误!!!!
+2024-06-23 19:39:11,144 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:39:12,379 camera.py [line:82] ERROR:read:读取图像错误!!!!
+2024-06-23 19:39:12,445 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:39:40,801 camera.py [line:82] ERROR:read:读取图像错误!!!!
+2024-06-23 19:39:40,867 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:39:41,964 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:41:48,798 camera.py [line:82] ERROR:read:读取图像错误!!!!
+2024-06-23 19:41:48,845 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:41:49,938 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:42:49,722 camera.py [line:82] ERROR:read:读取图像错误!!!!
+2024-06-23 19:42:49,740 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:42:50,751 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:42:52,538 camera.py [line:82] ERROR:read:读取图像错误!!!!
+2024-06-23 19:42:52,554 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:42:57,663 camera.py [line:82] ERROR:read:读取图像错误!!!!
+2024-06-23 19:42:57,692 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:42:58,759 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:44:07,290 camera.py [line:82] ERROR:read:读取图像错误!!!!
+2024-06-23 19:44:07,307 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:44:08,310 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:44:10,618 camera.py [line:82] ERROR:read:读取图像错误!!!!
+2024-06-23 19:44:10,645 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:44:12,411 camera.py [line:82] ERROR:read:读取图像错误!!!!
+2024-06-23 19:44:12,452 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:44:13,492 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:44:14,537 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:44:15,540 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:44:16,543 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:44:17,547 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:44:18,554 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:44:19,558 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:44:20,561 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:44:21,566 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:44:22,570 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:44:23,577 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:44:24,582 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:44:25,586 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:44:26,591 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:44:27,614 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:44:28,661 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:44:29,712 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:44:30,715 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:44:31,719 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:44:32,723 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:44:33,748 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:44:34,799 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:44:35,802 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:44:36,806 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:44:37,811 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:44:38,816 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:44:39,820 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:44:40,824 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:44:41,828 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:44:42,831 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:44:43,841 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:44:44,851 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:44:45,917 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:44:46,936 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:44:47,981 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:44:49,022 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:44:50,077 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:44:51,082 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:44:52,085 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:44:53,088 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:44:54,098 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:44:54,181 robot_arm.py [line:316] ERROR:math domain error
+2024-06-23 19:44:54,183 robot_arm.py [line:317] ERROR:设置xy面距离和_z轴高度失败,超出范围
+2024-06-23 19:44:54,332 robot_arm.py [line:316] ERROR:math domain error
+2024-06-23 19:44:54,334 robot_arm.py [line:317] ERROR:设置xy面距离和_z轴高度失败,超出范围
+2024-06-23 19:44:54,479 robot_arm.py [line:316] ERROR:math domain error
+2024-06-23 19:44:54,482 robot_arm.py [line:317] ERROR:设置xy面距离和_z轴高度失败,超出范围
+2024-06-23 19:44:54,629 robot_arm.py [line:316] ERROR:math domain error
+2024-06-23 19:44:54,631 robot_arm.py [line:317] ERROR:设置xy面距离和_z轴高度失败,超出范围
+2024-06-23 19:44:54,780 robot_arm.py [line:316] ERROR:math domain error
+2024-06-23 19:44:54,783 robot_arm.py [line:317] ERROR:设置xy面距离和_z轴高度失败,超出范围
+2024-06-23 19:44:54,930 robot_arm.py [line:316] ERROR:math domain error
+2024-06-23 19:44:54,932 robot_arm.py [line:317] ERROR:设置xy面距离和_z轴高度失败,超出范围
+2024-06-23 19:44:55,083 robot_arm.py [line:316] ERROR:math domain error
+2024-06-23 19:44:55,086 robot_arm.py [line:317] ERROR:设置xy面距离和_z轴高度失败,超出范围
+2024-06-23 19:44:55,102 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:44:55,225 robot_arm.py [line:316] ERROR:math domain error
+2024-06-23 19:44:55,227 robot_arm.py [line:317] ERROR:设置xy面距离和_z轴高度失败,超出范围
+2024-06-23 19:44:55,366 robot_arm.py [line:316] ERROR:math domain error
+2024-06-23 19:44:55,367 robot_arm.py [line:317] ERROR:设置xy面距离和_z轴高度失败,超出范围
+2024-06-23 19:44:55,508 robot_arm.py [line:316] ERROR:math domain error
+2024-06-23 19:44:55,509 robot_arm.py [line:317] ERROR:设置xy面距离和_z轴高度失败,超出范围
+2024-06-23 19:44:55,649 robot_arm.py [line:316] ERROR:math domain error
+2024-06-23 19:44:55,650 robot_arm.py [line:317] ERROR:设置xy面距离和_z轴高度失败,超出范围
+2024-06-23 19:44:55,789 robot_arm.py [line:316] ERROR:math domain error
+2024-06-23 19:44:55,790 robot_arm.py [line:317] ERROR:设置xy面距离和_z轴高度失败,超出范围
+2024-06-23 19:44:55,929 robot_arm.py [line:316] ERROR:math domain error
+2024-06-23 19:44:55,931 robot_arm.py [line:317] ERROR:设置xy面距离和_z轴高度失败,超出范围
+2024-06-23 19:44:56,071 robot_arm.py [line:316] ERROR:math domain error
+2024-06-23 19:44:56,073 robot_arm.py [line:317] ERROR:设置xy面距离和_z轴高度失败,超出范围
+2024-06-23 19:44:56,106 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:44:56,213 robot_arm.py [line:316] ERROR:math domain error
+2024-06-23 19:44:56,214 robot_arm.py [line:317] ERROR:设置xy面距离和_z轴高度失败,超出范围
+2024-06-23 19:44:56,354 robot_arm.py [line:316] ERROR:math domain error
+2024-06-23 19:44:56,355 robot_arm.py [line:317] ERROR:设置xy面距离和_z轴高度失败,超出范围
+2024-06-23 19:44:56,493 robot_arm.py [line:316] ERROR:math domain error
+2024-06-23 19:44:56,495 robot_arm.py [line:317] ERROR:设置xy面距离和_z轴高度失败,超出范围
+2024-06-23 19:44:56,633 robot_arm.py [line:316] ERROR:math domain error
+2024-06-23 19:44:56,635 robot_arm.py [line:317] ERROR:设置xy面距离和_z轴高度失败,超出范围
+2024-06-23 19:44:56,773 robot_arm.py [line:316] ERROR:math domain error
+2024-06-23 19:44:56,775 robot_arm.py [line:317] ERROR:设置xy面距离和_z轴高度失败,超出范围
+2024-06-23 19:44:56,913 robot_arm.py [line:316] ERROR:math domain error
+2024-06-23 19:44:56,915 robot_arm.py [line:317] ERROR:设置xy面距离和_z轴高度失败,超出范围
+2024-06-23 19:44:57,054 robot_arm.py [line:316] ERROR:math domain error
+2024-06-23 19:44:57,056 robot_arm.py [line:317] ERROR:设置xy面距离和_z轴高度失败,超出范围
+2024-06-23 19:44:57,108 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:44:57,203 robot_arm.py [line:316] ERROR:math domain error
+2024-06-23 19:44:57,205 robot_arm.py [line:317] ERROR:设置xy面距离和_z轴高度失败,超出范围
+2024-06-23 19:44:57,352 robot_arm.py [line:316] ERROR:math domain error
+2024-06-23 19:44:57,354 robot_arm.py [line:317] ERROR:设置xy面距离和_z轴高度失败,超出范围
+2024-06-23 19:44:57,495 robot_arm.py [line:316] ERROR:math domain error
+2024-06-23 19:44:57,497 robot_arm.py [line:317] ERROR:设置xy面距离和_z轴高度失败,超出范围
+2024-06-23 19:44:57,636 robot_arm.py [line:316] ERROR:math domain error
+2024-06-23 19:44:57,638 robot_arm.py [line:317] ERROR:设置xy面距离和_z轴高度失败,超出范围
+2024-06-23 19:44:57,777 robot_arm.py [line:316] ERROR:math domain error
+2024-06-23 19:44:57,778 robot_arm.py [line:317] ERROR:设置xy面距离和_z轴高度失败,超出范围
+2024-06-23 19:44:57,916 robot_arm.py [line:316] ERROR:math domain error
+2024-06-23 19:44:57,917 robot_arm.py [line:317] ERROR:设置xy面距离和_z轴高度失败,超出范围
+2024-06-23 19:44:58,055 robot_arm.py [line:316] ERROR:math domain error
+2024-06-23 19:44:58,057 robot_arm.py [line:317] ERROR:设置xy面距离和_z轴高度失败,超出范围
+2024-06-23 19:44:58,111 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:44:58,196 robot_arm.py [line:316] ERROR:math domain error
+2024-06-23 19:44:58,197 robot_arm.py [line:317] ERROR:设置xy面距离和_z轴高度失败,超出范围
+2024-06-23 19:44:58,336 robot_arm.py [line:316] ERROR:math domain error
+2024-06-23 19:44:58,337 robot_arm.py [line:317] ERROR:设置xy面距离和_z轴高度失败,超出范围
+2024-06-23 19:44:58,476 robot_arm.py [line:316] ERROR:math domain error
+2024-06-23 19:44:58,477 robot_arm.py [line:317] ERROR:设置xy面距离和_z轴高度失败,超出范围
+2024-06-23 19:44:58,615 robot_arm.py [line:316] ERROR:math domain error
+2024-06-23 19:44:58,617 robot_arm.py [line:317] ERROR:设置xy面距离和_z轴高度失败,超出范围
+2024-06-23 19:44:58,755 robot_arm.py [line:316] ERROR:math domain error
+2024-06-23 19:44:58,757 robot_arm.py [line:317] ERROR:设置xy面距离和_z轴高度失败,超出范围
+2024-06-23 19:44:58,896 robot_arm.py [line:316] ERROR:math domain error
+2024-06-23 19:44:58,898 robot_arm.py [line:317] ERROR:设置xy面距离和_z轴高度失败,超出范围
+2024-06-23 19:44:59,036 robot_arm.py [line:316] ERROR:math domain error
+2024-06-23 19:44:59,038 robot_arm.py [line:317] ERROR:设置xy面距离和_z轴高度失败,超出范围
+2024-06-23 19:44:59,118 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:44:59,177 robot_arm.py [line:316] ERROR:math domain error
+2024-06-23 19:44:59,178 robot_arm.py [line:317] ERROR:设置xy面距离和_z轴高度失败,超出范围
+2024-06-23 19:44:59,319 robot_arm.py [line:316] ERROR:math domain error
+2024-06-23 19:44:59,321 robot_arm.py [line:317] ERROR:设置xy面距离和_z轴高度失败,超出范围
+2024-06-23 19:44:59,470 robot_arm.py [line:316] ERROR:math domain error
+2024-06-23 19:44:59,473 robot_arm.py [line:317] ERROR:设置xy面距离和_z轴高度失败,超出范围
+2024-06-23 19:44:59,622 robot_arm.py [line:316] ERROR:math domain error
+2024-06-23 19:44:59,625 robot_arm.py [line:317] ERROR:设置xy面距离和_z轴高度失败,超出范围
+2024-06-23 19:44:59,773 robot_arm.py [line:316] ERROR:math domain error
+2024-06-23 19:44:59,776 robot_arm.py [line:317] ERROR:设置xy面距离和_z轴高度失败,超出范围
+2024-06-23 19:44:59,925 robot_arm.py [line:316] ERROR:math domain error
+2024-06-23 19:44:59,928 robot_arm.py [line:317] ERROR:设置xy面距离和_z轴高度失败,超出范围
+2024-06-23 19:45:00,077 robot_arm.py [line:316] ERROR:math domain error
+2024-06-23 19:45:00,079 robot_arm.py [line:317] ERROR:设置xy面距离和_z轴高度失败,超出范围
+2024-06-23 19:45:00,120 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:45:01,134 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:45:02,179 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:45:03,186 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:45:04,189 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:45:05,195 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:45:06,199 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:45:07,213 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:45:08,216 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:49:35,515 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:49:36,520 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:49:37,523 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:49:38,527 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:49:39,531 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:49:40,534 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:49:41,544 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:49:42,549 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:49:43,553 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:49:44,557 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:49:45,559 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:49:46,567 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:49:47,570 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:49:48,575 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:49:49,578 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:49:50,582 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:49:51,589 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:49:52,593 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 19:53:26,366 camera.py [line:82] ERROR:read:读取图像错误!!!!
+2024-06-23 19:53:36,793 camera.py [line:82] ERROR:read:读取图像错误!!!!
+2024-06-23 19:53:47,226 camera.py [line:82] ERROR:read:读取图像错误!!!!
+2024-06-23 20:01:07,719 camera.py [line:82] ERROR:read:读取图像错误!!!!
+2024-06-23 20:01:07,780 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 20:01:08,851 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 20:01:09,858 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 20:01:16,675 camera.py [line:82] ERROR:read:读取图像错误!!!!
+2024-06-23 20:01:16,734 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 20:01:43,296 camera.py [line:82] ERROR:read:读取图像错误!!!!
+2024-06-23 20:01:43,339 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 20:01:44,580 camera.py [line:82] ERROR:read:读取图像错误!!!!
+2024-06-23 20:01:44,614 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 20:02:22,464 camera.py [line:82] ERROR:read:读取图像错误!!!!
+2024-06-23 20:02:22,479 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 20:03:52,321 camera.py [line:82] ERROR:read:读取图像错误!!!!
+2024-06-23 20:03:52,333 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 20:16:46,210 camera.py [line:82] ERROR:read:读取图像错误!!!!
+2024-06-23 20:16:46,253 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 20:19:01,375 camera.py [line:82] ERROR:read:读取图像错误!!!!
+2024-06-23 20:19:01,390 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 20:19:02,411 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 20:19:03,452 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 20:19:10,852 camera.py [line:82] ERROR:read:读取图像错误!!!!
+2024-06-23 20:19:10,893 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 20:19:11,970 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 20:20:56,327 camera.py [line:82] ERROR:read:读取图像错误!!!!
+2024-06-23 20:20:56,385 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 20:21:02,212 camera.py [line:82] ERROR:read:读取图像错误!!!!
+2024-06-23 20:21:02,264 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 20:21:03,341 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 20:21:26,016 camera.py [line:82] ERROR:read:读取图像错误!!!!
+2024-06-23 20:21:26,080 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 20:21:27,115 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 20:21:44,448 camera.py [line:82] ERROR:read:读取图像错误!!!!
+2024-06-23 20:21:44,465 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 20:21:45,478 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 20:21:53,407 camera.py [line:82] ERROR:read:读取图像错误!!!!
+2024-06-23 20:21:53,425 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+2024-06-23 20:21:54,596 camera.py [line:82] ERROR:read:读取图像错误!!!!
+2024-06-23 20:21:54,692 camera.py [line:82] ERROR:read:读取图像错误!!!!
+2024-06-23 20:21:54,735 camera.py [line:51] ERROR:摄像头/dev/cam1不存在
+                                                                                                  

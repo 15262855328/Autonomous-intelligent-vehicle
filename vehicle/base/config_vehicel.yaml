@@ -1,0 +1,28 @@
+vehicle_size:
+  wheel_diameter: 0.06
+  rx: 0.305
+  ry: 0.2
+pid_turn_params:
+  Kp: 5
+  Ki: 0.0
+  Kd: 0.1
+  setpoint: 0
+  output_limits:
+  - -1.5
+  - 1.5
+pid_dis_x_params:
+  Kp: 20
+  Ki: 0.0
+  Kd: 0.1
+  setpoint: 0
+  output_limits:
+  - -0.3
+  - 0.3
+pid_dis_y_params:
+  Kp: 20
+  Ki: 0.0
+  Kd: 0.1
+  setpoint: 0
+  output_limits:
+  - -0.3
+  - 0.3
